@@ -1,0 +1,106 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.GraphExplorerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:PakistanRouteOptimization.UI.Controls">
+    <Grid Margin="20,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Mode & Filter Controls -->
+        <Border Grid.Row="0" Style="{StaticResource CardStyle}" Padding="12" Margin="0,0,0,12">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="8"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="8"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="8"/>
+                        <ColumnDefinition Width="115"/>
+                        <ColumnDefinition Width="8"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <ComboBox ItemsSource="{Binding ModeOptions}" SelectedItem="{Binding SelectedMode}"/>
+                    <ComboBox Grid.Column="2" ItemsSource="{Binding CityHubOptions}" SelectedItem="{Binding SelectedCityHub}"/>
+                    <ComboBox Grid.Column="4" ItemsSource="{Binding BranchIdOptions}" SelectedItem="{Binding SelectedBranchId}"/>
+
+                    <WrapPanel Grid.Column="6" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <Button Content="Expand Branch" Style="{StaticResource TableActionButtonStyle}" Margin="0,0,6,0" Command="{Binding ExpandBranchCustomersCommand}"/>
+                        <Button Content="Collapse Cust." Style="{StaticResource TableActionButtonStyle}" Margin="0,0,6,0" Command="{Binding CollapseCustomersCommand}"/>
+                        <Button Content="Clear Path" Style="{StaticResource TableActionButtonStyle}" Margin="0,0,6,0" Command="{Binding ClearPathHighlightCommand}"/>
+                        <Button Content="Network Builder" Style="{StaticResource SecondaryButtonStyle}" Padding="10,5" Margin="0,0,6,0" Command="{Binding OpenNetworkSelectionCommand}"/>
+                        <Button Content="Run Dijkstra →" Style="{StaticResource PrimaryButtonStyle}" Padding="11,6" Command="{Binding RunDijkstraFromSelectedCommand}"/>
+                    </WrapPanel>
+                </Grid>
+
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <WrapPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <CheckBox Content="Edge Labels" IsChecked="{Binding ShowEdgeLabels}" Margin="0,0,14,0"/>
+                        <CheckBox Content="Customers Layer" IsChecked="{Binding ShowCustomersLayer}" Margin="0,0,14,0"/>
+                        <CheckBox Content="Branch–Branch" IsChecked="{Binding ShowBranchBranchEdges}" Margin="0,0,14,0" Foreground="#0F766E" FontWeight="SemiBold"/>
+                        <CheckBox Content="Branch–Customer" IsChecked="{Binding ShowBranchCustomerEdges}" Margin="0,0,14,0" Foreground="#B45309" FontWeight="SemiBold"/>
+                        <CheckBox Content="Customer–Customer" IsChecked="{Binding ShowCustomerCustomerEdges}" Foreground="#6D28D9" FontWeight="SemiBold"/>
+                    </WrapPanel>
+                    <TextBlock Grid.Column="1" Text="{Binding GraphStatusText}" FontSize="11.5" FontWeight="SemiBold" Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center"/>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- Warning Banner (e.g. unconfigured H.O. or capped preview) -->
+        <Border Grid.Row="1" Background="{StaticResource WarningBgBrush}" BorderBrush="#FDE68A" BorderThickness="1"
+                CornerRadius="7" Padding="10,7" Margin="0,0,0,10"
+                Visibility="{Binding WarningBanner, Converter={StaticResource NullOrEmptyToVis}}">
+            <TextBlock Text="{Binding WarningBanner}" FontSize="12" Foreground="#92400E" TextWrapping="Wrap"/>
+        </Border>
+
+        <!-- Interactive Canvas + Selected Node Inspector -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="14"/>
+                <ColumnDefinition Width="260"/>
+            </Grid.ColumnDefinitions>
+
+            <controls:InteractiveGraphCanvas Grid.Column="0"
+                                             Nodes="{Binding VisualNodes}"
+                                             Edges="{Binding VisualEdges}"
+                                             ShowEdgeLabels="{Binding ShowEdgeLabels}"
+                                             HasActivePath="{Binding HasActivePath}"
+                                             NodeClickCommand="{Binding NodeClickCommand}"/>
+
+            <Border Grid.Column="2" Style="{StaticResource CardStyle}" Padding="14">
+                <StackPanel>
+                    <TextBlock Text="Node Inspector" Style="{StaticResource SectionHeadingStyle}"/>
+                    <TextBlock Text="Click any node to inspect MS SQL attributes" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+
+                    <Border Style="{StaticResource SubtlePanelStyle}" Visibility="{Binding SelectedNode, Converter={StaticResource NullOrEmptyToVis}}">
+                        <StackPanel>
+                            <TextBlock Text="{Binding SelectedNode.NodeId}" FontFamily="{StaticResource MonoFont}" FontSize="15" FontWeight="Bold" Foreground="{StaticResource BrandPrimaryBrush}"/>
+                            <TextBlock Text="{Binding SelectedNode.FullName}" FontSize="13.5" FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,4,0,6"/>
+                            <TextBlock FontSize="12" Foreground="{StaticResource TextSecondaryBrush}">
+                                <Run Text="Type: "/><Run Text="{Binding SelectedNode.NodeType, Mode=OneWay}" FontWeight="SemiBold"/>
+                            </TextBlock>
+                            <TextBlock FontSize="12" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,2,0,0">
+                                <Run Text="City Hub: "/><Run Text="{Binding SelectedNode.CityHub, Mode=OneWay}" FontWeight="SemiBold"/>
+                            </TextBlock>
+                            <TextBlock FontSize="11.5" Foreground="{StaticResource TextMutedBrush}" TextWrapping="Wrap" Margin="0,6,0,0"
+                                       Text="{Binding SelectedNode.RecordStatus}"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

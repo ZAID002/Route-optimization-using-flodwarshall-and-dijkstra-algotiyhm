@@ -1,0 +1,114 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.HeadOfficeConfigView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="24,18">
+        <StackPanel>
+            <Border Background="{StaticResource WarningBgBrush}" BorderBrush="#FDE68A" BorderThickness="1"
+                    CornerRadius="8" Padding="12,10" Margin="0,0,0,16">
+                <TextBlock FontSize="12.5" Foreground="#92400E" TextWrapping="Wrap">
+                    <Run FontWeight="Bold" Text="Head Office Limitation Rule:"/>
+                    <Run Text=" No H.O. distances exist in the supplied CSV matrices. Connections remain unconfigured until explicitly entered or imported here."/>
+                </TextBlock>
+            </Border>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="1.25*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- H.O. Profile -->
+                <Border Grid.Column="0" Style="{StaticResource CardStyle}" VerticalAlignment="Top">
+                    <StackPanel>
+                        <TextBlock Text="Head Office Profile (HO-001)" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Stored in MS SQL HeadOfficeProfile" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+
+                        <TextBlock Text="Head Office Name *" Style="{StaticResource FieldLabelStyle}"/>
+                        <TextBox Text="{Binding HoName}" Margin="0,0,0,10"/>
+
+                        <TextBlock Text="City Hub (Optional)" Style="{StaticResource FieldLabelStyle}"/>
+                        <ComboBox ItemsSource="{Binding CityHubOptions}" Text="{Binding HoCityHub, Mode=TwoWay}" IsEditable="True" Margin="0,0,0,10"/>
+
+                        <Grid Margin="0,0,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="10"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <StackPanel>
+                                <TextBlock Text="Latitude (Optional)" Style="{StaticResource FieldLabelStyle}"/>
+                                <TextBox Text="{Binding HoLatText}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="2">
+                                <TextBlock Text="Longitude (Optional)" Style="{StaticResource FieldLabelStyle}"/>
+                                <TextBox Text="{Binding HoLonText}"/>
+                            </StackPanel>
+                        </Grid>
+
+                        <TextBlock Text="Notes" Style="{StaticResource FieldLabelStyle}"/>
+                        <TextBox Text="{Binding HoNotes}" Margin="0,0,0,14"/>
+
+                        <Button Content="Save Head Office Profile" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding SaveProfileCommand}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- H.O. Connections CRUD -->
+                <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Text="Head Office → Branch Connections (HeadOfficeConnections)" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Add or update valid estimated distances from HO-001 to branches" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+
+                        <Grid Margin="0,0,0,12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="1.4*"/>
+                                <ColumnDefinition Width="8"/>
+                                <ColumnDefinition Width="100"/>
+                                <ColumnDefinition Width="8"/>
+                                <ColumnDefinition Width="120"/>
+                                <ColumnDefinition Width="8"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <ComboBox ItemsSource="{Binding BranchOptions}" SelectedItem="{Binding SelectedBranch}">
+                                <ComboBox.ItemTemplate>
+                                    <DataTemplate>
+                                        <TextBlock>
+                                            <Run Text="{Binding BranchId, Mode=OneWay}" FontWeight="Bold"/>
+                                            <Run Text=" — "/>
+                                            <Run Text="{Binding BranchName, Mode=OneWay}"/>
+                                            <Run Text=" ("/>
+                                            <Run Text="{Binding CityHub, Mode=OneWay}"/>
+                                            <Run Text=")"/>
+                                        </TextBlock>
+                                    </DataTemplate>
+                                </ComboBox.ItemTemplate>
+                            </ComboBox>
+                            <TextBox Grid.Column="2" Text="{Binding ConnectionDistanceText}" ToolTip="Distance in KM"/>
+                            <TextBox Grid.Column="4" Text="{Binding ConnectionSourceText}" ToolTip="Distance Source"/>
+                            <Button Grid.Column="6" Content="Add / Update" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding AddOrUpdateConnectionCommand}"/>
+                        </Grid>
+
+                        <DataGrid ItemsSource="{Binding Connections}" MaxHeight="320">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Branch ID" Binding="{Binding BranchId}" Width="80"/>
+                                <DataGridTextColumn Header="Branch Name" Binding="{Binding BranchName}" Width="*"/>
+                                <DataGridTextColumn Header="City Hub" Binding="{Binding CityHub}" Width="100"/>
+                                <DataGridTextColumn Header="Dist (km)" Binding="{Binding DistanceKm, StringFormat={}{0:N3}}" Width="85"/>
+                                <DataGridTextColumn Header="Source" Binding="{Binding DistanceSource}" Width="100"/>
+                                <DataGridTemplateColumn Header="" Width="75">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Button Content="Delete" Style="{StaticResource DangerOutlineButtonStyle}"
+                                                    Command="{Binding DataContext.DeleteConnectionCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

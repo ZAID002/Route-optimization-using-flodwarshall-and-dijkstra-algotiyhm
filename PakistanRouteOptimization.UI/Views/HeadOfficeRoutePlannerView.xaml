@@ -1,0 +1,316 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.HeadOfficeRoutePlannerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:PakistanRouteOptimization.UI.Controls">
+    <Grid Margin="18,14">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- TOP CONTROLS (Hidden in Full-Screen Graph mode) -->
+        <Border Grid.Row="0" Style="{StaticResource CardStyle}" Padding="12,10" Margin="0,0,0,10"
+                Visibility="{Binding IsGraphFullScreen, Converter={StaticResource BoolToVis}, ConverterParameter=Invert}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="8"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="155"/>
+                        <ColumnDefinition Width="14"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Text="City Hub:" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="12"/>
+                    <ComboBox Grid.Column="2" ItemsSource="{Binding CityHubOptions}" SelectedItem="{Binding SelectedCityHub}"/>
+
+                    <WrapPanel Grid.Column="4" VerticalAlignment="Center">
+                        <CheckBox Content="Strict Bypass (Skip Return-Only on Outbound)" IsChecked="{Binding StrictBypassOnOutbound}" Margin="0,0,12,0" FontWeight="SemiBold"/>
+                        <CheckBox Content="Stop at Last Branch (No Return to H.O.)" IsChecked="{Binding StopAtLastBranch}" Margin="0,0,12,0" FontWeight="SemiBold"
+                                  ToolTip="End route at the final branch instead of returning to Head Office"/>
+                        <CheckBox Content="City Transit Edges" IsChecked="{Binding IncludeCityTransitBranches}" Margin="0,0,12,0"/>
+                        <CheckBox Content="Edge Labels" IsChecked="{Binding ShowEdgeLabels}"/>
+                    </WrapPanel>
+
+                    <StackPanel Grid.Column="5" Orientation="Horizontal">
+                        <Button Content="H.O. Config" Style="{StaticResource SecondaryButtonStyle}" Padding="10,6" Margin="0,0,8,0" Command="{Binding OpenHoConfigCommand}"/>
+                        <!-- Outbound-Only (No Return): show both Run Dijkstra and Run Floyd-Warshall -->
+                        <StackPanel Orientation="Horizontal" Visibility="{Binding IsOutboundOnlyMode, Converter={StaticResource BoolToVis}}">
+                            <Button Content="Run Dijkstra" Style="{StaticResource PrimaryButtonStyle}" Padding="12,6" Margin="0,0,6,0"
+                                    Command="{Binding RunDijkstraOutboundCommand}"
+                                    ToolTip="Compute Outbound-only route using Dijkstra O((V+E) log V)"/>
+                            <Button Content="Run Floyd-Warshall" Style="{StaticResource SecondaryButtonStyle}" Padding="12,6"
+                                    Command="{Binding RunFloydWarshallCommand}"
+                                    ToolTip="Compute Outbound-only route using Floyd-Warshall O(V³)"/>
+                        </StackPanel>
+                        <!-- Return Active: show only Run Floyd-Warshall -->
+                        <Button Content="Run Floyd-Warshall" Style="{StaticResource PrimaryButtonStyle}" Padding="14,6"
+                                Visibility="{Binding IsReturnActive, Converter={StaticResource BoolToVis}}"
+                                Command="{Binding RunFloydWarshallCommand}"
+                                ToolTip="Run Floyd-Warshall on both Outbound and Return legs (supports all-pairs &amp; return constraints)"/>
+                    </StackPanel>
+                </Grid>
+
+                <!-- H.O. Status + Inline Quick Link Setup -->
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Background="{StaticResource WarningBgBrush}" BorderBrush="#FDE68A" BorderThickness="1" CornerRadius="6" Padding="9,5">
+                        <TextBlock Text="{Binding HoStatusBanner}" FontSize="11.5" Foreground="#92400E" TextTrimming="CharacterEllipsis"
+                                   ToolTip="{Binding HoStatusBanner}" VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock Text="Quick H.O. Link:" FontSize="11.5" FontWeight="SemiBold" Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                        <ComboBox Width="175" ItemsSource="{Binding QuickLinkBranchOptions}" SelectedItem="{Binding QuickLinkBranch}" DisplayMemberPath="DisplayLabel"/>
+                        <TextBox Width="65" Margin="6,0" Text="{Binding QuickLinkDistanceText, UpdateSourceTrigger=PropertyChanged}" ToolTip="Distance from H.O. in km"/>
+                        <TextBlock Text="km" VerticalAlignment="Center" FontSize="11.5" Margin="0,0,6,0"/>
+                        <Button Content="Add H.O. Link" Style="{StaticResource TableActionButtonStyle}" Padding="9,5" Command="{Binding AddQuickHoLinkCommand}"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- MAIN WORKSPACE: LEFT (Branch Checklist + Return-Only Tick) | RIGHT (Summary + Table + Graph) -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- LEFT: Branch Picker with true single-click CheckBoxes -->
+            <Border Grid.Column="0" Width="335" Margin="0,0,12,0" Style="{StaticResource CardStyle}" Padding="12"
+                    Visibility="{Binding IsGraphFullScreen, Converter={StaticResource BoolToVis}, ConverterParameter=Invert}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="Select Branches &amp; Return Rule" Style="{StaticResource SectionHeadingStyle}" FontSize="13.5"/>
+                            <TextBlock Text="Tick 'Return' to skip outbound &amp; visit on return" Style="{StaticResource CardSubheadingStyle}" FontSize="11"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+                            <Button Content="Sample" Style="{StaticResource TableActionButtonStyle}" Padding="7,3" Margin="0,0,4,0" Command="{Binding SelectSampleStopsCommand}"/>
+                            <Button Content="Clear" Style="{StaticResource TableActionButtonStyle}" Padding="7,3" Command="{Binding ClearAllStopsCommand}"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBox Grid.Row="1" Margin="0,8,0,0"
+                             Text="{Binding BranchSearchText, UpdateSourceTrigger=PropertyChanged}"
+                             ToolTip="Filter branches by ID, Name, or City Hub"/>
+
+                    <DataGrid Grid.Row="3" ItemsSource="{Binding VisibleBranchStops}"
+                              AutoGenerateColumns="False" CanUserAddRows="False"
+                              IsReadOnly="False" CanUserSortColumns="False"
+                              HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                              SelectionMode="Single" RowHeight="34" FontSize="11.5">
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="Visit" Width="48">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsIncluded, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                  ToolTip="Include branch in route"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="Branch" Width="*">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel VerticalAlignment="Center" Margin="2,0">
+                                            <TextBlock Text="{Binding DisplayTitle}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" ToolTip="{Binding DisplayTitle}"/>
+                                            <TextBlock Text="{Binding HoLinkLabel}" FontSize="9.5" Foreground="#047857"
+                                                       Visibility="{Binding HoLinkLabel, Converter={StaticResource NullOrEmptyToVis}}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="Return" Width="62">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding VisitOnReturnOnly, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                  ToolTip="Skip outbound and visit on return leg back to H.O."/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+
+            <!-- RIGHT: KPIs + Route Steps Table + Interactive Visual Graph -->
+            <Grid Grid.Column="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- KPI & Visit Sequence Summary (hidden in full-screen graph mode) -->
+                <Border Grid.Row="0" Style="{StaticResource CardStyle}" Padding="12,9" Margin="0,0,0,8"
+                        Visibility="{Binding IsGraphFullScreen, Converter={StaticResource BoolToVis}, ConverterParameter=Invert}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="6"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="6"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding FullSequenceText}" FontFamily="{StaticResource MonoFont}" FontSize="12.5"
+                                       FontWeight="Bold" Foreground="{StaticResource BrandPrimaryBrush}" TextWrapping="Wrap"/>
+                            <controls:StatusBadge Grid.Column="1" Text="{Binding AlgorithmParityText}" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                        </Grid>
+
+                        <WrapPanel Grid.Row="2" Orientation="Horizontal">
+                            <TextBlock FontSize="11.5" Margin="0,0,18,0">
+                                <Run Text="Outbound: " Foreground="{StaticResource TextSecondaryBrush}"/><Run Text="{Binding OutboundSummaryText, Mode=OneWay}" FontWeight="Bold" Foreground="#047857"/>
+                            </TextBlock>
+                            <TextBlock FontSize="11.5" Margin="0,0,18,0">
+                                <Run Text="Return: " Foreground="{StaticResource TextSecondaryBrush}"/><Run Text="{Binding ReturnSummaryText, Mode=OneWay}" FontWeight="Bold" Foreground="#C2410C"/>
+                            </TextBlock>
+                            <TextBlock FontSize="11.5" Margin="0,0,18,0">
+                                <Run Text="Round-Trip Total: " Foreground="{StaticResource TextSecondaryBrush}"/><Run Text="{Binding TotalDistanceText, Mode=OneWay}" FontWeight="Bold" Foreground="#0F172A"/>
+                            </TextBlock>
+                            <TextBlock Text="{Binding AlgorithmTimingText}" FontSize="11" Foreground="{StaticResource TextMutedBrush}" VerticalAlignment="Center"/>
+                        </WrapPanel>
+
+                        <!-- Cargo Volume -> Vehicle Suggestion -> Fuel & Cost Bar -->
+                        <Border Grid.Row="4" Background="#F0FDF4" BorderBrush="#BBF7D0" BorderThickness="1" CornerRadius="6" Padding="8,6">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="4"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="68"/>
+                                        <ColumnDefinition Width="12"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Cargo Vol (m³):" FontSize="11.5" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                                    <TextBox Grid.Column="1" Text="{Binding VehicleCost.CargoVolumeText, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter total cargo volume in m³ to auto-suggest a vehicle"/>
+                                    <TextBlock Grid.Column="3" Text="Suggested Vehicle:" FontSize="11.5" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                                    <ComboBox Grid.Column="4" ItemsSource="{Binding VehicleCost.AvailableVehicles}" SelectedItem="{Binding VehicleCost.SelectedVehicle}" DisplayMemberPath="DisplayLabel"/>
+                                    <Button Grid.Column="5" Content="Fleet / Rates" Style="{StaticResource TableActionButtonStyle}" Padding="8,4" Margin="8,0,0,0"
+                                            Command="{Binding OpenVehicleMgmtCommand}"/>
+                                </Grid>
+                                <TextBlock Grid.Row="2" Text="{Binding VehicleCost.FuelCostSummaryText}" FontSize="11.5" FontWeight="Bold"
+                                           Foreground="#065F46" TextWrapping="Wrap"/>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </Border>
+
+                <!-- Leg-by-Leg Route & Algorithm Comparison Table (hidden in full-screen graph mode) -->
+                <Border Grid.Row="1" Height="175" Style="{StaticResource CardStyle}" Padding="10,8" Margin="0,0,0,8"
+                        Visibility="{Binding IsGraphFullScreen, Converter={StaticResource BoolToVis}, ConverterParameter=Invert}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="6"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="Computed Route Steps Table" Style="{StaticResource SectionHeadingStyle}" FontSize="13"/>
+                        <DataGrid Grid.Row="2" ItemsSource="{Binding RouteLegs}" AutoGenerateColumns="False" IsReadOnly="True"
+                                  HeadersVisibility="Column" GridLinesVisibility="Horizontal" FontSize="11.5" RowHeight="27">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="#" Binding="{Binding StepNumber}" Width="34"/>
+                                <DataGridTextColumn Header="Phase" Binding="{Binding Phase}" Width="96"/>
+                                <DataGridTextColumn Header="From" Binding="{Binding FromNodeId}" Width="66"/>
+                                <DataGridTextColumn Header="To" Binding="{Binding ToNodeId}" Width="66"/>
+                                <DataGridTextColumn Header="Computed Path" Binding="{Binding EffectivePathDisplay}" Width="*"/>
+                                <DataGridTextColumn Header="Dij (km)" Binding="{Binding DijkstraDisplayDistanceKm, StringFormat=N3, TargetNullValue=—}" Width="74"/>
+                                <DataGridTextColumn Header="FW (km)" Binding="{Binding FloydWarshallDistanceKm, StringFormat=N3, TargetNullValue=—}" Width="74"/>
+                                <DataGridTextColumn Header="Algorithm" Binding="{Binding Status}" Width="96"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </Border>
+
+                <!-- Full-Screen Mode Compact Header (only visible when expanded) -->
+                <Border Grid.Row="2" Style="{StaticResource CardStyle}" Padding="12,8" Margin="0,0,0,8"
+                        Visibility="{Binding IsGraphFullScreen, Converter={StaticResource BoolToVis}}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="12"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Button Content="← Show Table + Graph" Style="{StaticResource SecondaryButtonStyle}" Padding="10,5"
+                                Command="{Binding ToggleGraphFullScreenCommand}"/>
+                        <TextBlock Grid.Column="2" Text="{Binding FullSequenceText}" FontFamily="{StaticResource MonoFont}" FontSize="12.5"
+                                   FontWeight="Bold" Foreground="{StaticResource BrandPrimaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                        <TextBlock Grid.Column="3" Text="{Binding TotalDistanceText, StringFormat=Total: {0}}" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center" Margin="12,0,0,0"/>
+                    </Grid>
+                </Border>
+
+                <!-- Interactive Graph (expands to 100% height & width in Full-Screen mode) -->
+                <Border Grid.Row="3" Style="{StaticResource CardStyle}" Padding="8">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="6"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding GraphCaptionText}" FontSize="12" FontWeight="SemiBold" Foreground="{StaticResource TextPrimaryBrush}" VerticalAlignment="Center"/>
+                            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                                <TextBlock FontSize="11" Foreground="{StaticResource TextMutedBrush}" VerticalAlignment="Center" Margin="0,0,10,0"
+                                           Text="{Binding SelectedGraphNode.FullName, StringFormat=Selected: {0}, FallbackValue=Click any node to inspect}"/>
+                                <Button Content="{Binding FullScreenButtonText}" Style="{StaticResource TableActionButtonStyle}"
+                                        Padding="9,4" Margin="0,0,6,0" Command="{Binding ToggleGraphFullScreenCommand}"/>
+                                <Button Content="⤢ Pop-Out Window" Style="{StaticResource TableActionButtonStyle}"
+                                        Padding="9,4" Click="PopOutGraph_Click"/>
+                            </StackPanel>
+                        </Grid>
+                        <controls:InteractiveGraphCanvas x:Name="PlannerGraphCanvas"
+                                                         Grid.Row="2"
+                                                         Nodes="{Binding VisualNodes}"
+                                                         Edges="{Binding VisualEdges}"
+                                                         ShowEdgeLabels="{Binding ShowEdgeLabels}"
+                                                         HasActivePath="{Binding HasActivePath}"
+                                                         NodeClickCommand="{Binding NodeClickCommand}"/>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</UserControl>

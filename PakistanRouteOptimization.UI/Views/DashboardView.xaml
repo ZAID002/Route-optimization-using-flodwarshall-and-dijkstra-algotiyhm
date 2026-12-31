@@ -1,0 +1,128 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:PakistanRouteOptimization.UI.Controls">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="24,18">
+        <StackPanel>
+            <!-- Database Empty Prompt (shown when MS SQL PakistanDistribution has not imported Data/ yet) -->
+            <Border Background="{StaticResource WarningBgBrush}" BorderBrush="#FDE68A" BorderThickness="1"
+                    CornerRadius="8" Padding="14,10" Margin="0,0,0,14"
+                    Visibility="{Binding NeedsImport, Converter={StaticResource BoolToVis}}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock FontSize="12.5" Foreground="#92400E" VerticalAlignment="Center" TextWrapping="Wrap">
+                        <Run FontWeight="Bold" Text="MS SQL Database Ready for Initial Import:"/>
+                        <Run Text=" Import Cities.csv, Branches.csv, Customers.csv, and all 16 matrix blocks into MS SQL PakistanDistribution."/>
+                    </TextBlock>
+                    <Button Grid.Column="1" Content="Open Database Import →" Style="{StaticResource PrimaryButtonStyle}"
+                            Margin="12,0,0,0" Command="{Binding GoToImportCommand}"/>
+                </Grid>
+            </Border>
+
+            <!-- KPI Cards -->
+            <UniformGrid Columns="5" Margin="0,0,0,16">
+                <controls:KpiCard Title="CITY HUBS (MS SQL)"
+                                  Value="{Binding CitiesCount}"
+                                  Subtitle="Cities.csv hubs"
+                                  IconGeometry="{StaticResource IconLocation}"
+                                  AccentBrush="#0F766E" AccentBackground="#CCFBF1"
+                                  Margin="0,0,10,0"/>
+                <controls:KpiCard Title="BRANCHES"
+                                  Value="{Binding BranchesCount}"
+                                  Subtitle="{Binding BranchesSubtitle}"
+                                  IconGeometry="{StaticResource IconLocation}"
+                                  AccentBrush="#2563EB" AccentBackground="#DBEAFE"
+                                  Margin="0,0,10,0"/>
+                <controls:KpiCard Title="CUSTOMERS"
+                                  Value="{Binding CustomersCount}"
+                                  Subtitle="{Binding CustomersSubtitle}"
+                                  IconGeometry="{StaticResource IconOrders}"
+                                  AccentBrush="#059669" AccentBackground="#D1FAE5"
+                                  Margin="0,0,10,0"/>
+                <controls:KpiCard Title="DISTANCE MATRIX ROWS"
+                                  Value="{Binding DistanceEdgesCount}"
+                                  Subtitle="{Binding DistanceEdgesSubtitle}"
+                                  IconGeometry="{StaticResource IconGraph}"
+                                  AccentBrush="#7C3AED" AccentBackground="#EDE9FE"
+                                  Margin="0,0,10,0"/>
+                <controls:KpiCard Title="HEAD OFFICE"
+                                  Value="{Binding RunsCount}"
+                                  Subtitle="{Binding HeadOfficeStatus}"
+                                  IconGeometry="{StaticResource IconSettings}"
+                                  AccentBrush="#D97706" AccentBackground="#FEF3C7"/>
+            </UniformGrid>
+
+            <!-- Quick Actions -->
+            <Border Style="{StaticResource CardStyle}" Padding="16" Margin="0,0,0,16">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center" Margin="0,0,16,0">
+                        <TextBlock Text="AOA &amp; Network Actions" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Estimated distances: Haversine × 1.25 (not actual road distances)" Style="{StaticResource CardSubheadingStyle}"/>
+                    </StackPanel>
+                    <WrapPanel Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <Button Content="Database Import" Style="{StaticResource SecondaryButtonStyle}" Margin="0,3,8,3" Command="{Binding GoToImportCommand}"/>
+                        <Button Content="Head Office Config" Style="{StaticResource SecondaryButtonStyle}" Margin="0,3,8,3" Command="{Binding GoToHeadOfficeCommand}"/>
+                        <Button Content="Graph Explorer" Style="{StaticResource AccentButtonStyle}" Margin="0,3,8,3" Command="{Binding GoToGraphExplorerCommand}"/>
+                        <Button Content="Run Dijkstra" Style="{StaticResource SecondaryButtonStyle}" Margin="0,3,8,3" Command="{Binding GoToDijkstraCommand}"/>
+                        <Button Content="Run Floyd-Warshall" Style="{StaticResource SecondaryButtonStyle}" Margin="0,3,8,3" Command="{Binding GoToFloydWarshallCommand}"/>
+                        <Button Content="Compare Algorithms" Style="{StaticResource PrimaryButtonStyle}" Margin="0,3,0,3" Command="{Binding GoToComparisonCommand}"/>
+                    </WrapPanel>
+                </Grid>
+            </Border>
+
+            <!-- Bottom Grid: Recent Algorithm Executions & Top City Hubs -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.45*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Text="Recent Algorithm &amp; Comparison Runs (MS SQL)" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Persisted in RouteExecutionHistory" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+                        <DataGrid ItemsSource="{Binding RecentExecutions}" MaxHeight="300">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Algorithm" Binding="{Binding AlgorithmName}" Width="1.2*"/>
+                                <DataGridTextColumn Header="Mode" Binding="{Binding GraphMode}" Width="125"/>
+                                <DataGridTextColumn Header="Src → Dst" Width="110">
+                                    <DataGridTextColumn.Binding>
+                                        <MultiBinding StringFormat="{}{0} → {1}">
+                                            <Binding Path="SourceNodeId"/>
+                                            <Binding Path="DestinationNodeId"/>
+                                        </MultiBinding>
+                                    </DataGridTextColumn.Binding>
+                                </DataGridTextColumn>
+                                <DataGridTextColumn Header="Est. Dist (km)" Binding="{Binding TotalDistanceKm, StringFormat={}{0:N2}}" Width="95"/>
+                                <DataGridTextColumn Header="Time (ms)" Binding="{Binding ExecutionTimeMs, StringFormat={}{0:N3}}" Width="82"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Text="City Hubs Overview (Cities.csv)" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Top distribution hubs by customer count" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+                        <DataGrid ItemsSource="{Binding TopCityHubs}" MaxHeight="300">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding CityId}" Width="65"/>
+                                <DataGridTextColumn Header="City Hub" Binding="{Binding CityHub}" Width="*"/>
+                                <DataGridTextColumn Header="Branches" Binding="{Binding TotalBranches}" Width="70"/>
+                                <DataGridTextColumn Header="Customers" Binding="{Binding TotalCustomers}" Width="80"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

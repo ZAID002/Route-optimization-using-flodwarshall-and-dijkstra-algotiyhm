@@ -1,0 +1,12 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Controls.StatusBadge"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Root">
+    <Border CornerRadius="12" Padding="9,3"
+            HorizontalAlignment="Left" VerticalAlignment="Center"
+            Background="{Binding Text, ElementName=Root, Converter={StaticResource StatusToBrush}, ConverterParameter=Bg}">
+        <TextBlock Text="{Binding Text, ElementName=Root}"
+                   FontSize="11" FontWeight="SemiBold"
+                   Foreground="{Binding Text, ElementName=Root, Converter={StaticResource StatusToBrush}}"/>
+    </Border>
+</UserControl>

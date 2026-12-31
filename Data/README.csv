@@ -1,0 +1,10 @@
+Item,Description
+Status,"Synthetic research extension, not actual company data"
+City meaning,"20 city-based distribution hubs; original branches assigned to nearest hub geographically, not necessarily physically located in that city"
+Original data,All original matrix entries preserved numerically; original IDs and customer assignments retained
+Expansion,9 modeled branches and 180 synthetic customers; 75 branches and 1500 customers
+New branch coordinates,"Manually selected approximate city-locality points, not verified company facilities"
+Distance,"Haversine x 1.25, radius 6371 km, three decimals; modeled, not road distances"
+Seed,20261130
+Sources,"Uploaded three matrices and earlier conversation Branches.csv, Customers.csv, README.csv"
+Allocation,Original customers remain 20 per original branch; new branches have 8 to 32 customers; hub counts vary

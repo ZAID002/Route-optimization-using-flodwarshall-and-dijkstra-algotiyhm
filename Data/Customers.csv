@@ -1,0 +1,1501 @@
+Customer_ID,Customer_name,Assigned_branch,Market,Type,Synthetic_latitude,Synthetic_longitude,Assigned_distance_km,City_hub,Record_status
+C0001,Synthetic outlet C0001,B001,Mehran Town,Paint dealer,24.845559,67.089609,5.153,Karachi,Original synthetic customer
+C0002,Synthetic outlet C0002,B001,Mehran Town,Paint dealer,24.807597,67.144425,4.858,Karachi,Original synthetic customer
+C0003,Synthetic outlet C0003,B001,Mehran Town,Paint dealer,24.84194,67.127369,0.428,Karachi,Original synthetic customer
+C0004,Synthetic outlet C0004,B001,Mehran Town,Paint dealer,24.821437,67.070425,7.946,Karachi,Original synthetic customer
+C0005,Synthetic outlet C0005,B001,Mehran Town,Workshop,24.861246,67.145737,3.558,Karachi,Original synthetic customer
+C0006,Synthetic outlet C0006,B001,Mehran Town,Cosmetics,24.902803,67.119311,8.833,Karachi,Original synthetic customer
+C0007,Synthetic outlet C0007,B001,Mehran Town,Pharmacy,24.841995,67.098638,3.966,Karachi,Original synthetic customer
+C0008,Synthetic outlet C0008,B001,Mehran Town,Workshop,24.849397,67.085084,5.814,Karachi,Original synthetic customer
+C0009,Synthetic outlet C0009,B001,Mehran Town,Pharmacy,24.854845,67.147014,2.977,Karachi,Original synthetic customer
+C0010,Synthetic outlet C0010,B001,Mehran Town,Pharmacy,24.826848,67.13467,1.921,Karachi,Original synthetic customer
+C0011,Synthetic outlet C0011,B001,Mehran Town,Paint dealer,24.801216,67.175042,7.832,Karachi,Original synthetic customer
+C0012,Synthetic outlet C0012,B001,Mehran Town,Workshop,24.873227,67.111848,5.155,Karachi,Original synthetic customer
+C0013,Synthetic outlet C0013,B001,Mehran Town,Supermarket,24.815354,67.095505,5.538,Karachi,Original synthetic customer
+C0014,Synthetic outlet C0014,B001,Mehran Town,Paint dealer,24.870699,67.061216,9.668,Karachi,Original synthetic customer
+C0015,Synthetic outlet C0015,B001,Mehran Town,Workshop,24.774921,67.156615,9.649,Karachi,Original synthetic customer
+C0016,Synthetic outlet C0016,B001,Mehran Town,Paint dealer,24.848829,67.19757,8.611,Karachi,Original synthetic customer
+C0017,Synthetic outlet C0017,B001,Mehran Town,Grocery,24.825225,67.124187,2.181,Karachi,Original synthetic customer
+C0018,Synthetic outlet C0018,B001,Mehran Town,Cosmetics,24.88037,67.148866,6.095,Karachi,Original synthetic customer
+C0019,Synthetic outlet C0019,B001,Mehran Town,Pharmacy,24.869762,67.068167,8.828,Karachi,Original synthetic customer
+C0020,Synthetic outlet C0020,B001,Mehran Town,Workshop,24.820622,67.106783,3.979,Karachi,Original synthetic customer
+C0021,Synthetic outlet C0021,B002,F.B Area,Grocery,24.930493,67.059318,1.348,Karachi,Original synthetic customer
+C0022,Synthetic outlet C0022,B002,F.B Area,Workshop,24.894067,67.121384,8.179,Karachi,Original synthetic customer
+C0023,Synthetic outlet C0023,B002,F.B Area,Pharmacy,24.965448,67.062719,5.012,Karachi,Original synthetic customer
+C0024,Synthetic outlet C0024,B002,F.B Area,Supermarket,24.962707,67.041327,5.807,Karachi,Original synthetic customer
+C0025,Synthetic outlet C0025,B002,F.B Area,Pharmacy,24.942543,66.993258,9.828,Karachi,Original synthetic customer
+C0026,Synthetic outlet C0026,B002,F.B Area,Paint dealer,24.945252,67.116392,6.219,Karachi,Original synthetic customer
+C0027,Synthetic outlet C0027,B002,F.B Area,Supermarket,24.898574,67.077352,4.465,Karachi,Original synthetic customer
+C0028,Synthetic outlet C0028,B002,F.B Area,Paint dealer,24.957251,67.078488,3.936,Karachi,Original synthetic customer
+C0029,Synthetic outlet C0029,B002,F.B Area,Grocery,24.947887,67.098752,4.395,Karachi,Original synthetic customer
+C0030,Synthetic outlet C0030,B002,F.B Area,Supermarket,24.92555,67.059032,1.515,Karachi,Original synthetic customer
+C0031,Synthetic outlet C0031,B002,F.B Area,Workshop,24.9281,67.006374,8.024,Karachi,Original synthetic customer
+C0032,Synthetic outlet C0032,B002,F.B Area,Workshop,24.989445,67.056422,8.438,Karachi,Original synthetic customer
+C0033,Synthetic outlet C0033,B002,F.B Area,Pharmacy,24.919731,67.09194,3.112,Karachi,Original synthetic customer
+C0034,Synthetic outlet C0034,B002,F.B Area,Supermarket,24.913703,67.089025,3.299,Karachi,Original synthetic customer
+C0035,Synthetic outlet C0035,B002,F.B Area,Supermarket,24.867913,67.083252,8.79,Karachi,Original synthetic customer
+C0036,Synthetic outlet C0036,B002,F.B Area,Cosmetics,24.931618,67.074462,0.606,Karachi,Original synthetic customer
+C0037,Synthetic outlet C0037,B002,F.B Area,Cosmetics,24.956531,67.101132,5.385,Karachi,Original synthetic customer
+C0038,Synthetic outlet C0038,B002,F.B Area,Grocery,24.8956,67.075835,4.838,Karachi,Original synthetic customer
+C0039,Synthetic outlet C0039,B002,F.B Area,Paint dealer,24.937299,67.125091,7.017,Karachi,Original synthetic customer
+C0040,Synthetic outlet C0040,B002,F.B Area,Pharmacy,24.923235,67.056469,1.948,Karachi,Original synthetic customer
+C0041,Synthetic outlet C0041,B003,SITE Area,Pharmacy,24.864793,67.010766,6.807,Karachi,Original synthetic customer
+C0042,Synthetic outlet C0042,B003,SITE Area,Workshop,24.92429,66.962447,4.001,Karachi,Original synthetic customer
+C0043,Synthetic outlet C0043,B003,SITE Area,Paint dealer,24.895999,66.942226,6.329,Karachi,Original synthetic customer
+C0044,Synthetic outlet C0044,B003,SITE Area,Supermarket,24.907909,66.995578,0.761,Karachi,Original synthetic customer
+C0045,Synthetic outlet C0045,B003,SITE Area,Workshop,24.927132,66.956762,4.819,Karachi,Original synthetic customer
+C0046,Synthetic outlet C0046,B003,SITE Area,Supermarket,24.92311,66.94966,5.402,Karachi,Original synthetic customer
+C0047,Synthetic outlet C0047,B003,SITE Area,Cosmetics,24.896665,67.00256,2.438,Karachi,Original synthetic customer
+C0048,Synthetic outlet C0048,B003,SITE Area,Pharmacy,24.907051,67.003241,1.719,Karachi,Original synthetic customer
+C0049,Synthetic outlet C0049,B003,SITE Area,Pharmacy,24.903519,66.974175,2.189,Karachi,Original synthetic customer
+C0050,Synthetic outlet C0050,B003,SITE Area,Supermarket,24.926941,67.012511,3.687,Karachi,Original synthetic customer
+C0051,Synthetic outlet C0051,B003,SITE Area,Cosmetics,24.91291,66.999857,1.307,Karachi,Original synthetic customer
+C0052,Synthetic outlet C0052,B003,SITE Area,Paint dealer,24.978222,66.993484,9.493,Karachi,Original synthetic customer
+C0053,Synthetic outlet C0053,B003,SITE Area,Supermarket,24.917068,66.957012,4.273,Karachi,Original synthetic customer
+C0054,Synthetic outlet C0054,B003,SITE Area,Workshop,24.880064,66.934322,8.16,Karachi,Original synthetic customer
+C0055,Synthetic outlet C0055,B003,SITE Area,Cosmetics,24.890493,66.915693,9.753,Karachi,Original synthetic customer
+C0056,Synthetic outlet C0056,B003,SITE Area,Grocery,24.91159,66.981031,1.152,Karachi,Original synthetic customer
+C0057,Synthetic outlet C0057,B003,SITE Area,Paint dealer,24.863762,67.003455,6.647,Karachi,Original synthetic customer
+C0058,Synthetic outlet C0058,B003,SITE Area,Cosmetics,24.852751,66.960918,8.762,Karachi,Original synthetic customer
+C0059,Synthetic outlet C0059,B003,SITE Area,Supermarket,24.939759,67.029569,6.48,Karachi,Original synthetic customer
+C0060,Synthetic outlet C0060,B003,SITE Area,Supermarket,24.934371,67.013554,4.504,Karachi,Original synthetic customer
+C0061,Synthetic outlet C0061,B004,Malir,Pharmacy,24.874035,67.158737,4.524,Karachi,Original synthetic customer
+C0062,Synthetic outlet C0062,B004,Malir,Cosmetics,24.884902,67.191032,0.72,Karachi,Original synthetic customer
+C0063,Synthetic outlet C0063,B004,Malir,Cosmetics,24.853574,67.172557,5.52,Karachi,Original synthetic customer
+C0064,Synthetic outlet C0064,B004,Malir,Supermarket,24.896728,67.11153,9.938,Karachi,Original synthetic customer
+C0065,Synthetic outlet C0065,B004,Malir,Pharmacy,24.844223,67.132984,9.601,Karachi,Original synthetic customer
+C0066,Synthetic outlet C0066,B004,Malir,Supermarket,24.884813,67.187999,0.764,Karachi,Original synthetic customer
+C0067,Synthetic outlet C0067,B004,Malir,Supermarket,24.841957,67.169343,7.168,Karachi,Original synthetic customer
+C0068,Synthetic outlet C0068,B004,Malir,Supermarket,24.882155,67.214528,3.279,Karachi,Original synthetic customer
+C0069,Synthetic outlet C0069,B004,Malir,Pharmacy,24.954006,67.203843,9.066,Karachi,Original synthetic customer
+C0070,Synthetic outlet C0070,B004,Malir,Cosmetics,24.884632,67.192485,0.809,Karachi,Original synthetic customer
+C0071,Synthetic outlet C0071,B004,Malir,Pharmacy,24.904897,67.262588,9.383,Karachi,Original synthetic customer
+C0072,Synthetic outlet C0072,B004,Malir,Cosmetics,24.839062,67.226354,8.435,Karachi,Original synthetic customer
+C0073,Synthetic outlet C0073,B004,Malir,Grocery,24.896554,67.180489,1.506,Karachi,Original synthetic customer
+C0074,Synthetic outlet C0074,B004,Malir,Supermarket,24.890689,67.197502,0.951,Karachi,Original synthetic customer
+C0075,Synthetic outlet C0075,B004,Malir,Paint dealer,24.946483,67.213899,8.409,Karachi,Original synthetic customer
+C0076,Synthetic outlet C0076,B004,Malir,Paint dealer,24.887358,67.204575,1.874,Karachi,Original synthetic customer
+C0077,Synthetic outlet C0077,B004,Malir,Paint dealer,24.879251,67.232169,5.523,Karachi,Original synthetic customer
+C0078,Synthetic outlet C0078,B004,Malir,Paint dealer,24.855252,67.128019,9.188,Karachi,Original synthetic customer
+C0079,Synthetic outlet C0079,B004,Malir,Grocery,24.850677,67.17377,5.836,Karachi,Original synthetic customer
+C0080,Synthetic outlet C0080,B004,Malir,Supermarket,24.896385,67.157454,4.198,Karachi,Original synthetic customer
+C0081,Synthetic outlet C0081,B005,Ahsanabad,Cosmetics,25.002816,67.098253,4.658,Karachi,Original synthetic customer
+C0082,Synthetic outlet C0082,B005,Ahsanabad,Paint dealer,25.014119,67.134328,0.983,Karachi,Original synthetic customer
+C0083,Synthetic outlet C0083,B005,Ahsanabad,Cosmetics,25.047318,67.059126,9.7,Karachi,Original synthetic customer
+C0084,Synthetic outlet C0084,B005,Ahsanabad,Workshop,25.032064,67.153165,3.365,Karachi,Original synthetic customer
+C0085,Synthetic outlet C0085,B005,Ahsanabad,Pharmacy,25.03565,67.132482,2.198,Karachi,Original synthetic customer
+C0086,Synthetic outlet C0086,B005,Ahsanabad,Grocery,25.038998,67.143316,3.128,Karachi,Original synthetic customer
+C0087,Synthetic outlet C0087,B005,Ahsanabad,Grocery,25.007995,67.054491,9.656,Karachi,Original synthetic customer
+C0088,Synthetic outlet C0088,B005,Ahsanabad,Cosmetics,25.011037,67.132416,1.282,Karachi,Original synthetic customer
+C0089,Synthetic outlet C0089,B005,Ahsanabad,Cosmetics,25.053201,67.188782,8.723,Karachi,Original synthetic customer
+C0090,Synthetic outlet C0090,B005,Ahsanabad,Pharmacy,24.968289,67.129626,7.188,Karachi,Original synthetic customer
+C0091,Synthetic outlet C0091,B005,Ahsanabad,Paint dealer,25.054657,67.184298,8.364,Karachi,Original synthetic customer
+C0092,Synthetic outlet C0092,B005,Ahsanabad,Paint dealer,24.996745,67.056832,9.767,Karachi,Original synthetic customer
+C0093,Synthetic outlet C0093,B005,Ahsanabad,Supermarket,24.962446,67.152336,8.48,Karachi,Original synthetic customer
+C0094,Synthetic outlet C0094,B005,Ahsanabad,Pharmacy,24.970116,67.181013,9.454,Karachi,Original synthetic customer
+C0095,Synthetic outlet C0095,B005,Ahsanabad,Paint dealer,25.016347,67.142018,1.597,Karachi,Original synthetic customer
+C0096,Synthetic outlet C0096,B005,Ahsanabad,Paint dealer,24.980507,67.083438,8.033,Karachi,Original synthetic customer
+C0097,Synthetic outlet C0097,B005,Ahsanabad,Pharmacy,24.993842,67.164089,5.626,Karachi,Original synthetic customer
+C0098,Synthetic outlet C0098,B005,Ahsanabad,Pharmacy,25.054369,67.153298,5.606,Karachi,Original synthetic customer
+C0099,Synthetic outlet C0099,B005,Ahsanabad,Supermarket,25.067895,67.178421,9.028,Karachi,Original synthetic customer
+C0100,Synthetic outlet C0100,B005,Ahsanabad,Cosmetics,25.087994,67.111675,9.728,Karachi,Original synthetic customer
+C0101,Synthetic outlet C0101,B006,Korangi,Grocery,24.853239,67.12916,7.159,Karachi,Original synthetic customer
+C0102,Synthetic outlet C0102,B006,Korangi,Workshop,24.798769,67.122161,5.023,Karachi,Original synthetic customer
+C0103,Synthetic outlet C0103,B006,Korangi,Supermarket,24.806585,67.1976,4.768,Karachi,Original synthetic customer
+C0104,Synthetic outlet C0104,B006,Korangi,Supermarket,24.838899,67.153754,4.093,Karachi,Original synthetic customer
+C0105,Synthetic outlet C0105,B006,Korangi,Grocery,24.814983,67.129939,3.855,Karachi,Original synthetic customer
+C0106,Synthetic outlet C0106,B006,Korangi,Workshop,24.803844,67.127871,4.143,Karachi,Original synthetic customer
+C0107,Synthetic outlet C0107,B006,Korangi,Pharmacy,24.801535,67.163071,1.239,Karachi,Original synthetic customer
+C0108,Synthetic outlet C0108,B006,Korangi,Workshop,24.808877,67.168793,1.12,Karachi,Original synthetic customer
+C0109,Synthetic outlet C0109,B006,Korangi,Supermarket,24.856615,67.195574,7.881,Karachi,Original synthetic customer
+C0110,Synthetic outlet C0110,B006,Korangi,Workshop,24.837491,67.138739,4.668,Karachi,Original synthetic customer
+C0111,Synthetic outlet C0111,B006,Korangi,Pharmacy,24.745433,67.18028,9.332,Karachi,Original synthetic customer
+C0112,Synthetic outlet C0112,B006,Korangi,Grocery,24.823296,67.207472,6.268,Karachi,Original synthetic customer
+C0113,Synthetic outlet C0113,B006,Korangi,Paint dealer,24.808232,67.16531,0.714,Karachi,Original synthetic customer
+C0114,Synthetic outlet C0114,B006,Korangi,Paint dealer,24.798045,67.152844,1.891,Karachi,Original synthetic customer
+C0115,Synthetic outlet C0115,B006,Korangi,Cosmetics,24.817526,67.176732,2.356,Karachi,Original synthetic customer
+C0116,Synthetic outlet C0116,B006,Korangi,Grocery,24.853625,67.0993,9.767,Karachi,Original synthetic customer
+C0117,Synthetic outlet C0117,B006,Korangi,Workshop,24.810955,67.140372,2.48,Karachi,Original synthetic customer
+C0118,Synthetic outlet C0118,B006,Korangi,Supermarket,24.802675,67.118462,5.339,Karachi,Original synthetic customer
+C0119,Synthetic outlet C0119,B006,Korangi,Workshop,24.748531,67.19077,9.385,Karachi,Original synthetic customer
+C0120,Synthetic outlet C0120,B006,Korangi,Workshop,24.760973,67.104419,9.779,Karachi,Original synthetic customer
+C0121,Synthetic outlet C0121,B007,Gwadar,Workshop,25.103536,62.309386,2.65,Gwadar,Original synthetic customer
+C0122,Synthetic outlet C0122,B007,Gwadar,Paint dealer,25.11641,62.314554,0.848,Gwadar,Original synthetic customer
+C0123,Synthetic outlet C0123,B007,Gwadar,Paint dealer,25.131501,62.327453,1.853,Gwadar,Original synthetic customer
+C0124,Synthetic outlet C0124,B007,Gwadar,Cosmetics,25.113885,62.323948,0.985,Gwadar,Original synthetic customer
+C0125,Synthetic outlet C0125,B007,Gwadar,Grocery,25.135658,62.324628,2.253,Gwadar,Original synthetic customer
+C0126,Synthetic outlet C0126,B007,Gwadar,Supermarket,25.077962,62.321753,5.847,Gwadar,Original synthetic customer
+C0127,Synthetic outlet C0127,B007,Gwadar,Paint dealer,25.088312,62.383776,9.156,Gwadar,Original synthetic customer
+C0128,Synthetic outlet C0128,B007,Gwadar,Paint dealer,25.144548,62.354744,5.546,Gwadar,Original synthetic customer
+C0129,Synthetic outlet C0129,B007,Gwadar,Cosmetics,25.156663,62.350773,6.4,Gwadar,Original synthetic customer
+C0130,Synthetic outlet C0130,B007,Gwadar,Paint dealer,25.105789,62.310363,2.318,Gwadar,Original synthetic customer
+C0131,Synthetic outlet C0131,B007,Gwadar,Grocery,25.147816,62.376392,8.081,Gwadar,Original synthetic customer
+C0132,Synthetic outlet C0132,B007,Gwadar,Supermarket,25.160535,62.297224,6.321,Gwadar,Original synthetic customer
+C0133,Synthetic outlet C0133,B007,Gwadar,Cosmetics,25.065403,62.286339,8.691,Gwadar,Original synthetic customer
+C0134,Synthetic outlet C0134,B007,Gwadar,Workshop,25.080891,62.381959,9.506,Gwadar,Original synthetic customer
+C0135,Synthetic outlet C0135,B007,Gwadar,Pharmacy,25.097465,62.304006,3.723,Gwadar,Original synthetic customer
+C0136,Synthetic outlet C0136,B007,Gwadar,Pharmacy,25.128878,62.321415,1.247,Gwadar,Original synthetic customer
+C0137,Synthetic outlet C0137,B007,Gwadar,Supermarket,25.137724,62.314784,2.549,Gwadar,Original synthetic customer
+C0138,Synthetic outlet C0138,B007,Gwadar,Pharmacy,25.087188,62.324045,4.589,Gwadar,Original synthetic customer
+C0139,Synthetic outlet C0139,B007,Gwadar,Cosmetics,25.133925,62.246275,9.477,Gwadar,Original synthetic customer
+C0140,Synthetic outlet C0140,B007,Gwadar,Cosmetics,25.145077,62.335854,4.016,Gwadar,Original synthetic customer
+C0141,Synthetic outlet C0141,B008,Hyderabad,Paint dealer,25.344127,68.375195,7.793,Hyderabad,Original synthetic customer
+C0142,Synthetic outlet C0142,B008,Hyderabad,Workshop,25.359945,68.372591,5.577,Hyderabad,Original synthetic customer
+C0143,Synthetic outlet C0143,B008,Hyderabad,Grocery,25.414199,68.363526,2.134,Hyderabad,Original synthetic customer
+C0144,Synthetic outlet C0144,B008,Hyderabad,Pharmacy,25.37758,68.357992,3.462,Hyderabad,Original synthetic customer
+C0145,Synthetic outlet C0145,B008,Hyderabad,Pharmacy,25.352736,68.378793,6.662,Hyderabad,Original synthetic customer
+C0146,Synthetic outlet C0146,B008,Hyderabad,Pharmacy,25.394753,68.424251,6.851,Hyderabad,Original synthetic customer
+C0147,Synthetic outlet C0147,B008,Hyderabad,Paint dealer,25.383915,68.401643,4.559,Hyderabad,Original synthetic customer
+C0148,Synthetic outlet C0148,B008,Hyderabad,Grocery,25.381626,68.367343,2.576,Hyderabad,Original synthetic customer
+C0149,Synthetic outlet C0149,B008,Hyderabad,Grocery,25.351148,68.391832,7.323,Hyderabad,Original synthetic customer
+C0150,Synthetic outlet C0150,B008,Hyderabad,Workshop,25.414259,68.372157,2.0,Hyderabad,Original synthetic customer
+C0151,Synthetic outlet C0151,B008,Hyderabad,Workshop,25.431158,68.303626,9.391,Hyderabad,Original synthetic customer
+C0152,Synthetic outlet C0152,B008,Hyderabad,Pharmacy,25.412483,68.359441,2.184,Hyderabad,Original synthetic customer
+C0153,Synthetic outlet C0153,B008,Hyderabad,Pharmacy,25.406444,68.378651,1.408,Hyderabad,Original synthetic customer
+C0154,Synthetic outlet C0154,B008,Hyderabad,Cosmetics,25.364964,68.356305,5.165,Hyderabad,Original synthetic customer
+C0155,Synthetic outlet C0155,B008,Hyderabad,Cosmetics,25.430018,68.397,5.376,Hyderabad,Original synthetic customer
+C0156,Synthetic outlet C0156,B008,Hyderabad,Workshop,25.382217,68.332971,5.266,Hyderabad,Original synthetic customer
+C0157,Synthetic outlet C0157,B008,Hyderabad,Supermarket,25.393578,68.405757,4.578,Hyderabad,Original synthetic customer
+C0158,Synthetic outlet C0158,B008,Hyderabad,Grocery,25.361425,68.303268,9.949,Hyderabad,Original synthetic customer
+C0159,Synthetic outlet C0159,B008,Hyderabad,Supermarket,25.394761,68.33016,5.055,Hyderabad,Original synthetic customer
+C0160,Synthetic outlet C0160,B008,Hyderabad,Cosmetics,25.404184,68.330647,4.975,Hyderabad,Original synthetic customer
+C0161,Synthetic outlet C0161,B009,Badin,Cosmetics,24.674868,68.861993,4.435,Hyderabad,Original synthetic customer
+C0162,Synthetic outlet C0162,B009,Badin,Cosmetics,24.656329,68.835941,1.018,Hyderabad,Original synthetic customer
+C0163,Synthetic outlet C0163,B009,Badin,Workshop,24.655426,68.887775,6.082,Hyderabad,Original synthetic customer
+C0164,Synthetic outlet C0164,B009,Badin,Paint dealer,24.667975,68.844737,2.569,Hyderabad,Original synthetic customer
+C0165,Synthetic outlet C0165,B009,Badin,Pharmacy,24.605906,68.82259,6.512,Hyderabad,Original synthetic customer
+C0166,Synthetic outlet C0166,B009,Badin,Supermarket,24.645717,68.84496,0.864,Hyderabad,Original synthetic customer
+C0167,Synthetic outlet C0167,B009,Badin,Paint dealer,24.683956,68.77181,9.821,Hyderabad,Original synthetic customer
+C0168,Synthetic outlet C0168,B009,Badin,Supermarket,24.662588,68.803859,4.889,Hyderabad,Original synthetic customer
+C0169,Synthetic outlet C0169,B009,Badin,Supermarket,24.623471,68.905026,9.005,Hyderabad,Original synthetic customer
+C0170,Synthetic outlet C0170,B009,Badin,Pharmacy,24.684079,68.828565,4.952,Hyderabad,Original synthetic customer
+C0171,Synthetic outlet C0171,B009,Badin,Pharmacy,24.648252,68.847316,0.956,Hyderabad,Original synthetic customer
+C0172,Synthetic outlet C0172,B009,Badin,Paint dealer,24.590635,68.833805,8.288,Hyderabad,Original synthetic customer
+C0173,Synthetic outlet C0173,B009,Badin,Workshop,24.648217,68.892314,6.613,Hyderabad,Original synthetic customer
+C0174,Synthetic outlet C0174,B009,Badin,Paint dealer,24.702303,68.815534,7.899,Hyderabad,Original synthetic customer
+C0175,Synthetic outlet C0175,B009,Badin,Pharmacy,24.666534,68.870593,4.496,Hyderabad,Original synthetic customer
+C0176,Synthetic outlet C0176,B009,Badin,Grocery,24.695018,68.854365,6.515,Hyderabad,Original synthetic customer
+C0177,Synthetic outlet C0177,B009,Badin,Grocery,24.593096,68.867036,8.616,Hyderabad,Original synthetic customer
+C0178,Synthetic outlet C0178,B009,Badin,Supermarket,24.696342,68.837555,6.449,Hyderabad,Original synthetic customer
+C0179,Synthetic outlet C0179,B009,Badin,Cosmetics,24.670807,68.821461,3.721,Hyderabad,Original synthetic customer
+C0180,Synthetic outlet C0180,B009,Badin,Workshop,24.649575,68.786557,6.752,Hyderabad,Original synthetic customer
+C0181,Synthetic outlet C0181,B010,Thatta,Workshop,24.788081,67.88565,6.842,Karachi,Original synthetic customer
+C0182,Synthetic outlet C0182,B010,Thatta,Grocery,24.804273,67.872682,9.621,Karachi,Original synthetic customer
+C0183,Synthetic outlet C0183,B010,Thatta,Paint dealer,24.721817,67.916306,3.945,Karachi,Original synthetic customer
+C0184,Synthetic outlet C0184,B010,Thatta,Pharmacy,24.737067,67.952387,4.466,Karachi,Original synthetic customer
+C0185,Synthetic outlet C0185,B010,Thatta,Pharmacy,24.758125,67.855722,8.192,Karachi,Original synthetic customer
+C0186,Synthetic outlet C0186,B010,Thatta,Cosmetics,24.730123,67.884707,5.242,Karachi,Original synthetic customer
+C0187,Synthetic outlet C0187,B010,Thatta,Grocery,24.712349,67.962152,7.464,Karachi,Original synthetic customer
+C0188,Synthetic outlet C0188,B010,Thatta,Supermarket,24.778624,67.941271,4.8,Karachi,Original synthetic customer
+C0189,Synthetic outlet C0189,B010,Thatta,Cosmetics,24.749645,67.900602,2.449,Karachi,Original synthetic customer
+C0190,Synthetic outlet C0190,B010,Thatta,Pharmacy,24.745753,67.979606,7.547,Karachi,Original synthetic customer
+C0191,Synthetic outlet C0191,B010,Thatta,Cosmetics,24.760863,67.914984,1.637,Karachi,Original synthetic customer
+C0192,Synthetic outlet C0192,B010,Thatta,Supermarket,24.750933,67.938083,2.286,Karachi,Original synthetic customer
+C0193,Synthetic outlet C0193,B010,Thatta,Paint dealer,24.783055,67.955397,6.408,Karachi,Original synthetic customer
+C0194,Synthetic outlet C0194,B010,Thatta,Pharmacy,24.776561,67.867658,7.568,Karachi,Original synthetic customer
+C0195,Synthetic outlet C0195,B010,Thatta,Grocery,24.786913,67.978462,8.987,Karachi,Original synthetic customer
+C0196,Synthetic outlet C0196,B010,Thatta,Cosmetics,24.759275,67.941449,2.999,Karachi,Original synthetic customer
+C0197,Synthetic outlet C0197,B010,Thatta,Pharmacy,24.741591,67.913328,1.441,Karachi,Original synthetic customer
+C0198,Synthetic outlet C0198,B010,Thatta,Paint dealer,24.798585,67.866185,9.577,Karachi,Original synthetic customer
+C0199,Synthetic outlet C0199,B010,Thatta,Grocery,24.754422,67.933918,1.861,Karachi,Original synthetic customer
+C0200,Synthetic outlet C0200,B010,Thatta,Cosmetics,24.743937,67.936761,2.277,Karachi,Original synthetic customer
+C0201,Synthetic outlet C0201,B011,Shahdadpur,Workshop,25.933919,68.594944,3.179,Nawabshah,Original synthetic customer
+C0202,Synthetic outlet C0202,B011,Shahdadpur,Grocery,25.96874,68.612291,5.47,Nawabshah,Original synthetic customer
+C0203,Synthetic outlet C0203,B011,Shahdadpur,Pharmacy,25.866172,68.61967,8.872,Nawabshah,Original synthetic customer
+C0204,Synthetic outlet C0204,B011,Shahdadpur,Workshop,25.964234,68.668392,7.696,Nawabshah,Original synthetic customer
+C0205,Synthetic outlet C0205,B011,Shahdadpur,Cosmetics,25.981536,68.625033,7.191,Nawabshah,Original synthetic customer
+C0206,Synthetic outlet C0206,B011,Shahdadpur,Pharmacy,25.93189,68.636354,2.061,Nawabshah,Original synthetic customer
+C0207,Synthetic outlet C0207,B011,Shahdadpur,Pharmacy,25.948571,68.642504,3.818,Nawabshah,Original synthetic customer
+C0208,Synthetic outlet C0208,B011,Shahdadpur,Paint dealer,25.914271,68.584214,4.979,Nawabshah,Original synthetic customer
+C0209,Synthetic outlet C0209,B011,Shahdadpur,Workshop,25.939306,68.629945,1.794,Nawabshah,Original synthetic customer
+C0210,Synthetic outlet C0210,B011,Shahdadpur,Supermarket,25.908386,68.619044,3.007,Nawabshah,Original synthetic customer
+C0211,Synthetic outlet C0211,B011,Shahdadpur,Supermarket,25.921749,68.594885,3.342,Nawabshah,Original synthetic customer
+C0212,Synthetic outlet C0212,B011,Shahdadpur,Paint dealer,25.919952,68.613756,1.6,Nawabshah,Original synthetic customer
+C0213,Synthetic outlet C0213,B011,Shahdadpur,Pharmacy,25.942662,68.66313,5.671,Nawabshah,Original synthetic customer
+C0214,Synthetic outlet C0214,B011,Shahdadpur,Pharmacy,25.947184,68.565989,7.161,Nawabshah,Original synthetic customer
+C0215,Synthetic outlet C0215,B011,Shahdadpur,Paint dealer,25.928374,68.611813,1.048,Nawabshah,Original synthetic customer
+C0216,Synthetic outlet C0216,B011,Shahdadpur,Pharmacy,25.927509,68.580052,5.006,Nawabshah,Original synthetic customer
+C0217,Synthetic outlet C0217,B011,Shahdadpur,Paint dealer,25.968648,68.666392,7.904,Nawabshah,Original synthetic customer
+C0218,Synthetic outlet C0218,B011,Shahdadpur,Supermarket,25.968832,68.662522,7.575,Nawabshah,Original synthetic customer
+C0219,Synthetic outlet C0219,B011,Shahdadpur,Workshop,25.983117,68.591081,8.22,Nawabshah,Original synthetic customer
+C0220,Synthetic outlet C0220,B011,Shahdadpur,Grocery,25.903012,68.642503,4.689,Nawabshah,Original synthetic customer
+C0221,Synthetic outlet C0221,B012,Nawabshah,Workshop,26.231271,68.472979,8.272,Nawabshah,Original synthetic customer
+C0222,Synthetic outlet C0222,B012,Nawabshah,Pharmacy,26.230681,68.411547,2.692,Nawabshah,Original synthetic customer
+C0223,Synthetic outlet C0223,B012,Nawabshah,Grocery,26.23559,68.38365,3.847,Nawabshah,Original synthetic customer
+C0224,Synthetic outlet C0224,B012,Nawabshah,Paint dealer,26.264334,68.405424,2.072,Nawabshah,Original synthetic customer
+C0225,Synthetic outlet C0225,B012,Nawabshah,Cosmetics,26.242039,68.448078,4.874,Nawabshah,Original synthetic customer
+C0226,Synthetic outlet C0226,B012,Nawabshah,Workshop,26.276577,68.394853,4.149,Nawabshah,Original synthetic customer
+C0227,Synthetic outlet C0227,B012,Nawabshah,Grocery,26.269145,68.413362,2.694,Nawabshah,Original synthetic customer
+C0228,Synthetic outlet C0228,B012,Nawabshah,Grocery,26.198506,68.389258,7.61,Nawabshah,Original synthetic customer
+C0229,Synthetic outlet C0229,B012,Nawabshah,Cosmetics,26.233726,68.389687,3.396,Nawabshah,Original synthetic customer
+C0230,Synthetic outlet C0230,B012,Nawabshah,Workshop,26.266983,68.424862,3.001,Nawabshah,Original synthetic customer
+C0231,Synthetic outlet C0231,B012,Nawabshah,Supermarket,26.257478,68.420123,1.635,Nawabshah,Original synthetic customer
+C0232,Synthetic outlet C0232,B012,Nawabshah,Paint dealer,26.221098,68.427946,4.598,Nawabshah,Original synthetic customer
+C0233,Synthetic outlet C0233,B012,Nawabshah,Workshop,26.273146,68.40444,3.291,Nawabshah,Original synthetic customer
+C0234,Synthetic outlet C0234,B012,Nawabshah,Workshop,26.226725,68.392117,3.929,Nawabshah,Original synthetic customer
+C0235,Synthetic outlet C0235,B012,Nawabshah,Cosmetics,26.267378,68.401326,2.646,Nawabshah,Original synthetic customer
+C0236,Synthetic outlet C0236,B012,Nawabshah,Paint dealer,26.268604,68.351639,7.721,Nawabshah,Original synthetic customer
+C0237,Synthetic outlet C0237,B012,Nawabshah,Cosmetics,26.184309,68.425217,9.326,Nawabshah,Original synthetic customer
+C0238,Synthetic outlet C0238,B012,Nawabshah,Paint dealer,26.258056,68.36953,5.168,Nawabshah,Original synthetic customer
+C0239,Synthetic outlet C0239,B012,Nawabshah,Cosmetics,26.296926,68.415891,6.564,Nawabshah,Original synthetic customer
+C0240,Synthetic outlet C0240,B012,Nawabshah,Cosmetics,26.29856,68.454322,8.722,Nawabshah,Original synthetic customer
+C0241,Synthetic outlet C0241,B013,Umerkot,Supermarket,25.394393,69.670155,9.989,Mirpurkhas,Original synthetic customer
+C0242,Synthetic outlet C0242,B013,Umerkot,Cosmetics,25.373099,69.692144,6.28,Mirpurkhas,Original synthetic customer
+C0243,Synthetic outlet C0243,B013,Umerkot,Paint dealer,25.367001,69.81075,8.939,Mirpurkhas,Original synthetic customer
+C0244,Synthetic outlet C0244,B013,Umerkot,Workshop,25.295608,69.726057,9.12,Mirpurkhas,Original synthetic customer
+C0245,Synthetic outlet C0245,B013,Umerkot,Cosmetics,25.314791,69.700693,7.992,Mirpurkhas,Original synthetic customer
+C0246,Synthetic outlet C0246,B013,Umerkot,Grocery,25.383335,69.711701,4.812,Mirpurkhas,Original synthetic customer
+C0247,Synthetic outlet C0247,B013,Umerkot,Cosmetics,25.353368,69.734446,1.156,Mirpurkhas,Original synthetic customer
+C0248,Synthetic outlet C0248,B013,Umerkot,Pharmacy,25.356766,69.742191,0.527,Mirpurkhas,Original synthetic customer
+C0249,Synthetic outlet C0249,B013,Umerkot,Grocery,25.334857,69.768105,4.968,Mirpurkhas,Original synthetic customer
+C0250,Synthetic outlet C0250,B013,Umerkot,Grocery,25.327006,69.758345,5.132,Mirpurkhas,Original synthetic customer
+C0251,Synthetic outlet C0251,B013,Umerkot,Cosmetics,25.342139,69.712093,4.295,Mirpurkhas,Original synthetic customer
+C0252,Synthetic outlet C0252,B013,Umerkot,Workshop,25.388292,69.70558,5.844,Mirpurkhas,Original synthetic customer
+C0253,Synthetic outlet C0253,B013,Umerkot,Cosmetics,25.320773,69.752935,5.689,Mirpurkhas,Original synthetic customer
+C0254,Synthetic outlet C0254,B013,Umerkot,Supermarket,25.360823,69.807089,8.427,Mirpurkhas,Original synthetic customer
+C0255,Synthetic outlet C0255,B013,Umerkot,Grocery,25.360856,69.751272,1.421,Mirpurkhas,Original synthetic customer
+C0256,Synthetic outlet C0256,B013,Umerkot,Paint dealer,25.359542,69.719766,2.542,Mirpurkhas,Original synthetic customer
+C0257,Synthetic outlet C0257,B013,Umerkot,Grocery,25.383399,69.681732,8.008,Mirpurkhas,Original synthetic customer
+C0258,Synthetic outlet C0258,B013,Umerkot,Workshop,25.408454,69.78176,8.536,Mirpurkhas,Original synthetic customer
+C0259,Synthetic outlet C0259,B013,Umerkot,Paint dealer,25.425415,69.772189,9.95,Mirpurkhas,Original synthetic customer
+C0260,Synthetic outlet C0260,B013,Umerkot,Workshop,25.30765,69.700947,8.776,Mirpurkhas,Original synthetic customer
+C0261,Synthetic outlet C0261,B014,Mirpurkhas,Pharmacy,25.569046,69.06666,8.941,Mirpurkhas,Original synthetic customer
+C0262,Synthetic outlet C0262,B014,Mirpurkhas,Grocery,25.541061,68.985815,3.401,Mirpurkhas,Original synthetic customer
+C0263,Synthetic outlet C0263,B014,Mirpurkhas,Pharmacy,25.518709,69.041409,4.241,Mirpurkhas,Original synthetic customer
+C0264,Synthetic outlet C0264,B014,Mirpurkhas,Paint dealer,25.54315,69.028517,2.955,Mirpurkhas,Original synthetic customer
+C0265,Synthetic outlet C0265,B014,Mirpurkhas,Pharmacy,25.569285,68.986403,6.211,Mirpurkhas,Original synthetic customer
+C0266,Synthetic outlet C0266,B014,Mirpurkhas,Workshop,25.56427,69.074728,9.412,Mirpurkhas,Original synthetic customer
+C0267,Synthetic outlet C0267,B014,Mirpurkhas,Grocery,25.524251,69.038738,3.692,Mirpurkhas,Original synthetic customer
+C0268,Synthetic outlet C0268,B014,Mirpurkhas,Grocery,25.553492,69.047606,5.736,Mirpurkhas,Original synthetic customer
+C0269,Synthetic outlet C0269,B014,Mirpurkhas,Pharmacy,25.547366,69.027075,3.227,Mirpurkhas,Original synthetic customer
+C0270,Synthetic outlet C0270,B014,Mirpurkhas,Paint dealer,25.544328,69.012123,2.009,Mirpurkhas,Original synthetic customer
+C0271,Synthetic outlet C0271,B014,Mirpurkhas,Cosmetics,25.545241,69.016129,2.254,Mirpurkhas,Original synthetic customer
+C0272,Synthetic outlet C0272,B014,Mirpurkhas,Supermarket,25.53306,69.016618,0.933,Mirpurkhas,Original synthetic customer
+C0273,Synthetic outlet C0273,B014,Mirpurkhas,Cosmetics,25.594618,69.034975,9.512,Mirpurkhas,Original synthetic customer
+C0274,Synthetic outlet C0274,B014,Mirpurkhas,Cosmetics,25.504286,68.991631,4.252,Mirpurkhas,Original synthetic customer
+C0275,Synthetic outlet C0275,B014,Mirpurkhas,Cosmetics,25.504505,68.949264,8.402,Mirpurkhas,Original synthetic customer
+C0276,Synthetic outlet C0276,B014,Mirpurkhas,Cosmetics,25.490855,69.044241,6.932,Mirpurkhas,Original synthetic customer
+C0277,Synthetic outlet C0277,B014,Mirpurkhas,Grocery,25.523376,69.026124,2.222,Mirpurkhas,Original synthetic customer
+C0278,Synthetic outlet C0278,B014,Mirpurkhas,Pharmacy,25.515158,69.009532,2.064,Mirpurkhas,Original synthetic customer
+C0279,Synthetic outlet C0279,B014,Mirpurkhas,Cosmetics,25.571667,68.963812,8.191,Mirpurkhas,Original synthetic customer
+C0280,Synthetic outlet C0280,B014,Mirpurkhas,Grocery,25.54248,68.991243,2.923,Mirpurkhas,Original synthetic customer
+C0281,Synthetic outlet C0281,B015,Nowshehro Feroz,Supermarket,26.903493,68.139947,9.165,Nawabshah,Original synthetic customer
+C0282,Synthetic outlet C0282,B015,Nowshehro Feroz,Grocery,26.845172,68.132626,1.723,Nawabshah,Original synthetic customer
+C0283,Synthetic outlet C0283,B015,Nowshehro Feroz,Paint dealer,26.844128,68.175426,6.898,Nawabshah,Original synthetic customer
+C0284,Synthetic outlet C0284,B015,Nowshehro Feroz,Grocery,26.840227,68.18623,8.214,Nawabshah,Original synthetic customer
+C0285,Synthetic outlet C0285,B015,Nowshehro Feroz,Grocery,26.822882,68.110792,2.639,Nawabshah,Original synthetic customer
+C0286,Synthetic outlet C0286,B015,Nowshehro Feroz,Cosmetics,26.821128,68.132281,3.033,Nawabshah,Original synthetic customer
+C0287,Synthetic outlet C0287,B015,Nowshehro Feroz,Pharmacy,26.906185,68.143731,9.658,Nawabshah,Original synthetic customer
+C0288,Synthetic outlet C0288,B015,Nowshehro Feroz,Supermarket,26.825267,68.1368,2.921,Nawabshah,Original synthetic customer
+C0289,Synthetic outlet C0289,B015,Nowshehro Feroz,Pharmacy,26.807891,68.114591,4.513,Nawabshah,Original synthetic customer
+C0290,Synthetic outlet C0290,B015,Nowshehro Feroz,Pharmacy,26.866209,68.141821,4.538,Nawabshah,Original synthetic customer
+C0291,Synthetic outlet C0291,B015,Nowshehro Feroz,Paint dealer,26.850123,68.100383,2.81,Nawabshah,Original synthetic customer
+C0292,Synthetic outlet C0292,B015,Nowshehro Feroz,Paint dealer,26.893437,68.140288,7.842,Nawabshah,Original synthetic customer
+C0293,Synthetic outlet C0293,B015,Nowshehro Feroz,Pharmacy,26.89,68.091365,7.804,Nawabshah,Original synthetic customer
+C0294,Synthetic outlet C0294,B015,Nowshehro Feroz,Paint dealer,26.86347,68.138892,4.016,Nawabshah,Original synthetic customer
+C0295,Synthetic outlet C0295,B015,Nowshehro Feroz,Paint dealer,26.873571,68.06354,8.414,Nawabshah,Original synthetic customer
+C0296,Synthetic outlet C0296,B015,Nowshehro Feroz,Cosmetics,26.854288,68.108767,2.426,Nawabshah,Original synthetic customer
+C0297,Synthetic outlet C0297,B015,Nowshehro Feroz,Cosmetics,26.842971,68.11957,0.416,Nawabshah,Original synthetic customer
+C0298,Synthetic outlet C0298,B015,Nowshehro Feroz,Workshop,26.853566,68.075153,5.873,Nawabshah,Original synthetic customer
+C0299,Synthetic outlet C0299,B015,Nowshehro Feroz,Supermarket,26.853173,68.041193,9.943,Nawabshah,Original synthetic customer
+C0300,Synthetic outlet C0300,B015,Nowshehro Feroz,Supermarket,26.83664,68.1153,0.747,Nawabshah,Original synthetic customer
+C0301,Synthetic outlet C0301,B016,Mithi,Cosmetics,24.743098,69.781482,2.377,Mirpurkhas,Original synthetic customer
+C0302,Synthetic outlet C0302,B016,Mithi,Workshop,24.765628,69.831832,5.37,Mirpurkhas,Original synthetic customer
+C0303,Synthetic outlet C0303,B016,Mithi,Paint dealer,24.682721,69.785464,8.17,Mirpurkhas,Original synthetic customer
+C0304,Synthetic outlet C0304,B016,Mithi,Grocery,24.731172,69.799129,1.232,Mirpurkhas,Original synthetic customer
+C0305,Synthetic outlet C0305,B016,Mithi,Supermarket,24.758809,69.77417,4.179,Mirpurkhas,Original synthetic customer
+C0306,Synthetic outlet C0306,B016,Mithi,Paint dealer,24.687051,69.813875,7.565,Mirpurkhas,Original synthetic customer
+C0307,Synthetic outlet C0307,B016,Mithi,Pharmacy,24.718667,69.820681,3.951,Mirpurkhas,Original synthetic customer
+C0308,Synthetic outlet C0308,B016,Mithi,Workshop,24.729912,69.786649,2.192,Mirpurkhas,Original synthetic customer
+C0309,Synthetic outlet C0309,B016,Mithi,Paint dealer,24.738324,69.81778,2.257,Mirpurkhas,Original synthetic customer
+C0310,Synthetic outlet C0310,B016,Mithi,Workshop,24.759853,69.82635,4.322,Mirpurkhas,Original synthetic customer
+C0311,Synthetic outlet C0311,B016,Mithi,Grocery,24.704451,69.805474,4.989,Mirpurkhas,Original synthetic customer
+C0312,Synthetic outlet C0312,B016,Mithi,Cosmetics,24.685939,69.834241,8.669,Mirpurkhas,Original synthetic customer
+C0313,Synthetic outlet C0313,B016,Mithi,Cosmetics,24.745156,69.851628,6.556,Mirpurkhas,Original synthetic customer
+C0314,Synthetic outlet C0314,B016,Mithi,Cosmetics,24.706007,69.841116,7.019,Mirpurkhas,Original synthetic customer
+C0315,Synthetic outlet C0315,B016,Mithi,Workshop,24.69274,69.85797,9.835,Mirpurkhas,Original synthetic customer
+C0316,Synthetic outlet C0316,B016,Mithi,Supermarket,24.725394,69.830372,4.339,Mirpurkhas,Original synthetic customer
+C0317,Synthetic outlet C0317,B016,Mithi,Cosmetics,24.717744,69.823164,4.257,Mirpurkhas,Original synthetic customer
+C0318,Synthetic outlet C0318,B016,Mithi,Paint dealer,24.713822,69.732544,9.261,Mirpurkhas,Original synthetic customer
+C0319,Synthetic outlet C0319,B016,Mithi,Paint dealer,24.734274,69.820781,2.741,Mirpurkhas,Original synthetic customer
+C0320,Synthetic outlet C0320,B016,Mithi,Paint dealer,24.790509,69.78148,7.399,Mirpurkhas,Original synthetic customer
+C0321,Synthetic outlet C0321,B017,Sukkur,Supermarket,27.757531,68.818846,7.638,Sukkur,Original synthetic customer
+C0322,Synthetic outlet C0322,B017,Sukkur,Workshop,27.700599,68.85128,1.316,Sukkur,Original synthetic customer
+C0323,Synthetic outlet C0323,B017,Sukkur,Grocery,27.693398,68.884953,4.881,Sukkur,Original synthetic customer
+C0324,Synthetic outlet C0324,B017,Sukkur,Supermarket,27.693824,68.845864,2.305,Sukkur,Original synthetic customer
+C0325,Synthetic outlet C0325,B017,Sukkur,Cosmetics,27.719017,68.835711,2.159,Sukkur,Original synthetic customer
+C0326,Synthetic outlet C0326,B017,Sukkur,Grocery,27.689997,68.817819,4.839,Sukkur,Original synthetic customer
+C0327,Synthetic outlet C0327,B017,Sukkur,Supermarket,27.717621,68.825799,3.161,Sukkur,Original synthetic customer
+C0328,Synthetic outlet C0328,B017,Sukkur,Cosmetics,27.653397,68.836673,8.037,Sukkur,Original synthetic customer
+C0329,Synthetic outlet C0329,B017,Sukkur,Cosmetics,27.666015,68.795133,9.109,Sukkur,Original synthetic customer
+C0330,Synthetic outlet C0330,B017,Sukkur,Grocery,27.696161,68.913941,8.1,Sukkur,Original synthetic customer
+C0331,Synthetic outlet C0331,B017,Sukkur,Pharmacy,27.707998,68.826253,2.935,Sukkur,Original synthetic customer
+C0332,Synthetic outlet C0332,B017,Sukkur,Pharmacy,27.716387,68.873403,3.013,Sukkur,Original synthetic customer
+C0333,Synthetic outlet C0333,B017,Sukkur,Cosmetics,27.703087,68.828398,2.827,Sukkur,Original synthetic customer
+C0334,Synthetic outlet C0334,B017,Sukkur,Pharmacy,27.717722,68.839552,1.675,Sukkur,Original synthetic customer
+C0335,Synthetic outlet C0335,B017,Sukkur,Cosmetics,27.755924,68.906747,9.46,Sukkur,Original synthetic customer
+C0336,Synthetic outlet C0336,B017,Sukkur,Paint dealer,27.687015,68.827295,4.244,Sukkur,Original synthetic customer
+C0337,Synthetic outlet C0337,B017,Sukkur,Paint dealer,27.725093,68.861603,2.538,Sukkur,Original synthetic customer
+C0338,Synthetic outlet C0338,B017,Sukkur,Pharmacy,27.700679,68.781541,8.523,Sukkur,Original synthetic customer
+C0339,Synthetic outlet C0339,B017,Sukkur,Workshop,27.736164,68.867355,4.217,Sukkur,Original synthetic customer
+C0340,Synthetic outlet C0340,B017,Sukkur,Grocery,27.71472,68.84773,0.713,Sukkur,Original synthetic customer
+C0341,Synthetic outlet C0341,B018,Ghotki,Grocery,28.019041,69.331977,1.934,Sukkur,Original synthetic customer
+C0342,Synthetic outlet C0342,B018,Ghotki,Grocery,28.055404,69.306403,6.528,Sukkur,Original synthetic customer
+C0343,Synthetic outlet C0343,B018,Ghotki,Pharmacy,28.027887,69.258796,7.911,Sukkur,Original synthetic customer
+C0344,Synthetic outlet C0344,B018,Ghotki,Workshop,27.995608,69.309119,2.405,Sukkur,Original synthetic customer
+C0345,Synthetic outlet C0345,B018,Ghotki,Pharmacy,28.02348,69.246553,9.205,Sukkur,Original synthetic customer
+C0346,Synthetic outlet C0346,B018,Ghotki,Paint dealer,28.027235,69.252974,8.566,Sukkur,Original synthetic customer
+C0347,Synthetic outlet C0347,B018,Ghotki,Supermarket,28.067944,69.296836,8.54,Sukkur,Original synthetic customer
+C0348,Synthetic outlet C0348,B018,Ghotki,Grocery,28.009608,69.340907,2.566,Sukkur,Original synthetic customer
+C0349,Synthetic outlet C0349,B018,Ghotki,Supermarket,28.004769,69.316236,0.861,Sukkur,Original synthetic customer
+C0350,Synthetic outlet C0350,B018,Ghotki,Grocery,28.061899,69.359996,8.724,Sukkur,Original synthetic customer
+C0351,Synthetic outlet C0351,B018,Ghotki,Supermarket,27.992209,69.301973,3.318,Sukkur,Original synthetic customer
+C0352,Synthetic outlet C0352,B018,Ghotki,Cosmetics,28.031621,69.365425,6.332,Sukkur,Original synthetic customer
+C0353,Synthetic outlet C0353,B018,Ghotki,Cosmetics,27.959222,69.295144,7.689,Sukkur,Original synthetic customer
+C0354,Synthetic outlet C0354,B018,Ghotki,Pharmacy,27.999597,69.314235,1.61,Sukkur,Original synthetic customer
+C0355,Synthetic outlet C0355,B018,Ghotki,Paint dealer,27.954525,69.333631,7.89,Sukkur,Original synthetic customer
+C0356,Synthetic outlet C0356,B018,Ghotki,Cosmetics,27.942998,69.309142,9.408,Sukkur,Original synthetic customer
+C0357,Synthetic outlet C0357,B018,Ghotki,Pharmacy,28.014642,69.260044,7.385,Sukkur,Original synthetic customer
+C0358,Synthetic outlet C0358,B018,Ghotki,Supermarket,28.020125,69.284123,4.622,Sukkur,Original synthetic customer
+C0359,Synthetic outlet C0359,B018,Ghotki,Grocery,27.946674,69.323537,8.813,Sukkur,Original synthetic customer
+C0360,Synthetic outlet C0360,B018,Ghotki,Workshop,27.97821,69.293987,5.451,Sukkur,Original synthetic customer
+C0361,Synthetic outlet C0361,B019,Jacobabad,Paint dealer,28.329282,68.414183,7.543,Sukkur,Original synthetic customer
+C0362,Synthetic outlet C0362,B019,Jacobabad,Pharmacy,28.323452,68.486198,8.273,Sukkur,Original synthetic customer
+C0363,Synthetic outlet C0363,B019,Jacobabad,Paint dealer,28.320465,68.481618,7.588,Sukkur,Original synthetic customer
+C0364,Synthetic outlet C0364,B019,Jacobabad,Paint dealer,28.29928,68.453458,3.146,Sukkur,Original synthetic customer
+C0365,Synthetic outlet C0365,B019,Jacobabad,Cosmetics,28.274059,68.42968,1.509,Sukkur,Original synthetic customer
+C0366,Synthetic outlet C0366,B019,Jacobabad,Grocery,28.263255,68.450669,2.669,Sukkur,Original synthetic customer
+C0367,Synthetic outlet C0367,B019,Jacobabad,Workshop,28.285711,68.39789,5.215,Sukkur,Original synthetic customer
+C0368,Synthetic outlet C0368,B019,Jacobabad,Workshop,28.262101,68.402348,5.238,Sukkur,Original synthetic customer
+C0369,Synthetic outlet C0369,B019,Jacobabad,Workshop,28.258407,68.482273,5.982,Sukkur,Original synthetic customer
+C0370,Synthetic outlet C0370,B019,Jacobabad,Workshop,28.304134,68.419652,4.178,Sukkur,Original synthetic customer
+C0371,Synthetic outlet C0371,B019,Jacobabad,Workshop,28.284498,68.375262,7.949,Sukkur,Original synthetic customer
+C0372,Synthetic outlet C0372,B019,Jacobabad,Paint dealer,28.271517,68.514236,9.163,Sukkur,Original synthetic customer
+C0373,Synthetic outlet C0373,B019,Jacobabad,Grocery,28.266993,68.456923,2.75,Sukkur,Original synthetic customer
+C0374,Synthetic outlet C0374,B019,Jacobabad,Supermarket,28.258847,68.496035,7.463,Sukkur,Original synthetic customer
+C0375,Synthetic outlet C0375,B019,Jacobabad,Pharmacy,28.307226,68.48715,6.901,Sukkur,Original synthetic customer
+C0376,Synthetic outlet C0376,B019,Jacobabad,Pharmacy,28.303312,68.475396,5.41,Sukkur,Original synthetic customer
+C0377,Synthetic outlet C0377,B019,Jacobabad,Paint dealer,28.294501,68.433012,2.19,Sukkur,Original synthetic customer
+C0378,Synthetic outlet C0378,B019,Jacobabad,Paint dealer,28.226578,68.464935,8.028,Sukkur,Original synthetic customer
+C0379,Synthetic outlet C0379,B019,Jacobabad,Cosmetics,28.228566,68.492571,9.62,Sukkur,Original synthetic customer
+C0380,Synthetic outlet C0380,B019,Jacobabad,Paint dealer,28.273294,68.380669,7.322,Sukkur,Original synthetic customer
+C0381,Synthetic outlet C0381,B020,Larkana,Grocery,27.497384,68.185587,9.209,Sukkur,Original synthetic customer
+C0382,Synthetic outlet C0382,B020,Larkana,Pharmacy,27.62522,68.178769,9.848,Sukkur,Original synthetic customer
+C0383,Synthetic outlet C0383,B020,Larkana,Workshop,27.565124,68.180009,3.763,Sukkur,Original synthetic customer
+C0384,Synthetic outlet C0384,B020,Larkana,Supermarket,27.513502,68.216834,6.518,Sukkur,Original synthetic customer
+C0385,Synthetic outlet C0385,B020,Larkana,Cosmetics,27.534673,68.238078,4.936,Sukkur,Original synthetic customer
+C0386,Synthetic outlet C0386,B020,Larkana,Supermarket,27.630766,68.203275,9.871,Sukkur,Original synthetic customer
+C0387,Synthetic outlet C0387,B020,Larkana,Pharmacy,27.55815,68.199842,1.278,Sukkur,Original synthetic customer
+C0388,Synthetic outlet C0388,B020,Larkana,Paint dealer,27.589795,68.199355,4.344,Sukkur,Original synthetic customer
+C0389,Synthetic outlet C0389,B020,Larkana,Paint dealer,27.606574,68.258417,8.803,Sukkur,Original synthetic customer
+C0390,Synthetic outlet C0390,B020,Larkana,Paint dealer,27.573208,68.189636,3.109,Sukkur,Original synthetic customer
+C0391,Synthetic outlet C0391,B020,Larkana,Supermarket,27.522704,68.161025,7.956,Sukkur,Original synthetic customer
+C0392,Synthetic outlet C0392,B020,Larkana,Cosmetics,27.581046,68.232843,4.059,Sukkur,Original synthetic customer
+C0393,Synthetic outlet C0393,B020,Larkana,Workshop,27.500017,68.168116,9.806,Sukkur,Original synthetic customer
+C0394,Synthetic outlet C0394,B020,Larkana,Cosmetics,27.535036,68.143692,8.878,Sukkur,Original synthetic customer
+C0395,Synthetic outlet C0395,B020,Larkana,Supermarket,27.583492,68.212053,3.275,Sukkur,Original synthetic customer
+C0396,Synthetic outlet C0396,B020,Larkana,Pharmacy,27.506263,68.227884,7.788,Sukkur,Original synthetic customer
+C0397,Synthetic outlet C0397,B020,Larkana,Cosmetics,27.571873,68.183876,3.617,Sukkur,Original synthetic customer
+C0398,Synthetic outlet C0398,B020,Larkana,Supermarket,27.547436,68.258366,6.211,Sukkur,Original synthetic customer
+C0399,Synthetic outlet C0399,B020,Larkana,Cosmetics,27.513335,68.224022,6.712,Sukkur,Original synthetic customer
+C0400,Synthetic outlet C0400,B020,Larkana,Grocery,27.503765,68.234042,8.359,Sukkur,Original synthetic customer
+C0401,Synthetic outlet C0401,B021,Dadu,Pharmacy,26.728593,67.784657,0.61,Nawabshah,Original synthetic customer
+C0402,Synthetic outlet C0402,B021,Dadu,Paint dealer,26.745638,67.770149,2.494,Nawabshah,Original synthetic customer
+C0403,Synthetic outlet C0403,B021,Dadu,Supermarket,26.740158,67.722901,7.227,Nawabshah,Original synthetic customer
+C0404,Synthetic outlet C0404,B021,Dadu,Supermarket,26.762046,67.809916,5.799,Nawabshah,Original synthetic customer
+C0405,Synthetic outlet C0405,B021,Dadu,Cosmetics,26.767009,67.779228,5.145,Nawabshah,Original synthetic customer
+C0406,Synthetic outlet C0406,B021,Dadu,Supermarket,26.734731,67.774975,0.906,Nawabshah,Original synthetic customer
+C0407,Synthetic outlet C0407,B021,Dadu,Paint dealer,26.72433,67.809342,3.727,Nawabshah,Original synthetic customer
+C0408,Synthetic outlet C0408,B021,Dadu,Pharmacy,26.762507,67.720082,8.702,Nawabshah,Original synthetic customer
+C0409,Synthetic outlet C0409,B021,Dadu,Paint dealer,26.733795,67.783358,0.672,Nawabshah,Original synthetic customer
+C0410,Synthetic outlet C0410,B021,Dadu,Pharmacy,26.760148,67.77981,4.19,Nawabshah,Original synthetic customer
+C0411,Synthetic outlet C0411,B021,Dadu,Supermarket,26.695564,67.714181,9.471,Nawabshah,Original synthetic customer
+C0412,Synthetic outlet C0412,B021,Dadu,Cosmetics,26.726347,67.774362,0.865,Nawabshah,Original synthetic customer
+C0413,Synthetic outlet C0413,B021,Dadu,Workshop,26.776028,67.812919,7.591,Nawabshah,Original synthetic customer
+C0414,Synthetic outlet C0414,B021,Dadu,Pharmacy,26.746386,67.766139,2.854,Nawabshah,Original synthetic customer
+C0415,Synthetic outlet C0415,B021,Dadu,Cosmetics,26.791668,67.792729,8.716,Nawabshah,Original synthetic customer
+C0416,Synthetic outlet C0416,B021,Dadu,Grocery,26.733131,67.840764,7.556,Nawabshah,Original synthetic customer
+C0417,Synthetic outlet C0417,B021,Dadu,Grocery,26.769869,67.836115,8.9,Nawabshah,Original synthetic customer
+C0418,Synthetic outlet C0418,B021,Dadu,Paint dealer,26.732954,67.760517,2.453,Nawabshah,Original synthetic customer
+C0419,Synthetic outlet C0419,B021,Dadu,Paint dealer,26.742625,67.821896,5.489,Nawabshah,Original synthetic customer
+C0420,Synthetic outlet C0420,B021,Dadu,Supermarket,26.777959,67.746209,7.876,Nawabshah,Original synthetic customer
+C0421,Synthetic outlet C0421,B022,Quetta,Cosmetics,30.169051,66.971041,2.74,Quetta,Original synthetic customer
+C0422,Synthetic outlet C0422,B022,Quetta,Supermarket,30.198196,66.994868,2.596,Quetta,Original synthetic customer
+C0423,Synthetic outlet C0423,B022,Quetta,Pharmacy,30.184577,66.990181,0.637,Quetta,Original synthetic customer
+C0424,Synthetic outlet C0424,B022,Quetta,Supermarket,30.245463,67.015498,9.601,Quetta,Original synthetic customer
+C0425,Synthetic outlet C0425,B022,Quetta,Pharmacy,30.139206,66.952969,7.208,Quetta,Original synthetic customer
+C0426,Synthetic outlet C0426,B022,Quetta,Paint dealer,30.194846,66.938764,6.492,Quetta,Original synthetic customer
+C0427,Synthetic outlet C0427,B022,Quetta,Supermarket,30.183896,67.052557,7.536,Quetta,Original synthetic customer
+C0428,Synthetic outlet C0428,B022,Quetta,Pharmacy,30.203104,66.952916,5.492,Quetta,Original synthetic customer
+C0429,Synthetic outlet C0429,B022,Quetta,Cosmetics,30.213386,67.004524,4.958,Quetta,Original synthetic customer
+C0430,Synthetic outlet C0430,B022,Quetta,Paint dealer,30.190647,66.952856,4.702,Quetta,Original synthetic customer
+C0431,Synthetic outlet C0431,B022,Quetta,Pharmacy,30.222286,66.966138,6.539,Quetta,Original synthetic customer
+C0432,Synthetic outlet C0432,B022,Quetta,Workshop,30.182306,66.970921,2.315,Quetta,Original synthetic customer
+C0433,Synthetic outlet C0433,B022,Quetta,Supermarket,30.159444,66.919668,8.921,Quetta,Original synthetic customer
+C0434,Synthetic outlet C0434,B022,Quetta,Cosmetics,30.21093,66.931987,8.189,Quetta,Original synthetic customer
+C0435,Synthetic outlet C0435,B022,Quetta,Workshop,30.206052,66.99777,3.739,Quetta,Original synthetic customer
+C0436,Synthetic outlet C0436,B022,Quetta,Supermarket,30.192758,67.037222,5.944,Quetta,Original synthetic customer
+C0437,Synthetic outlet C0437,B022,Quetta,Pharmacy,30.188817,67.000191,1.732,Quetta,Original synthetic customer
+C0438,Synthetic outlet C0438,B022,Quetta,Paint dealer,30.110001,66.987696,9.733,Quetta,Original synthetic customer
+C0439,Synthetic outlet C0439,B022,Quetta,Grocery,30.178028,66.914591,9.065,Quetta,Original synthetic customer
+C0440,Synthetic outlet C0440,B022,Quetta,Supermarket,30.134458,66.933915,9.247,Quetta,Original synthetic customer
+C0441,Synthetic outlet C0441,B023,Multan,Workshop,30.215252,71.446066,3.572,Multan,Original synthetic customer
+C0442,Synthetic outlet C0442,B023,Multan,Supermarket,30.208083,71.483803,2.003,Multan,Original synthetic customer
+C0443,Synthetic outlet C0443,B023,Multan,Paint dealer,30.198325,71.450006,2.413,Multan,Original synthetic customer
+C0444,Synthetic outlet C0444,B023,Multan,Cosmetics,30.203128,71.479678,1.241,Multan,Original synthetic customer
+C0445,Synthetic outlet C0445,B023,Multan,Pharmacy,30.198567,71.482636,1.531,Multan,Original synthetic customer
+C0446,Synthetic outlet C0446,B023,Multan,Pharmacy,30.198097,71.461445,1.061,Multan,Original synthetic customer
+C0447,Synthetic outlet C0447,B023,Multan,Cosmetics,30.270687,71.459767,9.902,Multan,Original synthetic customer
+C0448,Synthetic outlet C0448,B023,Multan,Grocery,30.194019,71.464161,1.088,Multan,Original synthetic customer
+C0449,Synthetic outlet C0449,B023,Multan,Supermarket,30.211186,71.474614,1.651,Multan,Original synthetic customer
+C0450,Synthetic outlet C0450,B023,Multan,Supermarket,30.155336,71.423699,8.336,Multan,Original synthetic customer
+C0451,Synthetic outlet C0451,B023,Multan,Workshop,30.241367,71.483051,5.96,Multan,Original synthetic customer
+C0452,Synthetic outlet C0452,B023,Multan,Grocery,30.242047,71.426624,7.829,Multan,Original synthetic customer
+C0453,Synthetic outlet C0453,B023,Multan,Workshop,30.188345,71.418058,6.447,Multan,Original synthetic customer
+C0454,Synthetic outlet C0454,B023,Multan,Supermarket,30.229624,71.535378,8.867,Multan,Original synthetic customer
+C0455,Synthetic outlet C0455,B023,Multan,Cosmetics,30.239332,71.499587,6.52,Multan,Original synthetic customer
+C0456,Synthetic outlet C0456,B023,Multan,Cosmetics,30.215758,71.511097,5.401,Multan,Original synthetic customer
+C0457,Synthetic outlet C0457,B023,Multan,Pharmacy,30.251643,71.462458,7.235,Multan,Original synthetic customer
+C0458,Synthetic outlet C0458,B023,Multan,Workshop,30.167458,71.480028,4.681,Multan,Original synthetic customer
+C0459,Synthetic outlet C0459,B023,Multan,Pharmacy,30.205666,71.439855,3.706,Multan,Original synthetic customer
+C0460,Synthetic outlet C0460,B023,Multan,Grocery,30.177035,71.439324,4.876,Multan,Original synthetic customer
+C0461,Synthetic outlet C0461,B024,Bahawalpur,Paint dealer,29.37702,71.672713,2.008,Bahawalpur,Original synthetic customer
+C0462,Synthetic outlet C0462,B024,Bahawalpur,Cosmetics,29.425423,71.73252,8.043,Bahawalpur,Original synthetic customer
+C0463,Synthetic outlet C0463,B024,Bahawalpur,Workshop,29.409568,71.672076,2.884,Bahawalpur,Original synthetic customer
+C0464,Synthetic outlet C0464,B024,Bahawalpur,Supermarket,29.385774,71.694508,1.853,Bahawalpur,Original synthetic customer
+C0465,Synthetic outlet C0465,B024,Bahawalpur,Grocery,29.37257,71.669327,2.746,Bahawalpur,Original synthetic customer
+C0466,Synthetic outlet C0466,B024,Bahawalpur,Grocery,29.371066,71.613452,8.479,Bahawalpur,Original synthetic customer
+C0467,Synthetic outlet C0467,B024,Bahawalpur,Supermarket,29.374875,71.656352,3.553,Bahawalpur,Original synthetic customer
+C0468,Synthetic outlet C0468,B024,Bahawalpur,Pharmacy,29.436746,71.65898,6.978,Bahawalpur,Original synthetic customer
+C0469,Synthetic outlet C0469,B024,Bahawalpur,Workshop,29.426933,71.737175,8.619,Bahawalpur,Original synthetic customer
+C0470,Synthetic outlet C0470,B024,Bahawalpur,Grocery,29.38193,71.679513,1.123,Bahawalpur,Original synthetic customer
+C0471,Synthetic outlet C0471,B024,Bahawalpur,Workshop,29.344146,71.716218,7.737,Bahawalpur,Original synthetic customer
+C0472,Synthetic outlet C0472,B024,Bahawalpur,Pharmacy,29.366313,71.68445,3.336,Bahawalpur,Original synthetic customer
+C0473,Synthetic outlet C0473,B024,Bahawalpur,Grocery,29.402961,71.693833,2.46,Bahawalpur,Original synthetic customer
+C0474,Synthetic outlet C0474,B024,Bahawalpur,Pharmacy,29.423545,71.723186,7.006,Bahawalpur,Original synthetic customer
+C0475,Synthetic outlet C0475,B024,Bahawalpur,Grocery,29.378471,71.754222,9.131,Bahawalpur,Original synthetic customer
+C0476,Synthetic outlet C0476,B024,Bahawalpur,Supermarket,29.382207,71.704988,3.214,Bahawalpur,Original synthetic customer
+C0477,Synthetic outlet C0477,B024,Bahawalpur,Pharmacy,29.352158,71.701133,5.85,Bahawalpur,Original synthetic customer
+C0478,Synthetic outlet C0478,B024,Bahawalpur,Cosmetics,29.372548,71.663222,3.164,Bahawalpur,Original synthetic customer
+C0479,Synthetic outlet C0479,B024,Bahawalpur,Cosmetics,29.362762,71.644717,5.709,Bahawalpur,Original synthetic customer
+C0480,Synthetic outlet C0480,B024,Bahawalpur,Grocery,29.351088,71.707623,6.36,Bahawalpur,Original synthetic customer
+C0481,Synthetic outlet C0481,B025,D.G. Khan,Grocery,30.012224,70.668156,6.249,Multan,Original synthetic customer
+C0482,Synthetic outlet C0482,B025,D.G. Khan,Grocery,30.059267,70.691911,6.377,Multan,Original synthetic customer
+C0483,Synthetic outlet C0483,B025,D.G. Khan,Pharmacy,30.039757,70.632666,1.675,Multan,Original synthetic customer
+C0484,Synthetic outlet C0484,B025,D.G. Khan,Grocery,30.029261,70.693465,7.049,Multan,Original synthetic customer
+C0485,Synthetic outlet C0485,B025,D.G. Khan,Pharmacy,30.098158,70.652832,6.869,Multan,Original synthetic customer
+C0486,Synthetic outlet C0486,B025,D.G. Khan,Cosmetics,30.006461,70.668302,6.944,Multan,Original synthetic customer
+C0487,Synthetic outlet C0487,B025,D.G. Khan,Pharmacy,30.042276,70.641463,1.088,Multan,Original synthetic customer
+C0488,Synthetic outlet C0488,B025,D.G. Khan,Pharmacy,30.055138,70.678409,4.676,Multan,Original synthetic customer
+C0489,Synthetic outlet C0489,B025,D.G. Khan,Supermarket,30.022138,70.624246,4.312,Multan,Original synthetic customer
+C0490,Synthetic outlet C0490,B025,D.G. Khan,Cosmetics,30.04203,70.635963,1.21,Multan,Original synthetic customer
+C0491,Synthetic outlet C0491,B025,D.G. Khan,Pharmacy,30.044625,70.620039,2.515,Multan,Original synthetic customer
+C0492,Synthetic outlet C0492,B025,D.G. Khan,Pharmacy,30.030122,70.609239,4.619,Multan,Original synthetic customer
+C0493,Synthetic outlet C0493,B025,D.G. Khan,Supermarket,30.018851,70.588858,7.524,Multan,Original synthetic customer
+C0494,Synthetic outlet C0494,B025,D.G. Khan,Grocery,30.042276,70.660196,2.657,Multan,Original synthetic customer
+C0495,Synthetic outlet C0495,B025,D.G. Khan,Supermarket,30.064018,70.572409,8.362,Multan,Original synthetic customer
+C0496,Synthetic outlet C0496,B025,D.G. Khan,Workshop,30.011424,70.625789,5.628,Multan,Original synthetic customer
+C0497,Synthetic outlet C0497,B025,D.G. Khan,Supermarket,29.999707,70.666698,7.693,Multan,Original synthetic customer
+C0498,Synthetic outlet C0498,B025,D.G. Khan,Grocery,30.025114,70.610889,4.923,Multan,Original synthetic customer
+C0499,Synthetic outlet C0499,B025,D.G. Khan,Paint dealer,30.026128,70.67305,5.179,Multan,Original synthetic customer
+C0500,Synthetic outlet C0500,B025,D.G. Khan,Grocery,30.004536,70.635789,6.339,Multan,Original synthetic customer
+C0501,Synthetic outlet C0501,B026,Rahim Yar Khan,Pharmacy,28.414414,70.22414,9.306,Sukkur,Original synthetic customer
+C0502,Synthetic outlet C0502,B026,Rahim Yar Khan,Grocery,28.447782,70.272634,5.109,Sukkur,Original synthetic customer
+C0503,Synthetic outlet C0503,B026,Rahim Yar Khan,Workshop,28.454568,70.278724,5.463,Sukkur,Original synthetic customer
+C0504,Synthetic outlet C0504,B026,Rahim Yar Khan,Workshop,28.375629,70.298849,6.169,Sukkur,Original synthetic customer
+C0505,Synthetic outlet C0505,B026,Rahim Yar Khan,Cosmetics,28.366669,70.292237,7.473,Sukkur,Original synthetic customer
+C0506,Synthetic outlet C0506,B026,Rahim Yar Khan,Cosmetics,28.422365,70.2917,1.067,Sukkur,Original synthetic customer
+C0507,Synthetic outlet C0507,B026,Rahim Yar Khan,Cosmetics,28.404869,70.340132,5.338,Sukkur,Original synthetic customer
+C0508,Synthetic outlet C0508,B026,Rahim Yar Khan,Cosmetics,28.438811,70.265033,5.01,Sukkur,Original synthetic customer
+C0509,Synthetic outlet C0509,B026,Rahim Yar Khan,Cosmetics,28.353526,70.302782,9.246,Sukkur,Original synthetic customer
+C0510,Synthetic outlet C0510,B026,Rahim Yar Khan,Workshop,28.447525,70.3279,5.125,Sukkur,Original synthetic customer
+C0511,Synthetic outlet C0511,B026,Rahim Yar Khan,Paint dealer,28.451587,70.317477,4.882,Sukkur,Original synthetic customer
+C0512,Synthetic outlet C0512,B026,Rahim Yar Khan,Grocery,28.457876,70.233957,9.637,Sukkur,Original synthetic customer
+C0513,Synthetic outlet C0513,B026,Rahim Yar Khan,Supermarket,28.451853,70.313189,4.712,Sukkur,Original synthetic customer
+C0514,Synthetic outlet C0514,B026,Rahim Yar Khan,Workshop,28.41709,70.31699,2.116,Sukkur,Original synthetic customer
+C0515,Synthetic outlet C0515,B026,Rahim Yar Khan,Supermarket,28.411064,70.317395,2.463,Sukkur,Original synthetic customer
+C0516,Synthetic outlet C0516,B026,Rahim Yar Khan,Pharmacy,28.424321,70.30935,1.291,Sukkur,Original synthetic customer
+C0517,Synthetic outlet C0517,B026,Rahim Yar Khan,Workshop,28.41893,70.302865,0.38,Sukkur,Original synthetic customer
+C0518,Synthetic outlet C0518,B026,Rahim Yar Khan,Cosmetics,28.418503,70.262964,4.532,Sukkur,Original synthetic customer
+C0519,Synthetic outlet C0519,B026,Rahim Yar Khan,Cosmetics,28.475726,70.305865,7.779,Sukkur,Original synthetic customer
+C0520,Synthetic outlet C0520,B026,Rahim Yar Khan,Supermarket,28.444931,70.246182,7.435,Sukkur,Original synthetic customer
+C0521,Synthetic outlet C0521,B027,Khanewal,Grocery,30.303056,71.925528,0.684,Multan,Original synthetic customer
+C0522,Synthetic outlet C0522,B027,Khanewal,Supermarket,30.270701,71.965112,5.86,Multan,Original synthetic customer
+C0523,Synthetic outlet C0523,B027,Khanewal,Supermarket,30.307617,71.942743,1.86,Multan,Original synthetic customer
+C0524,Synthetic outlet C0524,B027,Khanewal,Workshop,30.24531,71.883491,9.431,Multan,Original synthetic customer
+C0525,Synthetic outlet C0525,B027,Khanewal,Pharmacy,30.310435,71.941304,1.986,Multan,Original synthetic customer
+C0526,Synthetic outlet C0526,B027,Khanewal,Grocery,30.269538,71.970047,6.406,Multan,Original synthetic customer
+C0527,Synthetic outlet C0527,B027,Khanewal,Supermarket,30.32443,71.922435,3.515,Multan,Original synthetic customer
+C0528,Synthetic outlet C0528,B027,Khanewal,Workshop,30.347103,71.928444,6.55,Multan,Original synthetic customer
+C0529,Synthetic outlet C0529,B027,Khanewal,Supermarket,30.304326,71.894159,4.343,Multan,Original synthetic customer
+C0530,Synthetic outlet C0530,B027,Khanewal,Supermarket,30.279333,71.989395,7.686,Multan,Original synthetic customer
+C0531,Synthetic outlet C0531,B027,Khanewal,Paint dealer,30.292873,71.910014,2.595,Multan,Original synthetic customer
+C0532,Synthetic outlet C0532,B027,Khanewal,Cosmetics,30.281909,71.857199,9.092,Multan,Original synthetic customer
+C0533,Synthetic outlet C0533,B027,Khanewal,Pharmacy,30.271559,71.958004,5.189,Multan,Original synthetic customer
+C0534,Synthetic outlet C0534,B027,Khanewal,Workshop,30.265145,71.880661,7.651,Multan,Original synthetic customer
+C0535,Synthetic outlet C0535,B027,Khanewal,Cosmetics,30.361397,71.934803,8.553,Multan,Original synthetic customer
+C0536,Synthetic outlet C0536,B027,Khanewal,Grocery,30.318283,72.010507,9.989,Multan,Original synthetic customer
+C0537,Synthetic outlet C0537,B027,Khanewal,Supermarket,30.282021,71.926691,2.53,Multan,Original synthetic customer
+C0538,Synthetic outlet C0538,B027,Khanewal,Workshop,30.311638,71.952392,3.136,Multan,Original synthetic customer
+C0539,Synthetic outlet C0539,B027,Khanewal,Supermarket,30.310102,71.950046,2.785,Multan,Original synthetic customer
+C0540,Synthetic outlet C0540,B027,Khanewal,Cosmetics,30.310786,71.909263,2.905,Multan,Original synthetic customer
+C0541,Synthetic outlet C0541,B028,Bahawalnagar,Cosmetics,30.032929,73.246609,5.981,Faisalabad,Original synthetic customer
+C0542,Synthetic outlet C0542,B028,Bahawalnagar,Paint dealer,29.922882,73.221585,9.937,Faisalabad,Original synthetic customer
+C0543,Synthetic outlet C0543,B028,Bahawalnagar,Workshop,30.027836,73.18024,9.907,Faisalabad,Original synthetic customer
+C0544,Synthetic outlet C0544,B028,Bahawalnagar,Grocery,30.029102,73.24725,5.445,Faisalabad,Original synthetic customer
+C0545,Synthetic outlet C0545,B028,Bahawalnagar,Cosmetics,30.019561,73.292122,6.526,Faisalabad,Original synthetic customer
+C0546,Synthetic outlet C0546,B028,Bahawalnagar,Cosmetics,29.931016,73.272947,8.652,Faisalabad,Original synthetic customer
+C0547,Synthetic outlet C0547,B028,Bahawalnagar,Grocery,29.937459,73.298529,9.353,Faisalabad,Original synthetic customer
+C0548,Synthetic outlet C0548,B028,Bahawalnagar,Paint dealer,30.004732,73.259359,2.337,Faisalabad,Original synthetic customer
+C0549,Synthetic outlet C0549,B028,Bahawalnagar,Grocery,29.991316,73.204654,5.462,Faisalabad,Original synthetic customer
+C0550,Synthetic outlet C0550,B028,Bahawalnagar,Supermarket,29.934783,73.278155,8.39,Faisalabad,Original synthetic customer
+C0551,Synthetic outlet C0551,B028,Bahawalnagar,Pharmacy,29.966746,73.255238,3.293,Faisalabad,Original synthetic customer
+C0552,Synthetic outlet C0552,B028,Bahawalnagar,Grocery,30.009373,73.281068,4.608,Faisalabad,Original synthetic customer
+C0553,Synthetic outlet C0553,B028,Bahawalnagar,Paint dealer,30.019833,73.324342,9.862,Faisalabad,Original synthetic customer
+C0554,Synthetic outlet C0554,B028,Bahawalnagar,Pharmacy,30.049167,73.204855,9.856,Faisalabad,Original synthetic customer
+C0555,Synthetic outlet C0555,B028,Bahawalnagar,Pharmacy,30.052883,73.270933,9.096,Faisalabad,Original synthetic customer
+C0556,Synthetic outlet C0556,B028,Bahawalnagar,Workshop,29.996235,73.316566,8.06,Faisalabad,Original synthetic customer
+C0557,Synthetic outlet C0557,B028,Bahawalnagar,Workshop,29.984428,73.273775,2.965,Faisalabad,Original synthetic customer
+C0558,Synthetic outlet C0558,B028,Bahawalnagar,Grocery,29.965132,73.25177,3.463,Faisalabad,Original synthetic customer
+C0559,Synthetic outlet C0559,B028,Bahawalnagar,Pharmacy,29.955248,73.225785,5.642,Faisalabad,Original synthetic customer
+C0560,Synthetic outlet C0560,B028,Bahawalnagar,Paint dealer,29.948508,73.25202,5.772,Faisalabad,Original synthetic customer
+C0561,Synthetic outlet C0561,B029,Layyah,Paint dealer,31.002557,70.962179,5.24,Multan,Original synthetic customer
+C0562,Synthetic outlet C0562,B029,Layyah,Workshop,30.971861,70.99452,6.503,Multan,Original synthetic customer
+C0563,Synthetic outlet C0563,B029,Layyah,Cosmetics,30.987181,70.90994,4.305,Multan,Original synthetic customer
+C0564,Synthetic outlet C0564,B029,Layyah,Grocery,30.93458,70.891597,7.585,Multan,Original synthetic customer
+C0565,Synthetic outlet C0565,B029,Layyah,Workshop,30.954727,70.915761,3.585,Multan,Original synthetic customer
+C0566,Synthetic outlet C0566,B029,Layyah,Grocery,30.957698,70.913826,3.557,Multan,Original synthetic customer
+C0567,Synthetic outlet C0567,B029,Layyah,Grocery,30.970932,70.926623,1.599,Multan,Original synthetic customer
+C0568,Synthetic outlet C0568,B029,Layyah,Paint dealer,30.984726,70.946566,2.191,Multan,Original synthetic customer
+C0569,Synthetic outlet C0569,B029,Layyah,Cosmetics,30.928804,70.993377,8.56,Multan,Original synthetic customer
+C0570,Synthetic outlet C0570,B029,Layyah,Grocery,30.93743,70.930371,4.67,Multan,Original synthetic customer
+C0571,Synthetic outlet C0571,B029,Layyah,Pharmacy,30.960252,70.958303,2.568,Multan,Original synthetic customer
+C0572,Synthetic outlet C0572,B029,Layyah,Cosmetics,31.000921,70.886543,7.684,Multan,Original synthetic customer
+C0573,Synthetic outlet C0573,B029,Layyah,Pharmacy,30.929188,70.945231,5.707,Multan,Original synthetic customer
+C0574,Synthetic outlet C0574,B029,Layyah,Paint dealer,30.970486,70.935178,0.579,Multan,Original synthetic customer
+C0575,Synthetic outlet C0575,B029,Layyah,Supermarket,30.984713,70.916997,3.42,Multan,Original synthetic customer
+C0576,Synthetic outlet C0576,B029,Layyah,Cosmetics,30.955053,70.939475,2.078,Multan,Original synthetic customer
+C0577,Synthetic outlet C0577,B029,Layyah,Supermarket,31.010551,70.909787,6.688,Multan,Original synthetic customer
+C0578,Synthetic outlet C0578,B029,Layyah,Supermarket,30.951435,70.926805,3.022,Multan,Original synthetic customer
+C0579,Synthetic outlet C0579,B029,Layyah,Supermarket,30.974239,70.933219,1.0,Multan,Original synthetic customer
+C0580,Synthetic outlet C0580,B029,Layyah,Paint dealer,30.966496,70.946387,0.904,Multan,Original synthetic customer
+C0581,Synthetic outlet C0581,B030,Burewala,Cosmetics,30.117022,72.680369,5.974,Multan,Original synthetic customer
+C0582,Synthetic outlet C0582,B030,Burewala,Cosmetics,30.155879,72.679047,0.584,Multan,Original synthetic customer
+C0583,Synthetic outlet C0583,B030,Burewala,Cosmetics,30.208577,72.72359,8.545,Multan,Original synthetic customer
+C0584,Synthetic outlet C0584,B030,Burewala,Pharmacy,30.149184,72.689262,1.871,Multan,Original synthetic customer
+C0585,Synthetic outlet C0585,B030,Burewala,Workshop,30.198805,72.65433,6.213,Multan,Original synthetic customer
+C0586,Synthetic outlet C0586,B030,Burewala,Cosmetics,30.137202,72.651633,4.655,Multan,Original synthetic customer
+C0587,Synthetic outlet C0587,B030,Burewala,Paint dealer,30.174676,72.714658,4.638,Multan,Original synthetic customer
+C0588,Synthetic outlet C0588,B030,Burewala,Workshop,30.155937,72.687523,1.066,Multan,Original synthetic customer
+C0589,Synthetic outlet C0589,B030,Burewala,Workshop,30.180909,72.742936,8.102,Multan,Original synthetic customer
+C0590,Synthetic outlet C0590,B030,Burewala,Paint dealer,30.223754,72.691602,8.97,Multan,Original synthetic customer
+C0591,Synthetic outlet C0591,B030,Burewala,Paint dealer,30.163107,72.678238,0.481,Multan,Original synthetic customer
+C0592,Synthetic outlet C0592,B030,Burewala,Supermarket,30.145725,72.68557,2.094,Multan,Original synthetic customer
+C0593,Synthetic outlet C0593,B030,Burewala,Paint dealer,30.136909,72.750613,9.074,Multan,Original synthetic customer
+C0594,Synthetic outlet C0594,B030,Burewala,Pharmacy,30.126807,72.652675,5.663,Multan,Original synthetic customer
+C0595,Synthetic outlet C0595,B030,Burewala,Paint dealer,30.173073,72.680695,1.819,Multan,Original synthetic customer
+C0596,Synthetic outlet C0596,B030,Burewala,Grocery,30.157068,72.699061,2.327,Multan,Original synthetic customer
+C0597,Synthetic outlet C0597,B030,Burewala,Workshop,30.145924,72.626451,6.727,Multan,Original synthetic customer
+C0598,Synthetic outlet C0598,B030,Burewala,Pharmacy,30.124719,72.634447,7.35,Multan,Original synthetic customer
+C0599,Synthetic outlet C0599,B030,Burewala,Cosmetics,30.203916,72.674166,6.144,Multan,Original synthetic customer
+C0600,Synthetic outlet C0600,B030,Burewala,Grocery,30.110027,72.625507,9.548,Multan,Original synthetic customer
+C0601,Synthetic outlet C0601,B031,Islamabad,Grocery,33.633459,73.056245,5.13,Islamabad,Original synthetic customer
+C0602,Synthetic outlet C0602,B031,Islamabad,Workshop,33.671686,73.021847,3.265,Islamabad,Original synthetic customer
+C0603,Synthetic outlet C0603,B031,Islamabad,Workshop,33.69935,73.025479,4.968,Islamabad,Original synthetic customer
+C0604,Synthetic outlet C0604,B031,Islamabad,Pharmacy,33.664946,73.017396,3.836,Islamabad,Original synthetic customer
+C0605,Synthetic outlet C0605,B031,Islamabad,Grocery,33.687752,73.044979,2.535,Islamabad,Original synthetic customer
+C0606,Synthetic outlet C0606,B031,Islamabad,Paint dealer,33.671175,73.043076,0.817,Islamabad,Original synthetic customer
+C0607,Synthetic outlet C0607,B031,Islamabad,Workshop,33.688142,73.025827,3.765,Islamabad,Original synthetic customer
+C0608,Synthetic outlet C0608,B031,Islamabad,Pharmacy,33.709168,73.091042,7.223,Islamabad,Original synthetic customer
+C0609,Synthetic outlet C0609,B031,Islamabad,Cosmetics,33.669562,73.045253,0.552,Islamabad,Original synthetic customer
+C0610,Synthetic outlet C0610,B031,Islamabad,Pharmacy,33.63921,73.064619,4.602,Islamabad,Original synthetic customer
+C0611,Synthetic outlet C0611,B031,Islamabad,Paint dealer,33.625316,73.031399,6.573,Islamabad,Original synthetic customer
+C0612,Synthetic outlet C0612,B031,Islamabad,Supermarket,33.644517,73.005499,6.249,Islamabad,Original synthetic customer
+C0613,Synthetic outlet C0613,B031,Islamabad,Grocery,33.725464,73.037199,7.85,Islamabad,Original synthetic customer
+C0614,Synthetic outlet C0614,B031,Islamabad,Pharmacy,33.728546,73.043157,8.176,Islamabad,Original synthetic customer
+C0615,Synthetic outlet C0615,B031,Islamabad,Cosmetics,33.657634,73.110655,7.224,Islamabad,Original synthetic customer
+C0616,Synthetic outlet C0616,B031,Islamabad,Paint dealer,33.669,73.038267,1.364,Islamabad,Original synthetic customer
+C0617,Synthetic outlet C0617,B031,Islamabad,Grocery,33.669996,73.007235,4.947,Islamabad,Original synthetic customer
+C0618,Synthetic outlet C0618,B031,Islamabad,Workshop,33.644654,73.093908,6.182,Islamabad,Original synthetic customer
+C0619,Synthetic outlet C0619,B031,Islamabad,Cosmetics,33.68403,73.066623,2.739,Islamabad,Original synthetic customer
+C0620,Synthetic outlet C0620,B031,Islamabad,Workshop,33.675459,73.051726,0.785,Islamabad,Original synthetic customer
+C0621,Synthetic outlet C0621,B032,Abbottabad,Workshop,34.173108,73.198349,2.527,Abbottabad,Original synthetic customer
+C0622,Synthetic outlet C0622,B032,Abbottabad,Grocery,34.135875,73.222672,4.753,Abbottabad,Original synthetic customer
+C0623,Synthetic outlet C0623,B032,Abbottabad,Grocery,34.201231,73.21656,4.359,Abbottabad,Original synthetic customer
+C0624,Synthetic outlet C0624,B032,Abbottabad,Paint dealer,34.155429,73.223939,2.075,Abbottabad,Original synthetic customer
+C0625,Synthetic outlet C0625,B032,Abbottabad,Pharmacy,34.22921,73.209999,8.31,Abbottabad,Original synthetic customer
+C0626,Synthetic outlet C0626,B032,Abbottabad,Grocery,34.11325,73.262553,9.283,Abbottabad,Original synthetic customer
+C0627,Synthetic outlet C0627,B032,Abbottabad,Supermarket,34.17451,73.20064,2.313,Abbottabad,Original synthetic customer
+C0628,Synthetic outlet C0628,B032,Abbottabad,Workshop,34.227765,73.261211,9.323,Abbottabad,Original synthetic customer
+C0629,Synthetic outlet C0629,B032,Abbottabad,Paint dealer,34.166302,73.218376,0.547,Abbottabad,Original synthetic customer
+C0630,Synthetic outlet C0630,B032,Abbottabad,Cosmetics,34.191446,73.143585,9.278,Abbottabad,Original synthetic customer
+C0631,Synthetic outlet C0631,B032,Abbottabad,Pharmacy,34.231077,73.182185,9.538,Abbottabad,Original synthetic customer
+C0632,Synthetic outlet C0632,B032,Abbottabad,Supermarket,34.171556,73.216167,0.491,Abbottabad,Original synthetic customer
+C0633,Synthetic outlet C0633,B032,Abbottabad,Paint dealer,34.224041,73.235461,7.719,Abbottabad,Original synthetic customer
+C0634,Synthetic outlet C0634,B032,Abbottabad,Grocery,34.121307,73.280542,9.711,Abbottabad,Original synthetic customer
+C0635,Synthetic outlet C0635,B032,Abbottabad,Cosmetics,34.232388,73.243838,9.094,Abbottabad,Original synthetic customer
+C0636,Synthetic outlet C0636,B032,Abbottabad,Grocery,34.22407,73.273603,9.719,Abbottabad,Original synthetic customer
+C0637,Synthetic outlet C0637,B032,Abbottabad,Pharmacy,34.151545,73.176024,5.671,Abbottabad,Original synthetic customer
+C0638,Synthetic outlet C0638,B032,Abbottabad,Pharmacy,34.168144,73.210458,1.127,Abbottabad,Original synthetic customer
+C0639,Synthetic outlet C0639,B032,Abbottabad,Paint dealer,34.179138,73.146435,8.554,Abbottabad,Original synthetic customer
+C0640,Synthetic outlet C0640,B032,Abbottabad,Workshop,34.19999,73.179108,6.283,Abbottabad,Original synthetic customer
+C0641,Synthetic outlet C0641,B033,Haripur,Grocery,33.986996,72.875529,6.291,Abbottabad,Original synthetic customer
+C0642,Synthetic outlet C0642,B033,Haripur,Paint dealer,33.999926,72.893825,4.391,Abbottabad,Original synthetic customer
+C0643,Synthetic outlet C0643,B033,Haripur,Cosmetics,34.030309,72.945454,5.879,Abbottabad,Original synthetic customer
+C0644,Synthetic outlet C0644,B033,Haripur,Workshop,33.991293,72.946004,1.853,Abbottabad,Original synthetic customer
+C0645,Synthetic outlet C0645,B033,Haripur,Workshop,33.951135,72.884939,7.494,Abbottabad,Original synthetic customer
+C0646,Synthetic outlet C0646,B033,Haripur,Grocery,33.994959,72.922594,1.097,Abbottabad,Original synthetic customer
+C0647,Synthetic outlet C0647,B033,Haripur,Paint dealer,34.04321,72.931816,7.399,Abbottabad,Original synthetic customer
+C0648,Synthetic outlet C0648,B033,Haripur,Cosmetics,33.928775,72.923198,8.546,Abbottabad,Original synthetic customer
+C0649,Synthetic outlet C0649,B033,Haripur,Grocery,33.974378,72.891676,4.922,Abbottabad,Original synthetic customer
+C0650,Synthetic outlet C0650,B033,Haripur,Pharmacy,34.027345,72.938481,5.282,Abbottabad,Original synthetic customer
+C0651,Synthetic outlet C0651,B033,Haripur,Workshop,33.970206,72.947032,3.38,Abbottabad,Original synthetic customer
+C0652,Synthetic outlet C0652,B033,Haripur,Cosmetics,34.045345,72.878615,9.707,Abbottabad,Original synthetic customer
+C0653,Synthetic outlet C0653,B033,Haripur,Supermarket,33.96472,72.873201,7.43,Abbottabad,Original synthetic customer
+C0654,Synthetic outlet C0654,B033,Haripur,Pharmacy,33.992188,72.963968,3.926,Abbottabad,Original synthetic customer
+C0655,Synthetic outlet C0655,B033,Haripur,Workshop,33.998909,72.915741,2.058,Abbottabad,Original synthetic customer
+C0656,Synthetic outlet C0656,B033,Haripur,Pharmacy,33.979657,72.947622,2.488,Abbottabad,Original synthetic customer
+C0657,Synthetic outlet C0657,B033,Haripur,Grocery,34.011055,72.896541,4.84,Abbottabad,Original synthetic customer
+C0658,Synthetic outlet C0658,B033,Haripur,Cosmetics,33.969427,73.008107,9.446,Abbottabad,Original synthetic customer
+C0659,Synthetic outlet C0659,B033,Haripur,Workshop,33.944858,72.895313,7.44,Abbottabad,Original synthetic customer
+C0660,Synthetic outlet C0660,B033,Haripur,Pharmacy,33.975961,72.942804,2.447,Abbottabad,Original synthetic customer
+C0661,Synthetic outlet C0661,B034,Attock,Pharmacy,33.760335,72.433929,8.647,Islamabad,Original synthetic customer
+C0662,Synthetic outlet C0662,B034,Attock,Supermarket,33.791854,72.33727,4.015,Islamabad,Original synthetic customer
+C0663,Synthetic outlet C0663,B034,Attock,Pharmacy,33.793568,72.428581,8.573,Islamabad,Original synthetic customer
+C0664,Synthetic outlet C0664,B034,Attock,Cosmetics,33.78674,72.371879,2.701,Islamabad,Original synthetic customer
+C0665,Synthetic outlet C0665,B034,Attock,Pharmacy,33.745136,72.40588,6.329,Islamabad,Original synthetic customer
+C0666,Synthetic outlet C0666,B034,Attock,Grocery,33.756498,72.281233,9.293,Islamabad,Original synthetic customer
+C0667,Synthetic outlet C0667,B034,Attock,Pharmacy,33.777258,72.336863,2.857,Islamabad,Original synthetic customer
+C0668,Synthetic outlet C0668,B034,Attock,Workshop,33.820678,72.359518,7.044,Islamabad,Original synthetic customer
+C0669,Synthetic outlet C0669,B034,Attock,Workshop,33.749591,72.441867,9.876,Islamabad,Original synthetic customer
+C0670,Synthetic outlet C0670,B034,Attock,Cosmetics,33.759009,72.368631,1.824,Islamabad,Original synthetic customer
+C0671,Synthetic outlet C0671,B034,Attock,Supermarket,33.775756,72.368038,1.226,Islamabad,Original synthetic customer
+C0672,Synthetic outlet C0672,B034,Attock,Paint dealer,33.725982,72.333087,6.863,Islamabad,Original synthetic customer
+C0673,Synthetic outlet C0673,B034,Attock,Pharmacy,33.79622,72.35952,3.645,Islamabad,Original synthetic customer
+C0674,Synthetic outlet C0674,B034,Attock,Cosmetics,33.767682,72.351254,1.061,Islamabad,Original synthetic customer
+C0675,Synthetic outlet C0675,B034,Attock,Paint dealer,33.740574,72.335882,4.949,Islamabad,Original synthetic customer
+C0676,Synthetic outlet C0676,B034,Attock,Paint dealer,33.727189,72.401309,7.629,Islamabad,Original synthetic customer
+C0677,Synthetic outlet C0677,B034,Attock,Pharmacy,33.789337,72.346299,3.119,Islamabad,Original synthetic customer
+C0678,Synthetic outlet C0678,B034,Attock,Paint dealer,33.744107,72.360603,3.6,Islamabad,Original synthetic customer
+C0679,Synthetic outlet C0679,B034,Attock,Cosmetics,33.810693,72.415109,8.516,Islamabad,Original synthetic customer
+C0680,Synthetic outlet C0680,B034,Attock,Workshop,33.744332,72.394847,5.38,Islamabad,Original synthetic customer
+C0681,Synthetic outlet C0681,B035,Mansehra,Pharmacy,34.385696,73.230303,8.486,Abbottabad,Original synthetic customer
+C0682,Synthetic outlet C0682,B035,Mansehra,Cosmetics,34.339987,73.238863,4.671,Abbottabad,Original synthetic customer
+C0683,Synthetic outlet C0683,B035,Mansehra,Paint dealer,34.398263,73.209222,9.547,Abbottabad,Original synthetic customer
+C0684,Synthetic outlet C0684,B035,Mansehra,Pharmacy,34.284281,73.216726,6.638,Abbottabad,Original synthetic customer
+C0685,Synthetic outlet C0685,B035,Mansehra,Paint dealer,34.322885,73.190285,1.49,Abbottabad,Original synthetic customer
+C0686,Synthetic outlet C0686,B035,Mansehra,Grocery,34.294605,73.264521,8.892,Abbottabad,Original synthetic customer
+C0687,Synthetic outlet C0687,B035,Mansehra,Paint dealer,34.297905,73.221237,5.084,Abbottabad,Original synthetic customer
+C0688,Synthetic outlet C0688,B035,Mansehra,Cosmetics,34.342097,73.196161,1.738,Abbottabad,Original synthetic customer
+C0689,Synthetic outlet C0689,B035,Mansehra,Pharmacy,34.330164,73.183931,1.845,Abbottabad,Original synthetic customer
+C0690,Synthetic outlet C0690,B035,Mansehra,Grocery,34.281343,73.184542,6.992,Abbottabad,Original synthetic customer
+C0691,Synthetic outlet C0691,B035,Mansehra,Paint dealer,34.328713,73.207069,0.831,Abbottabad,Original synthetic customer
+C0692,Synthetic outlet C0692,B035,Mansehra,Pharmacy,34.347984,73.183537,3.133,Abbottabad,Original synthetic customer
+C0693,Synthetic outlet C0693,B035,Mansehra,Supermarket,34.331157,73.214923,1.72,Abbottabad,Original synthetic customer
+C0694,Synthetic outlet C0694,B035,Mansehra,Grocery,34.314846,73.235819,4.62,Abbottabad,Original synthetic customer
+C0695,Synthetic outlet C0695,B035,Mansehra,Workshop,34.356404,73.179438,4.363,Abbottabad,Original synthetic customer
+C0696,Synthetic outlet C0696,B035,Mansehra,Cosmetics,34.291832,73.191325,5.398,Abbottabad,Original synthetic customer
+C0697,Synthetic outlet C0697,B035,Mansehra,Workshop,34.328936,73.173317,3.066,Abbottabad,Original synthetic customer
+C0698,Synthetic outlet C0698,B035,Mansehra,Grocery,34.325861,73.196786,0.683,Abbottabad,Original synthetic customer
+C0699,Synthetic outlet C0699,B035,Mansehra,Pharmacy,34.304205,73.155007,6.288,Abbottabad,Original synthetic customer
+C0700,Synthetic outlet C0700,B035,Mansehra,Cosmetics,34.321275,73.232948,3.972,Abbottabad,Original synthetic customer
+C0701,Synthetic outlet C0701,B036,Muzaffarabad,Cosmetics,34.37259,73.527827,6.644,Muzaffarabad,Original synthetic customer
+C0702,Synthetic outlet C0702,B036,Muzaffarabad,Paint dealer,34.365503,73.481121,1.421,Muzaffarabad,Original synthetic customer
+C0703,Synthetic outlet C0703,B036,Muzaffarabad,Workshop,34.372044,73.473666,0.508,Muzaffarabad,Original synthetic customer
+C0704,Synthetic outlet C0704,B036,Muzaffarabad,Paint dealer,34.384004,73.452884,2.765,Muzaffarabad,Original synthetic customer
+C0705,Synthetic outlet C0705,B036,Muzaffarabad,Grocery,34.362885,73.510662,4.769,Muzaffarabad,Original synthetic customer
+C0706,Synthetic outlet C0706,B036,Muzaffarabad,Pharmacy,34.342225,73.456316,4.168,Muzaffarabad,Original synthetic customer
+C0707,Synthetic outlet C0707,B036,Muzaffarabad,Workshop,34.38533,73.401205,8.174,Muzaffarabad,Original synthetic customer
+C0708,Synthetic outlet C0708,B036,Muzaffarabad,Cosmetics,34.376088,73.435818,4.012,Muzaffarabad,Original synthetic customer
+C0709,Synthetic outlet C0709,B036,Muzaffarabad,Workshop,34.33349,73.488026,5.48,Muzaffarabad,Original synthetic customer
+C0710,Synthetic outlet C0710,B036,Muzaffarabad,Cosmetics,34.326691,73.477882,6.087,Muzaffarabad,Original synthetic customer
+C0711,Synthetic outlet C0711,B036,Muzaffarabad,Grocery,34.374207,73.46983,0.585,Muzaffarabad,Original synthetic customer
+C0712,Synthetic outlet C0712,B036,Muzaffarabad,Supermarket,34.352495,73.428645,5.332,Muzaffarabad,Original synthetic customer
+C0713,Synthetic outlet C0713,B036,Muzaffarabad,Paint dealer,34.380499,73.440419,3.694,Muzaffarabad,Original synthetic customer
+C0714,Synthetic outlet C0714,B036,Muzaffarabad,Cosmetics,34.39608,73.447803,4.43,Muzaffarabad,Original synthetic customer
+C0715,Synthetic outlet C0715,B036,Muzaffarabad,Grocery,34.372256,73.458642,1.34,Muzaffarabad,Original synthetic customer
+C0716,Synthetic outlet C0716,B036,Muzaffarabad,Pharmacy,34.39254,73.533318,7.91,Muzaffarabad,Original synthetic customer
+C0717,Synthetic outlet C0717,B036,Muzaffarabad,Workshop,34.307165,73.438675,9.445,Muzaffarabad,Original synthetic customer
+C0718,Synthetic outlet C0718,B036,Muzaffarabad,Workshop,34.3734,73.473069,0.589,Muzaffarabad,Original synthetic customer
+C0719,Synthetic outlet C0719,B036,Muzaffarabad,Paint dealer,34.344601,73.425982,6.162,Muzaffarabad,Original synthetic customer
+C0720,Synthetic outlet C0720,B036,Muzaffarabad,Grocery,34.423417,73.451341,7.727,Muzaffarabad,Original synthetic customer
+C0721,Synthetic outlet C0721,B037,Rawalpindi,Cosmetics,33.577652,73.05785,3.116,Rawalpindi,Original synthetic customer
+C0722,Synthetic outlet C0722,B037,Rawalpindi,Paint dealer,33.547769,73.088073,7.954,Rawalpindi,Original synthetic customer
+C0723,Synthetic outlet C0723,B037,Rawalpindi,Cosmetics,33.645311,73.072469,6.461,Rawalpindi,Original synthetic customer
+C0724,Synthetic outlet C0724,B037,Rawalpindi,Cosmetics,33.664908,73.039859,9.318,Rawalpindi,Original synthetic customer
+C0725,Synthetic outlet C0725,B037,Rawalpindi,Supermarket,33.656345,73.11116,9.818,Rawalpindi,Original synthetic customer
+C0726,Synthetic outlet C0726,B037,Rawalpindi,Pharmacy,33.605444,73.061725,0.783,Rawalpindi,Original synthetic customer
+C0727,Synthetic outlet C0727,B037,Rawalpindi,Pharmacy,33.600828,73.100217,4.657,Rawalpindi,Original synthetic customer
+C0728,Synthetic outlet C0728,B037,Rawalpindi,Paint dealer,33.637183,73.079503,5.64,Rawalpindi,Original synthetic customer
+C0729,Synthetic outlet C0729,B037,Rawalpindi,Grocery,33.587649,73.064296,1.787,Rawalpindi,Original synthetic customer
+C0730,Synthetic outlet C0730,B037,Rawalpindi,Grocery,33.574149,73.056853,3.612,Rawalpindi,Original synthetic customer
+C0731,Synthetic outlet C0731,B037,Rawalpindi,Supermarket,33.572767,73.138811,9.879,Rawalpindi,Original synthetic customer
+C0732,Synthetic outlet C0732,B037,Rawalpindi,Paint dealer,33.603627,73.061444,0.531,Rawalpindi,Original synthetic customer
+C0733,Synthetic outlet C0733,B037,Rawalpindi,Cosmetics,33.626002,73.086367,4.73,Rawalpindi,Original synthetic customer
+C0734,Synthetic outlet C0734,B037,Rawalpindi,Cosmetics,33.554334,73.108615,8.484,Rawalpindi,Original synthetic customer
+C0735,Synthetic outlet C0735,B037,Rawalpindi,Cosmetics,33.623331,73.071201,3.492,Rawalpindi,Original synthetic customer
+C0736,Synthetic outlet C0736,B037,Rawalpindi,Grocery,33.588512,73.019144,4.992,Rawalpindi,Original synthetic customer
+C0737,Synthetic outlet C0737,B037,Rawalpindi,Pharmacy,33.618787,73.141502,9.789,Rawalpindi,Original synthetic customer
+C0738,Synthetic outlet C0738,B037,Rawalpindi,Grocery,33.588566,73.100446,4.945,Rawalpindi,Original synthetic customer
+C0739,Synthetic outlet C0739,B037,Rawalpindi,Paint dealer,33.590745,73.068716,1.635,Rawalpindi,Original synthetic customer
+C0740,Synthetic outlet C0740,B037,Rawalpindi,Paint dealer,33.594563,73.063772,0.873,Rawalpindi,Original synthetic customer
+C0741,Synthetic outlet C0741,B038,Gujjar Khan,Pharmacy,33.318159,73.300851,9.474,Rawalpindi,Original synthetic customer
+C0742,Synthetic outlet C0742,B038,Gujjar Khan,Pharmacy,33.266084,73.31634,2.933,Rawalpindi,Original synthetic customer
+C0743,Synthetic outlet C0743,B038,Gujjar Khan,Pharmacy,33.274468,73.265849,5.227,Rawalpindi,Original synthetic customer
+C0744,Synthetic outlet C0744,B038,Gujjar Khan,Workshop,33.258978,73.300083,1.248,Rawalpindi,Original synthetic customer
+C0745,Synthetic outlet C0745,B038,Gujjar Khan,Supermarket,33.218008,73.298036,4.453,Rawalpindi,Original synthetic customer
+C0746,Synthetic outlet C0746,B038,Gujjar Khan,Paint dealer,33.183043,73.305285,9.327,Rawalpindi,Original synthetic customer
+C0747,Synthetic outlet C0747,B038,Gujjar Khan,Supermarket,33.231305,73.338846,5.21,Rawalpindi,Original synthetic customer
+C0748,Synthetic outlet C0748,B038,Gujjar Khan,Paint dealer,33.186467,73.334953,9.721,Rawalpindi,Original synthetic customer
+C0749,Synthetic outlet C0749,B038,Gujjar Khan,Cosmetics,33.253938,73.275795,2.866,Rawalpindi,Original synthetic customer
+C0750,Synthetic outlet C0750,B038,Gujjar Khan,Pharmacy,33.270406,73.262178,5.231,Rawalpindi,Original synthetic customer
+C0751,Synthetic outlet C0751,B038,Gujjar Khan,Workshop,33.245957,73.374235,8.647,Rawalpindi,Original synthetic customer
+C0752,Synthetic outlet C0752,B038,Gujjar Khan,Paint dealer,33.23516,73.336223,4.689,Rawalpindi,Original synthetic customer
+C0753,Synthetic outlet C0753,B038,Gujjar Khan,Paint dealer,33.251041,73.326338,3.065,Rawalpindi,Original synthetic customer
+C0754,Synthetic outlet C0754,B038,Gujjar Khan,Workshop,33.18856,73.309339,8.609,Rawalpindi,Original synthetic customer
+C0755,Synthetic outlet C0755,B038,Gujjar Khan,Pharmacy,33.237909,73.267572,4.127,Rawalpindi,Original synthetic customer
+C0756,Synthetic outlet C0756,B038,Gujjar Khan,Grocery,33.255373,73.346733,5.483,Rawalpindi,Original synthetic customer
+C0757,Synthetic outlet C0757,B038,Gujjar Khan,Cosmetics,33.21584,73.373465,9.772,Rawalpindi,Original synthetic customer
+C0758,Synthetic outlet C0758,B038,Gujjar Khan,Pharmacy,33.264141,73.292092,2.17,Rawalpindi,Original synthetic customer
+C0759,Synthetic outlet C0759,B038,Gujjar Khan,Supermarket,33.272479,73.30847,3.276,Rawalpindi,Original synthetic customer
+C0760,Synthetic outlet C0760,B038,Gujjar Khan,Pharmacy,33.245297,73.301415,0.674,Rawalpindi,Original synthetic customer
+C0761,Synthetic outlet C0761,B039,Chakwal,Supermarket,32.922865,72.825494,4.146,Rawalpindi,Original synthetic customer
+C0762,Synthetic outlet C0762,B039,Chakwal,Supermarket,32.939695,72.875996,2.302,Rawalpindi,Original synthetic customer
+C0763,Synthetic outlet C0763,B039,Chakwal,Supermarket,32.977597,72.877406,6.92,Rawalpindi,Original synthetic customer
+C0764,Synthetic outlet C0764,B039,Chakwal,Paint dealer,32.939855,72.873873,2.12,Rawalpindi,Original synthetic customer
+C0765,Synthetic outlet C0765,B039,Chakwal,Cosmetics,32.973134,72.831237,6.87,Rawalpindi,Original synthetic customer
+C0766,Synthetic outlet C0766,B039,Chakwal,Supermarket,32.950907,72.861451,2.911,Rawalpindi,Original synthetic customer
+C0767,Synthetic outlet C0767,B039,Chakwal,Grocery,32.940315,72.890111,3.794,Rawalpindi,Original synthetic customer
+C0768,Synthetic outlet C0768,B039,Chakwal,Cosmetics,32.956337,72.86625,3.733,Rawalpindi,Original synthetic customer
+C0769,Synthetic outlet C0769,B039,Chakwal,Pharmacy,32.970188,72.899949,7.274,Rawalpindi,Original synthetic customer
+C0770,Synthetic outlet C0770,B039,Chakwal,Pharmacy,32.904508,72.831433,4.865,Rawalpindi,Original synthetic customer
+C0771,Synthetic outlet C0771,B039,Chakwal,Supermarket,32.931455,72.892976,3.852,Rawalpindi,Original synthetic customer
+C0772,Synthetic outlet C0772,B039,Chakwal,Grocery,32.874009,72.829031,8.581,Rawalpindi,Original synthetic customer
+C0773,Synthetic outlet C0773,B039,Chakwal,Supermarket,32.894311,72.832953,5.879,Rawalpindi,Original synthetic customer
+C0774,Synthetic outlet C0774,B039,Chakwal,Pharmacy,32.940239,72.843082,2.433,Rawalpindi,Original synthetic customer
+C0775,Synthetic outlet C0775,B039,Chakwal,Workshop,32.994995,72.862309,9.038,Rawalpindi,Original synthetic customer
+C0776,Synthetic outlet C0776,B039,Chakwal,Workshop,32.945981,72.834923,3.673,Rawalpindi,Original synthetic customer
+C0777,Synthetic outlet C0777,B039,Chakwal,Grocery,32.926045,72.855625,0.75,Rawalpindi,Original synthetic customer
+C0778,Synthetic outlet C0778,B039,Chakwal,Cosmetics,32.949256,72.897575,5.136,Rawalpindi,Original synthetic customer
+C0779,Synthetic outlet C0779,B039,Chakwal,Cosmetics,32.93162,72.8467,1.568,Rawalpindi,Original synthetic customer
+C0780,Synthetic outlet C0780,B039,Chakwal,Supermarket,32.941821,72.841956,2.67,Rawalpindi,Original synthetic customer
+C0781,Synthetic outlet C0781,B040,Jhelum,Supermarket,32.938542,73.794833,7.565,Sialkot,Original synthetic customer
+C0782,Synthetic outlet C0782,B040,Jhelum,Paint dealer,32.950255,73.723161,1.633,Sialkot,Original synthetic customer
+C0783,Synthetic outlet C0783,B040,Jhelum,Supermarket,32.883807,73.749688,8.141,Sialkot,Original synthetic customer
+C0784,Synthetic outlet C0784,B040,Jhelum,Grocery,32.886199,73.681312,9.391,Sialkot,Original synthetic customer
+C0785,Synthetic outlet C0785,B040,Jhelum,Supermarket,32.984489,73.724869,6.213,Sialkot,Original synthetic customer
+C0786,Synthetic outlet C0786,B040,Jhelum,Pharmacy,32.906542,73.777237,7.211,Sialkot,Original synthetic customer
+C0787,Synthetic outlet C0787,B040,Jhelum,Supermarket,32.960141,73.672721,7.244,Sialkot,Original synthetic customer
+C0788,Synthetic outlet C0788,B040,Jhelum,Pharmacy,32.910232,73.807362,9.929,Sialkot,Original synthetic customer
+C0789,Synthetic outlet C0789,B040,Jhelum,Grocery,32.948018,73.700092,3.662,Sialkot,Original synthetic customer
+C0790,Synthetic outlet C0790,B040,Jhelum,Workshop,32.928732,73.720152,1.942,Sialkot,Original synthetic customer
+C0791,Synthetic outlet C0791,B040,Jhelum,Grocery,32.948109,73.775029,5.372,Sialkot,Original synthetic customer
+C0792,Synthetic outlet C0792,B040,Jhelum,Paint dealer,32.906019,73.754272,5.507,Sialkot,Original synthetic customer
+C0793,Synthetic outlet C0793,B040,Jhelum,Paint dealer,32.933808,73.746301,2.087,Sialkot,Original synthetic customer
+C0794,Synthetic outlet C0794,B040,Jhelum,Cosmetics,32.979823,73.755368,6.276,Sialkot,Original synthetic customer
+C0795,Synthetic outlet C0795,B040,Jhelum,Workshop,32.943612,73.730816,0.511,Sialkot,Original synthetic customer
+C0796,Synthetic outlet C0796,B040,Jhelum,Grocery,32.901865,73.795516,9.302,Sialkot,Original synthetic customer
+C0797,Synthetic outlet C0797,B040,Jhelum,Pharmacy,32.960868,73.732989,2.921,Sialkot,Original synthetic customer
+C0798,Synthetic outlet C0798,B040,Jhelum,Pharmacy,32.942753,73.735587,0.756,Sialkot,Original synthetic customer
+C0799,Synthetic outlet C0799,B040,Jhelum,Cosmetics,32.938417,73.718001,1.417,Sialkot,Original synthetic customer
+C0800,Synthetic outlet C0800,B040,Jhelum,Cosmetics,32.934968,73.707758,2.687,Sialkot,Original synthetic customer
+C0801,Synthetic outlet C0801,B041,Kotli,Workshop,33.518447,73.874081,3.011,Rawalpindi,Original synthetic customer
+C0802,Synthetic outlet C0802,B041,Kotli,Supermarket,33.517965,73.905438,0.691,Rawalpindi,Original synthetic customer
+C0803,Synthetic outlet C0803,B041,Kotli,Pharmacy,33.536985,73.883147,3.064,Rawalpindi,Original synthetic customer
+C0804,Synthetic outlet C0804,B041,Kotli,Workshop,33.506653,73.889293,2.232,Rawalpindi,Original synthetic customer
+C0805,Synthetic outlet C0805,B041,Kotli,Paint dealer,33.540314,73.924688,4.019,Rawalpindi,Original synthetic customer
+C0806,Synthetic outlet C0806,B041,Kotli,Paint dealer,33.538186,73.927666,4.082,Rawalpindi,Original synthetic customer
+C0807,Synthetic outlet C0807,B041,Kotli,Supermarket,33.51084,73.870595,3.638,Rawalpindi,Original synthetic customer
+C0808,Synthetic outlet C0808,B041,Kotli,Supermarket,33.531825,73.926974,3.531,Rawalpindi,Original synthetic customer
+C0809,Synthetic outlet C0809,B041,Kotli,Supermarket,33.511098,73.89951,1.239,Rawalpindi,Original synthetic customer
+C0810,Synthetic outlet C0810,B041,Kotli,Paint dealer,33.524437,73.899725,0.618,Rawalpindi,Original synthetic customer
+C0811,Synthetic outlet C0811,B041,Kotli,Pharmacy,33.536688,73.900504,2.32,Rawalpindi,Original synthetic customer
+C0812,Synthetic outlet C0812,B041,Kotli,Workshop,33.574793,73.906876,7.657,Rawalpindi,Original synthetic customer
+C0813,Synthetic outlet C0813,B041,Kotli,Pharmacy,33.591239,73.896282,9.911,Rawalpindi,Original synthetic customer
+C0814,Synthetic outlet C0814,B041,Kotli,Supermarket,33.462259,73.859279,9.311,Rawalpindi,Original synthetic customer
+C0815,Synthetic outlet C0815,B041,Kotli,Pharmacy,33.546275,73.932292,5.228,Rawalpindi,Original synthetic customer
+C0816,Synthetic outlet C0816,B041,Kotli,Cosmetics,33.551577,73.871478,5.494,Rawalpindi,Original synthetic customer
+C0817,Synthetic outlet C0817,B041,Kotli,Paint dealer,33.537886,73.879946,3.403,Rawalpindi,Original synthetic customer
+C0818,Synthetic outlet C0818,B041,Kotli,Workshop,33.465161,73.884785,7.824,Rawalpindi,Original synthetic customer
+C0819,Synthetic outlet C0819,B041,Kotli,Paint dealer,33.479862,73.85378,7.735,Rawalpindi,Original synthetic customer
+C0820,Synthetic outlet C0820,B041,Kotli,Pharmacy,33.511121,73.972575,8.5,Rawalpindi,Original synthetic customer
+C0821,Synthetic outlet C0821,B042,Peshawar,Pharmacy,34.071474,71.604382,8.994,Peshawar,Original synthetic customer
+C0822,Synthetic outlet C0822,B042,Peshawar,Workshop,33.982843,71.557873,4.555,Peshawar,Original synthetic customer
+C0823,Synthetic outlet C0823,B042,Peshawar,Supermarket,33.994515,71.644659,7.755,Peshawar,Original synthetic customer
+C0824,Synthetic outlet C0824,B042,Peshawar,Grocery,33.979767,71.519553,8.135,Peshawar,Original synthetic customer
+C0825,Synthetic outlet C0825,B042,Peshawar,Paint dealer,34.022408,71.555133,3.344,Peshawar,Original synthetic customer
+C0826,Synthetic outlet C0826,B042,Peshawar,Cosmetics,34.076607,71.589216,9.319,Peshawar,Original synthetic customer
+C0827,Synthetic outlet C0827,B042,Peshawar,Grocery,34.002389,71.5737,1.283,Peshawar,Original synthetic customer
+C0828,Synthetic outlet C0828,B042,Peshawar,Paint dealer,34.018396,71.665722,9.945,Peshawar,Original synthetic customer
+C0829,Synthetic outlet C0829,B042,Peshawar,Cosmetics,34.049336,71.531857,7.788,Peshawar,Original synthetic customer
+C0830,Synthetic outlet C0830,B042,Peshawar,Cosmetics,34.009789,71.591043,1.273,Peshawar,Original synthetic customer
+C0831,Synthetic outlet C0831,B042,Peshawar,Workshop,33.973058,71.542784,6.69,Peshawar,Original synthetic customer
+C0832,Synthetic outlet C0832,B042,Peshawar,Supermarket,34.005219,71.577983,0.704,Peshawar,Original synthetic customer
+C0833,Synthetic outlet C0833,B042,Peshawar,Supermarket,33.965478,71.621013,7.787,Peshawar,Original synthetic customer
+C0834,Synthetic outlet C0834,B042,Peshawar,Cosmetics,33.984506,71.517119,8.066,Peshawar,Original synthetic customer
+C0835,Synthetic outlet C0835,B042,Peshawar,Pharmacy,34.003265,71.527048,6.173,Peshawar,Original synthetic customer
+C0836,Synthetic outlet C0836,B042,Peshawar,Grocery,33.953375,71.549467,8.621,Peshawar,Original synthetic customer
+C0837,Synthetic outlet C0837,B042,Peshawar,Workshop,34.010501,71.568585,1.317,Peshawar,Original synthetic customer
+C0838,Synthetic outlet C0838,B042,Peshawar,Pharmacy,34.031686,71.577264,3.031,Peshawar,Original synthetic customer
+C0839,Synthetic outlet C0839,B042,Peshawar,Cosmetics,33.982573,71.598381,4.361,Peshawar,Original synthetic customer
+C0840,Synthetic outlet C0840,B042,Peshawar,Pharmacy,34.004386,71.579378,0.784,Peshawar,Original synthetic customer
+C0841,Synthetic outlet C0841,B043,Mardan,Pharmacy,34.233631,72.043194,4.689,Peshawar,Original synthetic customer
+C0842,Synthetic outlet C0842,B043,Mardan,Cosmetics,34.206007,72.01559,2.928,Peshawar,Original synthetic customer
+C0843,Synthetic outlet C0843,B043,Mardan,Paint dealer,34.170349,72.03542,4.155,Peshawar,Original synthetic customer
+C0844,Synthetic outlet C0844,B043,Mardan,Supermarket,34.173091,72.06123,4.466,Peshawar,Original synthetic customer
+C0845,Synthetic outlet C0845,B043,Mardan,Grocery,34.252804,72.082873,8.84,Peshawar,Original synthetic customer
+C0846,Synthetic outlet C0846,B043,Mardan,Pharmacy,34.216473,72.023447,2.977,Peshawar,Original synthetic customer
+C0847,Synthetic outlet C0847,B043,Mardan,Grocery,34.148966,72.087829,8.976,Peshawar,Original synthetic customer
+C0848,Synthetic outlet C0848,B043,Mardan,Workshop,34.186767,72.004521,4.474,Peshawar,Original synthetic customer
+C0849,Synthetic outlet C0849,B043,Mardan,Pharmacy,34.215009,72.064775,3.53,Peshawar,Original synthetic customer
+C0850,Synthetic outlet C0850,B043,Mardan,Supermarket,34.236405,72.029149,5.211,Peshawar,Original synthetic customer
+C0851,Synthetic outlet C0851,B043,Mardan,Grocery,34.213744,72.074442,4.396,Peshawar,Original synthetic customer
+C0852,Synthetic outlet C0852,B043,Mardan,Supermarket,34.206397,72.063575,2.852,Peshawar,Original synthetic customer
+C0853,Synthetic outlet C0853,B043,Mardan,Workshop,34.223722,72.004866,5.213,Peshawar,Original synthetic customer
+C0854,Synthetic outlet C0854,B043,Mardan,Supermarket,34.211266,72.031661,1.836,Peshawar,Original synthetic customer
+C0855,Synthetic outlet C0855,B043,Mardan,Cosmetics,34.206377,72.071807,3.762,Peshawar,Original synthetic customer
+C0856,Synthetic outlet C0856,B043,Mardan,Pharmacy,34.158876,72.049545,5.82,Peshawar,Original synthetic customer
+C0857,Synthetic outlet C0857,B043,Mardan,Grocery,34.196757,72.002332,4.354,Peshawar,Original synthetic customer
+C0858,Synthetic outlet C0858,B043,Mardan,Paint dealer,34.243133,71.989984,8.306,Peshawar,Original synthetic customer
+C0859,Synthetic outlet C0859,B043,Mardan,Grocery,34.185158,72.05705,2.846,Peshawar,Original synthetic customer
+C0860,Synthetic outlet C0860,B043,Mardan,Supermarket,34.13055,72.030994,9.709,Peshawar,Original synthetic customer
+C0861,Synthetic outlet C0861,B044,Mingora,Pharmacy,34.777033,72.290655,7.927,Abbottabad,Original synthetic customer
+C0862,Synthetic outlet C0862,B044,Mingora,Grocery,34.771758,72.275745,9.687,Abbottabad,Original synthetic customer
+C0863,Synthetic outlet C0863,B044,Mingora,Cosmetics,34.792488,72.287624,8.442,Abbottabad,Original synthetic customer
+C0864,Synthetic outlet C0864,B044,Mingora,Workshop,34.768653,72.353507,1.743,Abbottabad,Original synthetic customer
+C0865,Synthetic outlet C0865,B044,Mingora,Grocery,34.810994,72.389136,5.442,Abbottabad,Original synthetic customer
+C0866,Synthetic outlet C0866,B044,Mingora,Paint dealer,34.791913,72.350004,2.011,Abbottabad,Original synthetic customer
+C0867,Synthetic outlet C0867,B044,Mingora,Cosmetics,34.819413,72.305939,8.251,Abbottabad,Original synthetic customer
+C0868,Synthetic outlet C0868,B044,Mingora,Paint dealer,34.792842,72.30984,5.998,Abbottabad,Original synthetic customer
+C0869,Synthetic outlet C0869,B044,Mingora,Grocery,34.796952,72.374971,2.911,Abbottabad,Original synthetic customer
+C0870,Synthetic outlet C0870,B044,Mingora,Workshop,34.798955,72.438344,9.323,Abbottabad,Original synthetic customer
+C0871,Synthetic outlet C0871,B044,Mingora,Grocery,34.779571,72.347015,1.484,Abbottabad,Original synthetic customer
+C0872,Synthetic outlet C0872,B044,Mingora,Workshop,34.821302,72.367367,5.802,Abbottabad,Original synthetic customer
+C0873,Synthetic outlet C0873,B044,Mingora,Cosmetics,34.832178,72.351655,7.315,Abbottabad,Original synthetic customer
+C0874,Synthetic outlet C0874,B044,Mingora,Supermarket,34.775147,72.365751,0.941,Abbottabad,Original synthetic customer
+C0875,Synthetic outlet C0875,B044,Mingora,Grocery,34.77155,72.307313,6.129,Abbottabad,Original synthetic customer
+C0876,Synthetic outlet C0876,B044,Mingora,Cosmetics,34.825029,72.313193,8.229,Abbottabad,Original synthetic customer
+C0877,Synthetic outlet C0877,B044,Mingora,Grocery,34.774184,72.365519,1.025,Abbottabad,Original synthetic customer
+C0878,Synthetic outlet C0878,B044,Mingora,Cosmetics,34.763937,72.402146,5.305,Abbottabad,Original synthetic customer
+C0879,Synthetic outlet C0879,B044,Mingora,Paint dealer,34.764023,72.344168,2.863,Abbottabad,Original synthetic customer
+C0880,Synthetic outlet C0880,B044,Mingora,Pharmacy,34.737556,72.331186,6.755,Abbottabad,Original synthetic customer
+C0881,Synthetic outlet C0881,B045,Dera Ismail Khan,Pharmacy,31.820815,70.906942,1.517,Sargodha,Original synthetic customer
+C0882,Synthetic outlet C0882,B045,Dera Ismail Khan,Pharmacy,31.77577,70.852557,9.393,Sargodha,Original synthetic customer
+C0883,Synthetic outlet C0883,B045,Dera Ismail Khan,Pharmacy,31.889397,70.869926,8.987,Sargodha,Original synthetic customer
+C0884,Synthetic outlet C0884,B045,Dera Ismail Khan,Grocery,31.814745,70.903701,2.165,Sargodha,Original synthetic customer
+C0885,Synthetic outlet C0885,B045,Dera Ismail Khan,Pharmacy,31.838237,70.927887,3.486,Sargodha,Original synthetic customer
+C0886,Synthetic outlet C0886,B045,Dera Ismail Khan,Cosmetics,31.798897,70.935595,6.03,Sargodha,Original synthetic customer
+C0887,Synthetic outlet C0887,B045,Dera Ismail Khan,Pharmacy,31.788761,70.938071,7.285,Sargodha,Original synthetic customer
+C0888,Synthetic outlet C0888,B045,Dera Ismail Khan,Paint dealer,31.852659,70.928807,4.636,Sargodha,Original synthetic customer
+C0889,Synthetic outlet C0889,B045,Dera Ismail Khan,Paint dealer,31.837037,70.913589,1.879,Sargodha,Original synthetic customer
+C0890,Synthetic outlet C0890,B045,Dera Ismail Khan,Paint dealer,31.826039,70.889309,1.377,Sargodha,Original synthetic customer
+C0891,Synthetic outlet C0891,B045,Dera Ismail Khan,Cosmetics,31.791659,70.971597,9.996,Sargodha,Original synthetic customer
+C0892,Synthetic outlet C0892,B045,Dera Ismail Khan,Pharmacy,31.862863,70.888732,4.758,Sargodha,Original synthetic customer
+C0893,Synthetic outlet C0893,B045,Dera Ismail Khan,Workshop,31.832539,70.974229,8.773,Sargodha,Original synthetic customer
+C0894,Synthetic outlet C0894,B045,Dera Ismail Khan,Pharmacy,31.859348,70.92475,5.018,Sargodha,Original synthetic customer
+C0895,Synthetic outlet C0895,B045,Dera Ismail Khan,Supermarket,31.831466,70.821669,9.252,Sargodha,Original synthetic customer
+C0896,Synthetic outlet C0896,B045,Dera Ismail Khan,Supermarket,31.836435,70.892979,1.22,Sargodha,Original synthetic customer
+C0897,Synthetic outlet C0897,B045,Dera Ismail Khan,Paint dealer,31.828139,70.912274,1.472,Sargodha,Original synthetic customer
+C0898,Synthetic outlet C0898,B045,Dera Ismail Khan,Cosmetics,31.849887,70.975407,9.323,Sargodha,Original synthetic customer
+C0899,Synthetic outlet C0899,B045,Dera Ismail Khan,Paint dealer,31.856826,70.973959,9.495,Sargodha,Original synthetic customer
+C0900,Synthetic outlet C0900,B045,Dera Ismail Khan,Workshop,31.805744,70.896027,3.404,Sargodha,Original synthetic customer
+C0901,Synthetic outlet C0901,B046,Bannu,Supermarket,32.963245,70.606413,3.793,Peshawar,Original synthetic customer
+C0902,Synthetic outlet C0902,B046,Bannu,Workshop,32.987983,70.640496,4.73,Peshawar,Original synthetic customer
+C0903,Synthetic outlet C0903,B046,Bannu,Pharmacy,33.020254,70.610525,4.38,Peshawar,Original synthetic customer
+C0904,Synthetic outlet C0904,B046,Bannu,Workshop,32.97425,70.602193,2.204,Peshawar,Original synthetic customer
+C0905,Synthetic outlet C0905,B046,Bannu,Pharmacy,33.052798,70.580428,9.022,Peshawar,Original synthetic customer
+C0906,Synthetic outlet C0906,B046,Bannu,Workshop,32.978365,70.58026,2.813,Peshawar,Original synthetic customer
+C0907,Synthetic outlet C0907,B046,Bannu,Supermarket,32.938486,70.601733,7.163,Peshawar,Original synthetic customer
+C0908,Synthetic outlet C0908,B046,Bannu,Workshop,32.995641,70.605614,1.021,Peshawar,Original synthetic customer
+C0909,Synthetic outlet C0909,B046,Bannu,Grocery,32.989918,70.606415,0.748,Peshawar,Original synthetic customer
+C0910,Synthetic outlet C0910,B046,Bannu,Supermarket,32.976684,70.654929,6.666,Peshawar,Original synthetic customer
+C0911,Synthetic outlet C0911,B046,Bannu,Workshop,32.992431,70.56893,3.638,Peshawar,Original synthetic customer
+C0912,Synthetic outlet C0912,B046,Bannu,Grocery,33.024365,70.559885,6.684,Peshawar,Original synthetic customer
+C0913,Synthetic outlet C0913,B046,Bannu,Pharmacy,32.997505,70.593638,1.28,Peshawar,Original synthetic customer
+C0914,Synthetic outlet C0914,B046,Bannu,Grocery,33.058148,70.592091,9.517,Peshawar,Original synthetic customer
+C0915,Synthetic outlet C0915,B046,Bannu,Pharmacy,33.044194,70.592808,7.579,Peshawar,Original synthetic customer
+C0916,Synthetic outlet C0916,B046,Bannu,Supermarket,33.050631,70.577995,8.809,Peshawar,Original synthetic customer
+C0917,Synthetic outlet C0917,B046,Bannu,Cosmetics,33.000932,70.606317,1.689,Peshawar,Original synthetic customer
+C0918,Synthetic outlet C0918,B046,Bannu,Pharmacy,33.006115,70.622584,3.457,Peshawar,Original synthetic customer
+C0919,Synthetic outlet C0919,B046,Bannu,Grocery,32.980535,70.631672,3.92,Peshawar,Original synthetic customer
+C0920,Synthetic outlet C0920,B046,Bannu,Pharmacy,32.952289,70.584488,5.545,Peshawar,Original synthetic customer
+C0921,Synthetic outlet C0921,B047,Swabi,Workshop,34.139069,72.48608,3.232,Abbottabad,Original synthetic customer
+C0922,Synthetic outlet C0922,B047,Swabi,Workshop,34.123905,72.463134,0.959,Abbottabad,Original synthetic customer
+C0923,Synthetic outlet C0923,B047,Swabi,Pharmacy,34.099024,72.447166,3.925,Abbottabad,Original synthetic customer
+C0924,Synthetic outlet C0924,B047,Swabi,Pharmacy,34.100392,72.463544,2.825,Abbottabad,Original synthetic customer
+C0925,Synthetic outlet C0925,B047,Swabi,Grocery,34.134927,72.50063,4.09,Abbottabad,Original synthetic customer
+C0926,Synthetic outlet C0926,B047,Swabi,Workshop,34.119666,72.489729,2.271,Abbottabad,Original synthetic customer
+C0927,Synthetic outlet C0927,B047,Swabi,Paint dealer,34.131128,72.491276,2.896,Abbottabad,Original synthetic customer
+C0928,Synthetic outlet C0928,B047,Swabi,Paint dealer,34.147554,72.425325,6.41,Abbottabad,Original synthetic customer
+C0929,Synthetic outlet C0929,B047,Swabi,Pharmacy,34.09447,72.451969,4.111,Abbottabad,Original synthetic customer
+C0930,Synthetic outlet C0930,B047,Swabi,Cosmetics,34.117517,72.437994,3.699,Abbottabad,Original synthetic customer
+C0931,Synthetic outlet C0931,B047,Swabi,Grocery,34.108686,72.51592,5.513,Abbottabad,Original synthetic customer
+C0932,Synthetic outlet C0932,B047,Swabi,Paint dealer,34.081245,72.519049,7.803,Abbottabad,Original synthetic customer
+C0933,Synthetic outlet C0933,B047,Swabi,Cosmetics,34.096085,72.489665,4.021,Abbottabad,Original synthetic customer
+C0934,Synthetic outlet C0934,B047,Swabi,Pharmacy,34.122728,72.417702,6.03,Abbottabad,Original synthetic customer
+C0935,Synthetic outlet C0935,B047,Swabi,Paint dealer,34.129743,72.386744,9.675,Abbottabad,Original synthetic customer
+C0936,Synthetic outlet C0936,B047,Swabi,Cosmetics,34.130411,72.515207,5.399,Abbottabad,Original synthetic customer
+C0937,Synthetic outlet C0937,B047,Swabi,Supermarket,34.181314,72.441481,9.132,Abbottabad,Original synthetic customer
+C0938,Synthetic outlet C0938,B047,Swabi,Pharmacy,34.161866,72.517907,8.015,Abbottabad,Original synthetic customer
+C0939,Synthetic outlet C0939,B047,Swabi,Grocery,34.125374,72.465038,0.94,Abbottabad,Original synthetic customer
+C0940,Synthetic outlet C0940,B047,Swabi,Workshop,34.146173,72.493097,4.505,Abbottabad,Original synthetic customer
+C0941,Synthetic outlet C0941,B048,Kohat,Pharmacy,33.585343,71.501027,7.096,Peshawar,Original synthetic customer
+C0942,Synthetic outlet C0942,B048,Kohat,Pharmacy,33.630464,71.369899,9.873,Peshawar,Original synthetic customer
+C0943,Synthetic outlet C0943,B048,Kohat,Paint dealer,33.604762,71.477357,4.787,Peshawar,Original synthetic customer
+C0944,Synthetic outlet C0944,B048,Kohat,Pharmacy,33.58219,71.445659,1.268,Peshawar,Original synthetic customer
+C0945,Synthetic outlet C0945,B048,Kohat,Supermarket,33.550434,71.455472,5.784,Peshawar,Original synthetic customer
+C0946,Synthetic outlet C0946,B048,Kohat,Paint dealer,33.590341,71.453753,1.593,Peshawar,Original synthetic customer
+C0947,Synthetic outlet C0947,B048,Kohat,Cosmetics,33.576469,71.376341,7.607,Peshawar,Original synthetic customer
+C0948,Synthetic outlet C0948,B048,Kohat,Cosmetics,33.612505,71.403455,5.262,Peshawar,Original synthetic customer
+C0949,Synthetic outlet C0949,B048,Kohat,Grocery,33.627229,71.395049,7.338,Peshawar,Original synthetic customer
+C0950,Synthetic outlet C0950,B048,Kohat,Supermarket,33.556525,71.503897,8.741,Peshawar,Original synthetic customer
+C0951,Synthetic outlet C0951,B048,Kohat,Supermarket,33.544617,71.429311,6.428,Peshawar,Original synthetic customer
+C0952,Synthetic outlet C0952,B048,Kohat,Cosmetics,33.590452,71.494145,6.269,Peshawar,Original synthetic customer
+C0953,Synthetic outlet C0953,B048,Kohat,Grocery,33.591796,71.505928,7.637,Peshawar,Original synthetic customer
+C0954,Synthetic outlet C0954,B048,Kohat,Grocery,33.622296,71.502193,8.484,Peshawar,Original synthetic customer
+C0955,Synthetic outlet C0955,B048,Kohat,Paint dealer,33.648463,71.412204,8.74,Peshawar,Original synthetic customer
+C0956,Synthetic outlet C0956,B048,Kohat,Paint dealer,33.59398,71.435944,0.726,Peshawar,Original synthetic customer
+C0957,Synthetic outlet C0957,B048,Kohat,Paint dealer,33.597049,71.391253,5.728,Peshawar,Original synthetic customer
+C0958,Synthetic outlet C0958,B048,Kohat,Pharmacy,33.572435,71.437651,2.457,Peshawar,Original synthetic customer
+C0959,Synthetic outlet C0959,B048,Kohat,Workshop,33.527836,71.444406,8.655,Peshawar,Original synthetic customer
+C0960,Synthetic outlet C0960,B048,Kohat,Pharmacy,33.543233,71.429389,6.615,Peshawar,Original synthetic customer
+C0961,Synthetic outlet C0961,B049,Nowshera,Cosmetics,33.97904,71.971267,4.419,Peshawar,Original synthetic customer
+C0962,Synthetic outlet C0962,B049,Nowshera,Grocery,33.995587,71.987579,2.185,Peshawar,Original synthetic customer
+C0963,Synthetic outlet C0963,B049,Nowshera,Workshop,34.027705,72.003259,3.638,Peshawar,Original synthetic customer
+C0964,Synthetic outlet C0964,B049,Nowshera,Pharmacy,34.046215,72.024073,7.149,Peshawar,Original synthetic customer
+C0965,Synthetic outlet C0965,B049,Nowshera,Paint dealer,34.026096,71.973992,2.342,Peshawar,Original synthetic customer
+C0966,Synthetic outlet C0966,B049,Nowshera,Pharmacy,34.00088,71.981247,1.276,Peshawar,Original synthetic customer
+C0967,Synthetic outlet C0967,B049,Nowshera,Paint dealer,34.071435,71.957543,8.922,Peshawar,Original synthetic customer
+C0968,Synthetic outlet C0968,B049,Nowshera,Supermarket,34.038737,72.037461,7.731,Peshawar,Original synthetic customer
+C0969,Synthetic outlet C0969,B049,Nowshera,Grocery,33.994424,71.973314,2.298,Peshawar,Original synthetic customer
+C0970,Synthetic outlet C0970,B049,Nowshera,Pharmacy,34.016023,72.006704,3.189,Peshawar,Original synthetic customer
+C0971,Synthetic outlet C0971,B049,Nowshera,Paint dealer,34.008599,72.064437,9.731,Peshawar,Original synthetic customer
+C0972,Synthetic outlet C0972,B049,Nowshera,Pharmacy,34.060816,71.991723,7.191,Peshawar,Original synthetic customer
+C0973,Synthetic outlet C0973,B049,Nowshera,Pharmacy,34.042986,72.016893,6.252,Peshawar,Original synthetic customer
+C0974,Synthetic outlet C0974,B049,Nowshera,Cosmetics,34.030798,71.965549,3.336,Peshawar,Original synthetic customer
+C0975,Synthetic outlet C0975,B049,Nowshera,Pharmacy,33.999829,72.005434,3.254,Peshawar,Original synthetic customer
+C0976,Synthetic outlet C0976,B049,Nowshera,Grocery,34.005772,71.975881,0.755,Peshawar,Original synthetic customer
+C0977,Synthetic outlet C0977,B049,Nowshera,Cosmetics,33.958138,71.993971,7.386,Peshawar,Original synthetic customer
+C0978,Synthetic outlet C0978,B049,Nowshera,Paint dealer,34.005389,71.984017,0.791,Peshawar,Original synthetic customer
+C0979,Synthetic outlet C0979,B049,Nowshera,Paint dealer,34.007027,71.979272,0.422,Peshawar,Original synthetic customer
+C0980,Synthetic outlet C0980,B049,Nowshera,Workshop,34.030444,72.03928,7.397,Peshawar,Original synthetic customer
+C0981,Synthetic outlet C0981,B050,Gilgit,Grocery,35.988227,74.303952,9.508,Gilgit,Original synthetic customer
+C0982,Synthetic outlet C0982,B050,Gilgit,Supermarket,35.942921,74.248135,7.657,Gilgit,Original synthetic customer
+C0983,Synthetic outlet C0983,B050,Gilgit,Pharmacy,35.918138,74.266403,4.914,Gilgit,Original synthetic customer
+C0984,Synthetic outlet C0984,B050,Gilgit,Workshop,35.884344,74.318751,5.053,Gilgit,Original synthetic customer
+C0985,Synthetic outlet C0985,B050,Gilgit,Cosmetics,35.938853,74.343299,4.573,Gilgit,Original synthetic customer
+C0986,Synthetic outlet C0986,B050,Gilgit,Grocery,35.942114,74.295132,3.5,Gilgit,Original synthetic customer
+C0987,Synthetic outlet C0987,B050,Gilgit,Paint dealer,35.898912,74.350241,5.396,Gilgit,Original synthetic customer
+C0988,Synthetic outlet C0988,B050,Gilgit,Grocery,35.950953,74.322452,4.525,Gilgit,Original synthetic customer
+C0989,Synthetic outlet C0989,B050,Gilgit,Pharmacy,35.895801,74.355537,6.131,Gilgit,Original synthetic customer
+C0990,Synthetic outlet C0990,B050,Gilgit,Paint dealer,35.93789,74.232964,9.02,Gilgit,Original synthetic customer
+C0991,Synthetic outlet C0991,B050,Gilgit,Cosmetics,35.86865,74.248432,9.95,Gilgit,Original synthetic customer
+C0992,Synthetic outlet C0992,B050,Gilgit,Paint dealer,35.920043,74.299936,1.133,Gilgit,Original synthetic customer
+C0993,Synthetic outlet C0993,B050,Gilgit,Cosmetics,35.927942,74.275126,4.078,Gilgit,Original synthetic customer
+C0994,Synthetic outlet C0994,B050,Gilgit,Workshop,35.923602,74.328249,2.114,Gilgit,Original synthetic customer
+C0995,Synthetic outlet C0995,B050,Gilgit,Cosmetics,35.944034,74.294587,3.764,Gilgit,Original synthetic customer
+C0996,Synthetic outlet C0996,B050,Gilgit,Grocery,35.89909,74.320599,3.142,Gilgit,Original synthetic customer
+C0997,Synthetic outlet C0997,B050,Gilgit,Grocery,35.910506,74.296008,2.055,Gilgit,Original synthetic customer
+C0998,Synthetic outlet C0998,B050,Gilgit,Paint dealer,35.9756,74.310997,7.729,Gilgit,Original synthetic customer
+C0999,Synthetic outlet C0999,B050,Gilgit,Grocery,35.957031,74.308093,5.152,Gilgit,Original synthetic customer
+C1000,Synthetic outlet C1000,B050,Gilgit,Supermarket,35.9072,74.390379,9.222,Gilgit,Original synthetic customer
+C1001,Synthetic outlet C1001,B051,Lahore,Grocery,31.524583,74.35221,0.689,Lahore,Original synthetic customer
+C1002,Synthetic outlet C1002,B051,Lahore,Pharmacy,31.512915,74.352231,1.02,Lahore,Original synthetic customer
+C1003,Synthetic outlet C1003,B051,Lahore,Cosmetics,31.541098,74.376042,4.257,Lahore,Original synthetic customer
+C1004,Synthetic outlet C1004,B051,Lahore,Pharmacy,31.524755,74.357919,1.148,Lahore,Original synthetic customer
+C1005,Synthetic outlet C1005,B051,Lahore,Supermarket,31.505919,74.3319,2.904,Lahore,Original synthetic customer
+C1006,Synthetic outlet C1006,B051,Lahore,Workshop,31.46449,74.401852,9.864,Lahore,Original synthetic customer
+C1007,Synthetic outlet C1007,B051,Lahore,Grocery,31.535139,74.340503,2.386,Lahore,Original synthetic customer
+C1008,Synthetic outlet C1008,B051,Lahore,Grocery,31.513089,74.367467,2.282,Lahore,Original synthetic customer
+C1009,Synthetic outlet C1009,B051,Lahore,Pharmacy,31.513675,74.300798,5.896,Lahore,Original synthetic customer
+C1010,Synthetic outlet C1010,B051,Lahore,Paint dealer,31.483924,74.360551,5.168,Lahore,Original synthetic customer
+C1011,Synthetic outlet C1011,B051,Lahore,Supermarket,31.497007,74.307538,5.961,Lahore,Original synthetic customer
+C1012,Synthetic outlet C1012,B051,Lahore,Cosmetics,31.49668,74.33021,4.001,Lahore,Original synthetic customer
+C1013,Synthetic outlet C1013,B051,Lahore,Grocery,31.460928,74.361959,8.332,Lahore,Original synthetic customer
+C1014,Synthetic outlet C1014,B051,Lahore,Paint dealer,31.531694,74.345548,1.709,Lahore,Original synthetic customer
+C1015,Synthetic outlet C1015,B051,Lahore,Grocery,31.502196,74.381696,4.498,Lahore,Original synthetic customer
+C1016,Synthetic outlet C1016,B051,Lahore,Paint dealer,31.542275,74.403127,7.014,Lahore,Original synthetic customer
+C1017,Synthetic outlet C1017,B051,Lahore,Grocery,31.492574,74.283722,8.73,Lahore,Original synthetic customer
+C1018,Synthetic outlet C1018,B051,Lahore,Workshop,31.536048,74.322667,3.932,Lahore,Original synthetic customer
+C1019,Synthetic outlet C1019,B051,Lahore,Pharmacy,31.560675,74.362337,5.839,Lahore,Original synthetic customer
+C1020,Synthetic outlet C1020,B051,Lahore,Pharmacy,31.512886,74.352733,1.04,Lahore,Original synthetic customer
+C1021,Synthetic outlet C1021,B052,Sheikhupura,Supermarket,31.721309,73.969347,2.014,Lahore,Original synthetic customer
+C1022,Synthetic outlet C1022,B052,Sheikhupura,Grocery,31.709982,73.971201,1.04,Lahore,Original synthetic customer
+C1023,Synthetic outlet C1023,B052,Sheikhupura,Grocery,31.763029,73.976787,7.38,Lahore,Original synthetic customer
+C1024,Synthetic outlet C1024,B052,Sheikhupura,Cosmetics,31.687795,73.974781,3.147,Lahore,Original synthetic customer
+C1025,Synthetic outlet C1025,B052,Sheikhupura,Pharmacy,31.6817,73.9276,7.34,Lahore,Original synthetic customer
+C1026,Synthetic outlet C1026,B052,Sheikhupura,Supermarket,31.707638,73.988114,1.014,Lahore,Original synthetic customer
+C1027,Synthetic outlet C1027,B052,Sheikhupura,Paint dealer,31.769064,73.956232,8.677,Lahore,Original synthetic customer
+C1028,Synthetic outlet C1028,B052,Sheikhupura,Grocery,31.669575,74.032973,8.416,Lahore,Original synthetic customer
+C1029,Synthetic outlet C1029,B052,Sheikhupura,Supermarket,31.709361,73.969618,1.231,Lahore,Original synthetic customer
+C1030,Synthetic outlet C1030,B052,Sheikhupura,Pharmacy,31.706437,73.982918,0.604,Lahore,Original synthetic customer
+C1031,Synthetic outlet C1031,B052,Sheikhupura,Supermarket,31.703896,73.977064,0.917,Lahore,Original synthetic customer
+C1032,Synthetic outlet C1032,B052,Sheikhupura,Pharmacy,31.698336,73.908662,8.59,Lahore,Original synthetic customer
+C1033,Synthetic outlet C1033,B052,Sheikhupura,Grocery,31.69108,73.978751,2.634,Lahore,Original synthetic customer
+C1034,Synthetic outlet C1034,B052,Sheikhupura,Grocery,31.743928,73.953644,5.652,Lahore,Original synthetic customer
+C1035,Synthetic outlet C1035,B052,Sheikhupura,Workshop,31.68184,73.998382,4.477,Lahore,Original synthetic customer
+C1036,Synthetic outlet C1036,B052,Sheikhupura,Grocery,31.675181,73.925813,8.031,Lahore,Original synthetic customer
+C1037,Synthetic outlet C1037,B052,Sheikhupura,Paint dealer,31.689959,74.015923,5.08,Lahore,Original synthetic customer
+C1038,Synthetic outlet C1038,B052,Sheikhupura,Workshop,31.678685,74.003955,5.193,Lahore,Original synthetic customer
+C1039,Synthetic outlet C1039,B052,Sheikhupura,Supermarket,31.643804,74.010758,9.894,Lahore,Original synthetic customer
+C1040,Synthetic outlet C1040,B052,Sheikhupura,Pharmacy,31.719211,73.990939,1.82,Lahore,Original synthetic customer
+C1041,Synthetic outlet C1041,B053,Kasur,Paint dealer,31.170493,74.488353,8.371,Lahore,Original synthetic customer
+C1042,Synthetic outlet C1042,B053,Kasur,Workshop,31.116888,74.443627,0.873,Lahore,Original synthetic customer
+C1043,Synthetic outlet C1043,B053,Kasur,Grocery,31.099989,74.415371,4.972,Lahore,Original synthetic customer
+C1044,Synthetic outlet C1044,B053,Kasur,Workshop,31.086663,74.386108,8.904,Lahore,Original synthetic customer
+C1045,Synthetic outlet C1045,B053,Kasur,Workshop,31.168385,74.457059,6.777,Lahore,Original synthetic customer
+C1046,Synthetic outlet C1046,B053,Kasur,Grocery,31.096801,74.501917,6.969,Lahore,Original synthetic customer
+C1047,Synthetic outlet C1047,B053,Kasur,Grocery,31.126741,74.473149,2.909,Lahore,Original synthetic customer
+C1048,Synthetic outlet C1048,B053,Kasur,Paint dealer,31.125575,74.413567,4.404,Lahore,Original synthetic customer
+C1049,Synthetic outlet C1049,B053,Kasur,Grocery,31.137985,74.424804,3.903,Lahore,Original synthetic customer
+C1050,Synthetic outlet C1050,B053,Kasur,Cosmetics,31.120809,74.495319,5.394,Lahore,Original synthetic customer
+C1051,Synthetic outlet C1051,B053,Kasur,Grocery,31.102871,74.414749,4.823,Lahore,Original synthetic customer
+C1052,Synthetic outlet C1052,B053,Kasur,Paint dealer,31.137416,74.471495,3.521,Lahore,Original synthetic customer
+C1053,Synthetic outlet C1053,B053,Kasur,Pharmacy,31.116246,74.477512,3.315,Lahore,Original synthetic customer
+C1054,Synthetic outlet C1054,B053,Kasur,Grocery,31.132922,74.467938,2.789,Lahore,Original synthetic customer
+C1055,Synthetic outlet C1055,B053,Kasur,Grocery,31.114151,74.481954,3.888,Lahore,Original synthetic customer
+C1056,Synthetic outlet C1056,B053,Kasur,Pharmacy,31.114042,74.436398,1.818,Lahore,Original synthetic customer
+C1057,Synthetic outlet C1057,B053,Kasur,Cosmetics,31.173335,74.41062,8.769,Lahore,Original synthetic customer
+C1058,Synthetic outlet C1058,B053,Kasur,Grocery,31.133047,74.49957,6.17,Lahore,Original synthetic customer
+C1059,Synthetic outlet C1059,B053,Kasur,Paint dealer,31.108454,74.446349,1.663,Lahore,Original synthetic customer
+C1060,Synthetic outlet C1060,B053,Kasur,Cosmetics,31.104742,74.393478,7.053,Lahore,Original synthetic customer
+C1061,Synthetic outlet C1061,B054,Sahiwal,Pharmacy,30.728728,73.08918,8.534,Faisalabad,Original synthetic customer
+C1062,Synthetic outlet C1062,B054,Sahiwal,Workshop,30.655252,73.095807,2.661,Faisalabad,Original synthetic customer
+C1063,Synthetic outlet C1063,B054,Sahiwal,Cosmetics,30.669579,73.125253,1.824,Faisalabad,Original synthetic customer
+C1064,Synthetic outlet C1064,B054,Sahiwal,Paint dealer,30.667677,73.107283,0.458,Faisalabad,Original synthetic customer
+C1065,Synthetic outlet C1065,B054,Sahiwal,Pharmacy,30.667442,73.116271,0.83,Faisalabad,Original synthetic customer
+C1066,Synthetic outlet C1066,B054,Sahiwal,Paint dealer,30.724857,73.100356,7.711,Faisalabad,Original synthetic customer
+C1067,Synthetic outlet C1067,B054,Sahiwal,Cosmetics,30.6126,73.158664,9.875,Faisalabad,Original synthetic customer
+C1068,Synthetic outlet C1068,B054,Sahiwal,Workshop,30.667709,73.103798,0.807,Faisalabad,Original synthetic customer
+C1069,Synthetic outlet C1069,B054,Sahiwal,Supermarket,30.723918,73.119219,7.575,Faisalabad,Original synthetic customer
+C1070,Synthetic outlet C1070,B054,Sahiwal,Paint dealer,30.66379,73.115241,1.067,Faisalabad,Original synthetic customer
+C1071,Synthetic outlet C1071,B054,Sahiwal,Supermarket,30.700921,73.074087,6.074,Faisalabad,Original synthetic customer
+C1072,Synthetic outlet C1072,B054,Sahiwal,Grocery,30.627632,73.069149,7.651,Faisalabad,Original synthetic customer
+C1073,Synthetic outlet C1073,B054,Sahiwal,Grocery,30.644122,73.121055,3.832,Faisalabad,Original synthetic customer
+C1074,Synthetic outlet C1074,B054,Sahiwal,Workshop,30.673179,73.108426,0.48,Faisalabad,Original synthetic customer
+C1075,Synthetic outlet C1075,B054,Sahiwal,Paint dealer,30.696692,73.06945,6.104,Faisalabad,Original synthetic customer
+C1076,Synthetic outlet C1076,B054,Sahiwal,Supermarket,30.638731,73.184521,9.914,Faisalabad,Original synthetic customer
+C1077,Synthetic outlet C1077,B054,Sahiwal,Paint dealer,30.650263,73.103405,2.854,Faisalabad,Original synthetic customer
+C1078,Synthetic outlet C1078,B054,Sahiwal,Grocery,30.654213,73.111175,2.199,Faisalabad,Original synthetic customer
+C1079,Synthetic outlet C1079,B054,Sahiwal,Grocery,30.662393,73.100318,1.568,Faisalabad,Original synthetic customer
+C1080,Synthetic outlet C1080,B054,Sahiwal,Cosmetics,30.649253,73.151303,5.719,Faisalabad,Original synthetic customer
+C1081,Synthetic outlet C1081,B055,Gujranwala,Cosmetics,32.191602,74.241956,6.116,Gujranwala,Original synthetic customer
+C1082,Synthetic outlet C1082,B055,Gujranwala,Workshop,32.239109,74.154507,8.001,Gujranwala,Original synthetic customer
+C1083,Synthetic outlet C1083,B055,Gujranwala,Paint dealer,32.238689,74.160155,7.623,Gujranwala,Original synthetic customer
+C1084,Synthetic outlet C1084,B055,Gujranwala,Pharmacy,32.225691,74.126489,8.967,Gujranwala,Original synthetic customer
+C1085,Synthetic outlet C1085,B055,Gujranwala,Paint dealer,32.247946,74.180558,8.13,Gujranwala,Original synthetic customer
+C1086,Synthetic outlet C1086,B055,Gujranwala,Supermarket,32.189376,74.166592,2.755,Gujranwala,Original synthetic customer
+C1087,Synthetic outlet C1087,B055,Gujranwala,Paint dealer,32.193791,74.141534,5.725,Gujranwala,Original synthetic customer
+C1088,Synthetic outlet C1088,B055,Gujranwala,Pharmacy,32.191841,74.162563,3.237,Gujranwala,Original synthetic customer
+C1089,Synthetic outlet C1089,B055,Gujranwala,Grocery,32.164656,74.193666,3.549,Gujranwala,Original synthetic customer
+C1090,Synthetic outlet C1090,B055,Gujranwala,Grocery,32.125271,74.211451,9.344,Gujranwala,Original synthetic customer
+C1091,Synthetic outlet C1091,B055,Gujranwala,Workshop,32.193063,74.248873,6.938,Gujranwala,Original synthetic customer
+C1092,Synthetic outlet C1092,B055,Gujranwala,Grocery,32.146921,74.124561,9.754,Gujranwala,Original synthetic customer
+C1093,Synthetic outlet C1093,B055,Gujranwala,Workshop,32.18228,74.226165,4.387,Gujranwala,Original synthetic customer
+C1094,Synthetic outlet C1094,B055,Gujranwala,Paint dealer,32.188043,74.237104,5.548,Gujranwala,Original synthetic customer
+C1095,Synthetic outlet C1095,B055,Gujranwala,Grocery,32.158758,74.167873,5.063,Gujranwala,Original synthetic customer
+C1096,Synthetic outlet C1096,B055,Gujranwala,Workshop,32.18145,74.196412,1.408,Gujranwala,Original synthetic customer
+C1097,Synthetic outlet C1097,B055,Gujranwala,Grocery,32.193711,74.212126,2.653,Gujranwala,Original synthetic customer
+C1098,Synthetic outlet C1098,B055,Gujranwala,Grocery,32.20582,74.147569,5.454,Gujranwala,Original synthetic customer
+C1099,Synthetic outlet C1099,B055,Gujranwala,Cosmetics,32.194714,74.183316,1.023,Gujranwala,Original synthetic customer
+C1100,Synthetic outlet C1100,B055,Gujranwala,Pharmacy,32.22322,74.259045,9.341,Gujranwala,Original synthetic customer
+C1101,Synthetic outlet C1101,B056,Gujrat,Pharmacy,32.581261,74.080631,1.567,Sialkot,Original synthetic customer
+C1102,Synthetic outlet C1102,B056,Gujrat,Pharmacy,32.561548,74.096685,2.28,Sialkot,Original synthetic customer
+C1103,Synthetic outlet C1103,B056,Gujrat,Cosmetics,32.586379,74.016826,7.742,Sialkot,Original synthetic customer
+C1104,Synthetic outlet C1104,B056,Gujrat,Grocery,32.575001,74.070541,1.308,Sialkot,Original synthetic customer
+C1105,Synthetic outlet C1105,B056,Gujrat,Pharmacy,32.61198,74.138972,9.041,Sialkot,Original synthetic customer
+C1106,Synthetic outlet C1106,B056,Gujrat,Cosmetics,32.578065,74.017898,7.36,Sialkot,Original synthetic customer
+C1107,Synthetic outlet C1107,B056,Gujrat,Supermarket,32.575566,74.085875,1.035,Sialkot,Original synthetic customer
+C1108,Synthetic outlet C1108,B056,Gujrat,Paint dealer,32.530996,74.118241,7.033,Sialkot,Original synthetic customer
+C1109,Synthetic outlet C1109,B056,Gujrat,Pharmacy,32.616433,74.079518,6.454,Sialkot,Original synthetic customer
+C1110,Synthetic outlet C1110,B056,Gujrat,Cosmetics,32.589461,74.141233,7.665,Sialkot,Original synthetic customer
+C1111,Synthetic outlet C1111,B056,Gujrat,Paint dealer,32.604074,74.138691,8.347,Sialkot,Original synthetic customer
+C1112,Synthetic outlet C1112,B056,Gujrat,Supermarket,32.523609,74.108998,7.288,Sialkot,Original synthetic customer
+C1113,Synthetic outlet C1113,B056,Gujrat,Pharmacy,32.538383,74.044928,6.016,Sialkot,Original synthetic customer
+C1114,Synthetic outlet C1114,B056,Gujrat,Cosmetics,32.592835,74.067844,3.479,Sialkot,Original synthetic customer
+C1115,Synthetic outlet C1115,B056,Gujrat,Cosmetics,32.620611,74.072724,7.086,Sialkot,Original synthetic customer
+C1116,Synthetic outlet C1116,B056,Gujrat,Grocery,32.632466,74.114699,9.586,Sialkot,Original synthetic customer
+C1117,Synthetic outlet C1117,B056,Gujrat,Cosmetics,32.59807,74.119259,6.03,Sialkot,Original synthetic customer
+C1118,Synthetic outlet C1118,B056,Gujrat,Grocery,32.58233,74.024087,6.769,Sialkot,Original synthetic customer
+C1119,Synthetic outlet C1119,B056,Gujrat,Cosmetics,32.565738,74.118789,4.582,Sialkot,Original synthetic customer
+C1120,Synthetic outlet C1120,B056,Gujrat,Workshop,32.611263,74.036731,7.653,Sialkot,Original synthetic customer
+C1121,Synthetic outlet C1121,B057,Sialkot,Cosmetics,32.452862,74.457205,9.976,Sialkot,Original synthetic customer
+C1122,Synthetic outlet C1122,B057,Sialkot,Paint dealer,32.500533,74.540578,1.919,Sialkot,Original synthetic customer
+C1123,Synthetic outlet C1123,B057,Sialkot,Pharmacy,32.498283,74.512789,2.323,Sialkot,Original synthetic customer
+C1124,Synthetic outlet C1124,B057,Sialkot,Workshop,32.507878,74.572498,5.567,Sialkot,Original synthetic customer
+C1125,Synthetic outlet C1125,B057,Sialkot,Paint dealer,32.458053,74.549745,5.008,Sialkot,Original synthetic customer
+C1126,Synthetic outlet C1126,B057,Sialkot,Workshop,32.449976,74.513866,5.876,Sialkot,Original synthetic customer
+C1127,Synthetic outlet C1127,B057,Sialkot,Paint dealer,32.483904,74.529965,0.847,Sialkot,Original synthetic customer
+C1128,Synthetic outlet C1128,B057,Sialkot,Cosmetics,32.478017,74.496506,4.266,Sialkot,Original synthetic customer
+C1129,Synthetic outlet C1129,B057,Sialkot,Cosmetics,32.465278,74.488205,5.985,Sialkot,Original synthetic customer
+C1130,Synthetic outlet C1130,B057,Sialkot,Workshop,32.533165,74.527438,6.007,Sialkot,Original synthetic customer
+C1131,Synthetic outlet C1131,B057,Sialkot,Workshop,32.538214,74.529792,6.701,Sialkot,Original synthetic customer
+C1132,Synthetic outlet C1132,B057,Sialkot,Supermarket,32.437712,74.52357,7.307,Sialkot,Original synthetic customer
+C1133,Synthetic outlet C1133,B057,Sialkot,Grocery,32.52894,74.561472,6.55,Sialkot,Original synthetic customer
+C1134,Synthetic outlet C1134,B057,Sialkot,Grocery,32.482032,74.462592,7.98,Sialkot,Original synthetic customer
+C1135,Synthetic outlet C1135,B057,Sialkot,Pharmacy,32.535466,74.522035,6.388,Sialkot,Original synthetic customer
+C1136,Synthetic outlet C1136,B057,Sialkot,Grocery,32.473385,74.573022,5.548,Sialkot,Original synthetic customer
+C1137,Synthetic outlet C1137,B057,Sialkot,Pharmacy,32.446647,74.542775,6.209,Sialkot,Original synthetic customer
+C1138,Synthetic outlet C1138,B057,Sialkot,Grocery,32.481359,74.535237,1.349,Sialkot,Original synthetic customer
+C1139,Synthetic outlet C1139,B057,Sialkot,Workshop,32.510494,74.538137,3.004,Sialkot,Original synthetic customer
+C1140,Synthetic outlet C1140,B057,Sialkot,Grocery,32.471598,74.48895,5.451,Sialkot,Original synthetic customer
+C1141,Synthetic outlet C1141,B058,Mandi Bahauddin,Cosmetics,32.55182,73.549672,8.776,Gujranwala,Original synthetic customer
+C1142,Synthetic outlet C1142,B058,Mandi Bahauddin,Supermarket,32.601596,73.43261,6.911,Gujranwala,Original synthetic customer
+C1143,Synthetic outlet C1143,B058,Mandi Bahauddin,Pharmacy,32.59442,73.480752,1.245,Gujranwala,Original synthetic customer
+C1144,Synthetic outlet C1144,B058,Mandi Bahauddin,Paint dealer,32.608916,73.443222,6.076,Gujranwala,Original synthetic customer
+C1145,Synthetic outlet C1145,B058,Mandi Bahauddin,Workshop,32.574367,73.500711,2.509,Gujranwala,Original synthetic customer
+C1146,Synthetic outlet C1146,B058,Mandi Bahauddin,Paint dealer,32.566741,73.547201,7.439,Gujranwala,Original synthetic customer
+C1147,Synthetic outlet C1147,B058,Mandi Bahauddin,Workshop,32.589555,73.418797,8.339,Gujranwala,Original synthetic customer
+C1148,Synthetic outlet C1148,B058,Mandi Bahauddin,Cosmetics,32.603895,73.440703,6.087,Gujranwala,Original synthetic customer
+C1149,Synthetic outlet C1149,B058,Mandi Bahauddin,Paint dealer,32.546419,73.492843,6.067,Gujranwala,Original synthetic customer
+C1150,Synthetic outlet C1150,B058,Mandi Bahauddin,Grocery,32.610458,73.470676,3.634,Gujranwala,Original synthetic customer
+C1151,Synthetic outlet C1151,B058,Mandi Bahauddin,Workshop,32.610774,73.521348,4.67,Gujranwala,Original synthetic customer
+C1152,Synthetic outlet C1152,B058,Mandi Bahauddin,Paint dealer,32.635333,73.438852,8.693,Gujranwala,Original synthetic customer
+C1153,Synthetic outlet C1153,B058,Mandi Bahauddin,Pharmacy,32.633451,73.525586,7.337,Gujranwala,Original synthetic customer
+C1154,Synthetic outlet C1154,B058,Mandi Bahauddin,Supermarket,32.612041,73.527746,5.378,Gujranwala,Original synthetic customer
+C1155,Synthetic outlet C1155,B058,Mandi Bahauddin,Cosmetics,32.562439,73.48294,3.919,Gujranwala,Original synthetic customer
+C1156,Synthetic outlet C1156,B058,Mandi Bahauddin,Grocery,32.595638,73.493022,0.86,Gujranwala,Original synthetic customer
+C1157,Synthetic outlet C1157,B058,Mandi Bahauddin,Paint dealer,32.601913,73.494872,1.751,Gujranwala,Original synthetic customer
+C1158,Synthetic outlet C1158,B058,Mandi Bahauddin,Pharmacy,32.606064,73.490062,2.233,Gujranwala,Original synthetic customer
+C1159,Synthetic outlet C1159,B058,Mandi Bahauddin,Grocery,32.563703,73.503197,3.969,Gujranwala,Original synthetic customer
+C1160,Synthetic outlet C1160,B058,Mandi Bahauddin,Pharmacy,32.60049,73.410159,9.463,Gujranwala,Original synthetic customer
+C1161,Synthetic outlet C1161,B059,Narowal,Workshop,32.136778,74.879662,5.237,Sialkot,Original synthetic customer
+C1162,Synthetic outlet C1162,B059,Narowal,Pharmacy,32.089075,74.851711,2.635,Sialkot,Original synthetic customer
+C1163,Synthetic outlet C1163,B059,Narowal,Cosmetics,32.104444,74.859397,1.393,Sialkot,Original synthetic customer
+C1164,Synthetic outlet C1164,B059,Narowal,Paint dealer,32.112872,74.896839,3.631,Sialkot,Original synthetic customer
+C1165,Synthetic outlet C1165,B059,Narowal,Grocery,32.135723,74.925722,8.227,Sialkot,Original synthetic customer
+C1166,Synthetic outlet C1166,B059,Narowal,Paint dealer,32.118753,74.843508,4.065,Sialkot,Original synthetic customer
+C1167,Synthetic outlet C1167,B059,Narowal,Pharmacy,32.124918,74.810532,7.811,Sialkot,Original synthetic customer
+C1168,Synthetic outlet C1168,B059,Narowal,Paint dealer,32.043455,74.853344,8.101,Sialkot,Original synthetic customer
+C1169,Synthetic outlet C1169,B059,Narowal,Pharmacy,32.104369,74.858895,1.442,Sialkot,Original synthetic customer
+C1170,Synthetic outlet C1170,B059,Narowal,Grocery,32.137441,74.899147,6.233,Sialkot,Original synthetic customer
+C1171,Synthetic outlet C1171,B059,Narowal,Paint dealer,32.045531,74.920182,9.605,Sialkot,Original synthetic customer
+C1172,Synthetic outlet C1172,B059,Narowal,Paint dealer,32.09766,74.834051,4.245,Sialkot,Original synthetic customer
+C1173,Synthetic outlet C1173,B059,Narowal,Workshop,32.099709,74.877341,0.865,Sialkot,Original synthetic customer
+C1174,Synthetic outlet C1174,B059,Narowal,Paint dealer,32.100975,74.791351,9.261,Sialkot,Original synthetic customer
+C1175,Synthetic outlet C1175,B059,Narowal,Supermarket,32.036135,74.868022,8.88,Sialkot,Original synthetic customer
+C1176,Synthetic outlet C1176,B059,Narowal,Pharmacy,32.100065,74.824135,5.4,Sialkot,Original synthetic customer
+C1177,Synthetic outlet C1177,B059,Narowal,Pharmacy,32.060066,74.880632,5.69,Sialkot,Original synthetic customer
+C1178,Synthetic outlet C1178,B059,Narowal,Cosmetics,32.088284,74.88512,2.413,Sialkot,Original synthetic customer
+C1179,Synthetic outlet C1179,B059,Narowal,Supermarket,32.111435,74.938865,8.262,Sialkot,Original synthetic customer
+C1180,Synthetic outlet C1180,B059,Narowal,Supermarket,32.109624,74.912451,5.174,Sialkot,Original synthetic customer
+C1181,Synthetic outlet C1181,B060,Hafizabad,Pharmacy,32.070047,73.684048,0.701,Gujranwala,Original synthetic customer
+C1182,Synthetic outlet C1182,B060,Hafizabad,Supermarket,32.106677,73.730106,6.949,Gujranwala,Original synthetic customer
+C1183,Synthetic outlet C1183,B060,Hafizabad,Pharmacy,32.128757,73.731613,9.524,Gujranwala,Original synthetic customer
+C1184,Synthetic outlet C1184,B060,Hafizabad,Grocery,32.096855,73.753483,8.356,Gujranwala,Original synthetic customer
+C1185,Synthetic outlet C1185,B060,Hafizabad,Grocery,32.079896,73.713047,3.043,Gujranwala,Original synthetic customer
+C1186,Synthetic outlet C1186,B060,Hafizabad,Cosmetics,32.072833,73.68324,0.888,Gujranwala,Original synthetic customer
+C1187,Synthetic outlet C1187,B060,Hafizabad,Supermarket,32.015515,73.737614,9.425,Gujranwala,Original synthetic customer
+C1188,Synthetic outlet C1188,B060,Hafizabad,Grocery,32.137461,73.685183,9.394,Gujranwala,Original synthetic customer
+C1189,Synthetic outlet C1189,B060,Hafizabad,Cosmetics,32.09575,73.725458,5.5,Gujranwala,Original synthetic customer
+C1190,Synthetic outlet C1190,B060,Hafizabad,Grocery,32.043127,73.644259,6.556,Gujranwala,Original synthetic customer
+C1191,Synthetic outlet C1191,B060,Hafizabad,Grocery,32.037056,73.702971,4.827,Gujranwala,Original synthetic customer
+C1192,Synthetic outlet C1192,B060,Hafizabad,Grocery,32.045158,73.713354,4.415,Gujranwala,Original synthetic customer
+C1193,Synthetic outlet C1193,B060,Hafizabad,Supermarket,32.07776,73.680851,1.525,Gujranwala,Original synthetic customer
+C1194,Synthetic outlet C1194,B060,Hafizabad,Workshop,32.079287,73.688306,1.306,Gujranwala,Original synthetic customer
+C1195,Synthetic outlet C1195,B060,Hafizabad,Pharmacy,32.083123,73.674089,2.615,Gujranwala,Original synthetic customer
+C1196,Synthetic outlet C1196,B060,Hafizabad,Pharmacy,32.091502,73.756914,8.428,Gujranwala,Original synthetic customer
+C1197,Synthetic outlet C1197,B060,Hafizabad,Pharmacy,32.072335,73.704847,1.779,Gujranwala,Original synthetic customer
+C1198,Synthetic outlet C1198,B060,Hafizabad,Supermarket,32.059763,73.671966,2.557,Gujranwala,Original synthetic customer
+C1199,Synthetic outlet C1199,B060,Hafizabad,Paint dealer,32.060109,73.736568,5.655,Gujranwala,Original synthetic customer
+C1200,Synthetic outlet C1200,B060,Hafizabad,Pharmacy,32.068314,73.669333,2.446,Gujranwala,Original synthetic customer
+C1201,Synthetic outlet C1201,B061,Shakargarh,Cosmetics,32.247202,75.153291,1.946,Sialkot,Original synthetic customer
+C1202,Synthetic outlet C1202,B061,Shakargarh,Workshop,32.220411,75.144499,5.797,Sialkot,Original synthetic customer
+C1203,Synthetic outlet C1203,B061,Shakargarh,Workshop,32.273353,75.130642,3.918,Sialkot,Original synthetic customer
+C1204,Synthetic outlet C1204,B061,Shakargarh,Cosmetics,32.248696,75.107209,6.401,Sialkot,Original synthetic customer
+C1205,Synthetic outlet C1205,B061,Shakargarh,Paint dealer,32.324947,75.172955,9.155,Sialkot,Original synthetic customer
+C1206,Synthetic outlet C1206,B061,Shakargarh,Workshop,32.272523,75.164757,1.828,Sialkot,Original synthetic customer
+C1207,Synthetic outlet C1207,B061,Shakargarh,Paint dealer,32.207029,75.113572,9.165,Sialkot,Original synthetic customer
+C1208,Synthetic outlet C1208,B061,Shakargarh,Pharmacy,32.195055,75.166675,9.061,Sialkot,Original synthetic customer
+C1209,Synthetic outlet C1209,B061,Shakargarh,Grocery,32.256156,75.230931,8.354,Sialkot,Original synthetic customer
+C1210,Synthetic outlet C1210,B061,Shakargarh,Grocery,32.21952,75.186833,6.45,Sialkot,Original synthetic customer
+C1211,Synthetic outlet C1211,B061,Shakargarh,Workshop,32.262267,75.106094,6.344,Sialkot,Original synthetic customer
+C1212,Synthetic outlet C1212,B061,Shakargarh,Cosmetics,32.281742,75.110767,6.528,Sialkot,Original synthetic customer
+C1213,Synthetic outlet C1213,B061,Shakargarh,Pharmacy,32.21318,75.137597,7.02,Sialkot,Original synthetic customer
+C1214,Synthetic outlet C1214,B061,Shakargarh,Supermarket,32.257114,75.162994,0.534,Sialkot,Original synthetic customer
+C1215,Synthetic outlet C1215,B061,Shakargarh,Pharmacy,32.251047,75.240946,9.596,Sialkot,Original synthetic customer
+C1216,Synthetic outlet C1216,B061,Shakargarh,Paint dealer,32.217162,75.152982,6.011,Sialkot,Original synthetic customer
+C1217,Synthetic outlet C1217,B061,Shakargarh,Cosmetics,32.23752,75.221682,7.895,Sialkot,Original synthetic customer
+C1218,Synthetic outlet C1218,B061,Shakargarh,Workshop,32.233483,75.146646,4.006,Sialkot,Original synthetic customer
+C1219,Synthetic outlet C1219,B061,Shakargarh,Pharmacy,32.258418,75.156233,0.494,Sialkot,Original synthetic customer
+C1220,Synthetic outlet C1220,B061,Shakargarh,Supermarket,32.294766,75.17813,5.281,Sialkot,Original synthetic customer
+C1221,Synthetic outlet C1221,B062,Kharian,Grocery,32.847817,73.870302,5.256,Sialkot,Original synthetic customer
+C1222,Synthetic outlet C1222,B062,Kharian,Workshop,32.817739,73.908119,4.581,Sialkot,Original synthetic customer
+C1223,Synthetic outlet C1223,B062,Kharian,Cosmetics,32.83067,73.850798,3.645,Sialkot,Original synthetic customer
+C1224,Synthetic outlet C1224,B062,Kharian,Cosmetics,32.797872,73.851085,2.779,Sialkot,Original synthetic customer
+C1225,Synthetic outlet C1225,B062,Kharian,Supermarket,32.828473,73.911182,5.453,Sialkot,Original synthetic customer
+C1226,Synthetic outlet C1226,B062,Kharian,Pharmacy,32.832132,73.848284,3.987,Sialkot,Original synthetic customer
+C1227,Synthetic outlet C1227,B062,Kharian,Workshop,32.741381,73.885586,9.71,Sialkot,Original synthetic customer
+C1228,Synthetic outlet C1228,B062,Kharian,Supermarket,32.795493,73.872612,2.039,Sialkot,Original synthetic customer
+C1229,Synthetic outlet C1229,B062,Kharian,Paint dealer,32.832824,73.858355,3.452,Sialkot,Original synthetic customer
+C1230,Synthetic outlet C1230,B062,Kharian,Grocery,32.831461,73.880017,3.204,Sialkot,Original synthetic customer
+C1231,Synthetic outlet C1231,B062,Kharian,Pharmacy,32.818751,73.916833,5.604,Sialkot,Original synthetic customer
+C1232,Synthetic outlet C1232,B062,Kharian,Paint dealer,32.778012,73.84725,5.18,Sialkot,Original synthetic customer
+C1233,Synthetic outlet C1233,B062,Kharian,Grocery,32.825877,73.922988,6.571,Sialkot,Original synthetic customer
+C1234,Synthetic outlet C1234,B062,Kharian,Grocery,32.780658,73.796404,9.517,Sialkot,Original synthetic customer
+C1235,Synthetic outlet C1235,B062,Kharian,Paint dealer,32.815022,73.896033,3.12,Sialkot,Original synthetic customer
+C1236,Synthetic outlet C1236,B062,Kharian,Pharmacy,32.851149,73.905193,7.043,Sialkot,Original synthetic customer
+C1237,Synthetic outlet C1237,B062,Kharian,Pharmacy,32.811183,73.875082,0.616,Sialkot,Original synthetic customer
+C1238,Synthetic outlet C1238,B062,Kharian,Cosmetics,32.791544,73.881583,2.9,Sialkot,Original synthetic customer
+C1239,Synthetic outlet C1239,B062,Kharian,Pharmacy,32.82558,73.907041,4.838,Sialkot,Original synthetic customer
+C1240,Synthetic outlet C1240,B062,Kharian,Grocery,32.81321,73.874316,0.673,Sialkot,Original synthetic customer
+C1241,Synthetic outlet C1241,B063,Faisalabad,Grocery,31.449044,73.038994,6.32,Faisalabad,Original synthetic customer
+C1242,Synthetic outlet C1242,B063,Faisalabad,Grocery,31.398741,73.132588,6.903,Faisalabad,Original synthetic customer
+C1243,Synthetic outlet C1243,B063,Faisalabad,Grocery,31.385122,73.12891,7.561,Faisalabad,Original synthetic customer
+C1244,Synthetic outlet C1244,B063,Faisalabad,Paint dealer,31.456171,73.095347,5.347,Faisalabad,Original synthetic customer
+C1245,Synthetic outlet C1245,B063,Faisalabad,Pharmacy,31.392194,73.120727,6.187,Faisalabad,Original synthetic customer
+C1246,Synthetic outlet C1246,B063,Faisalabad,Grocery,31.417201,73.115145,4.187,Faisalabad,Original synthetic customer
+C1247,Synthetic outlet C1247,B063,Faisalabad,Grocery,31.415731,73.075836,0.772,Faisalabad,Original synthetic customer
+C1248,Synthetic outlet C1248,B063,Faisalabad,Supermarket,31.422661,73.090832,1.337,Faisalabad,Original synthetic customer
+C1249,Synthetic outlet C1249,B063,Faisalabad,Workshop,31.456709,73.043649,6.68,Faisalabad,Original synthetic customer
+C1250,Synthetic outlet C1250,B063,Faisalabad,Supermarket,31.484753,73.044075,9.957,Faisalabad,Original synthetic customer
+C1251,Synthetic outlet C1251,B063,Faisalabad,Grocery,31.42307,73.082608,0.527,Faisalabad,Original synthetic customer
+C1252,Synthetic outlet C1252,B063,Faisalabad,Pharmacy,31.452253,73.110252,5.742,Faisalabad,Original synthetic customer
+C1253,Synthetic outlet C1253,B063,Faisalabad,Supermarket,31.460958,73.122507,7.604,Faisalabad,Original synthetic customer
+C1254,Synthetic outlet C1254,B063,Faisalabad,Pharmacy,31.376189,73.032073,8.331,Faisalabad,Original synthetic customer
+C1255,Synthetic outlet C1255,B063,Faisalabad,Workshop,31.449142,73.112883,5.623,Faisalabad,Original synthetic customer
+C1256,Synthetic outlet C1256,B063,Faisalabad,Paint dealer,31.447366,73.03721,6.342,Faisalabad,Original synthetic customer
+C1257,Synthetic outlet C1257,B063,Faisalabad,Supermarket,31.421367,73.020325,7.081,Faisalabad,Original synthetic customer
+C1258,Synthetic outlet C1258,B063,Faisalabad,Workshop,31.446406,73.014018,8.643,Faisalabad,Original synthetic customer
+C1259,Synthetic outlet C1259,B063,Faisalabad,Pharmacy,31.408984,73.077867,1.552,Faisalabad,Original synthetic customer
+C1260,Synthetic outlet C1260,B063,Faisalabad,Grocery,31.486816,73.078364,9.289,Faisalabad,Original synthetic customer
+C1261,Synthetic outlet C1261,B064,Jhang,Workshop,31.274327,72.321442,0.625,Faisalabad,Original synthetic customer
+C1262,Synthetic outlet C1262,B064,Jhang,Workshop,31.220692,72.361195,8.422,Faisalabad,Original synthetic customer
+C1263,Synthetic outlet C1263,B064,Jhang,Pharmacy,31.266411,72.32838,1.114,Faisalabad,Original synthetic customer
+C1264,Synthetic outlet C1264,B064,Jhang,Cosmetics,31.28534,72.313998,2.248,Faisalabad,Original synthetic customer
+C1265,Synthetic outlet C1265,B064,Jhang,Pharmacy,31.267372,72.318388,0.412,Faisalabad,Original synthetic customer
+C1266,Synthetic outlet C1266,B064,Jhang,Cosmetics,31.281593,72.283187,4.661,Faisalabad,Original synthetic customer
+C1267,Synthetic outlet C1267,B064,Jhang,Paint dealer,31.282405,72.346538,3.593,Faisalabad,Original synthetic customer
+C1268,Synthetic outlet C1268,B064,Jhang,Paint dealer,31.284064,72.317777,1.973,Faisalabad,Original synthetic customer
+C1269,Synthetic outlet C1269,B064,Jhang,Cosmetics,31.236068,72.320339,4.717,Faisalabad,Original synthetic customer
+C1270,Synthetic outlet C1270,B064,Jhang,Paint dealer,31.239464,72.321421,4.248,Faisalabad,Original synthetic customer
+C1271,Synthetic outlet C1271,B064,Jhang,Cosmetics,31.324922,72.308105,7.763,Faisalabad,Original synthetic customer
+C1272,Synthetic outlet C1272,B064,Jhang,Paint dealer,31.222748,72.371412,8.97,Faisalabad,Original synthetic customer
+C1273,Synthetic outlet C1273,B064,Jhang,Pharmacy,31.231703,72.353617,6.655,Faisalabad,Original synthetic customer
+C1274,Synthetic outlet C1274,B064,Jhang,Supermarket,31.260254,72.313281,1.572,Faisalabad,Original synthetic customer
+C1275,Synthetic outlet C1275,B064,Jhang,Supermarket,31.286054,72.339521,3.218,Faisalabad,Original synthetic customer
+C1276,Synthetic outlet C1276,B064,Jhang,Cosmetics,31.241518,72.389558,9.164,Faisalabad,Original synthetic customer
+C1277,Synthetic outlet C1277,B064,Jhang,Grocery,31.273089,72.329694,1.229,Faisalabad,Original synthetic customer
+C1278,Synthetic outlet C1278,B064,Jhang,Pharmacy,31.294595,72.341833,4.291,Faisalabad,Original synthetic customer
+C1279,Synthetic outlet C1279,B064,Jhang,Workshop,31.315309,72.260709,9.447,Faisalabad,Original synthetic customer
+C1280,Synthetic outlet C1280,B064,Jhang,Grocery,31.211988,72.277352,9.524,Faisalabad,Original synthetic customer
+C1281,Synthetic outlet C1281,B065,Sargodha,Cosmetics,32.060332,72.698535,4.332,Sargodha,Original synthetic customer
+C1282,Synthetic outlet C1282,B065,Sargodha,Cosmetics,32.038923,72.701323,6.798,Sargodha,Original synthetic customer
+C1283,Synthetic outlet C1283,B065,Sargodha,Supermarket,32.048804,72.686892,4.771,Sargodha,Original synthetic customer
+C1284,Synthetic outlet C1284,B065,Sargodha,Grocery,32.043237,72.621944,7.626,Sargodha,Original synthetic customer
+C1285,Synthetic outlet C1285,B065,Sargodha,Grocery,32.084377,72.66744,0.679,Sargodha,Original synthetic customer
+C1286,Synthetic outlet C1286,B065,Sargodha,Pharmacy,32.091566,72.663865,1.762,Sargodha,Original synthetic customer
+C1287,Synthetic outlet C1287,B065,Sargodha,Grocery,32.044883,72.703625,6.286,Sargodha,Original synthetic customer
+C1288,Synthetic outlet C1288,B065,Sargodha,Grocery,32.071019,72.689492,2.613,Sargodha,Original synthetic customer
+C1289,Synthetic outlet C1289,B065,Sargodha,Grocery,32.033473,72.687435,6.785,Sargodha,Original synthetic customer
+C1290,Synthetic outlet C1290,B065,Sargodha,Pharmacy,32.055406,72.656802,3.755,Sargodha,Original synthetic customer
+C1291,Synthetic outlet C1291,B065,Sargodha,Workshop,32.017742,72.687961,8.908,Sargodha,Original synthetic customer
+C1292,Synthetic outlet C1292,B065,Sargodha,Cosmetics,32.047765,72.611099,8.259,Sargodha,Original synthetic customer
+C1293,Synthetic outlet C1293,B065,Sargodha,Grocery,32.045306,72.655438,5.118,Sargodha,Original synthetic customer
+C1294,Synthetic outlet C1294,B065,Sargodha,Cosmetics,32.055836,72.729889,7.813,Sargodha,Original synthetic customer
+C1295,Synthetic outlet C1295,B065,Sargodha,Grocery,32.067849,72.690892,2.984,Sargodha,Original synthetic customer
+C1296,Synthetic outlet C1296,B065,Sargodha,Supermarket,32.053309,72.700101,5.132,Sargodha,Original synthetic customer
+C1297,Synthetic outlet C1297,B065,Sargodha,Grocery,32.093562,72.680826,2.276,Sargodha,Original synthetic customer
+C1298,Synthetic outlet C1298,B065,Sargodha,Grocery,32.111359,72.733568,8.662,Sargodha,Original synthetic customer
+C1299,Synthetic outlet C1299,B065,Sargodha,Grocery,32.069964,72.600563,8.296,Sargodha,Original synthetic customer
+C1300,Synthetic outlet C1300,B065,Sargodha,Supermarket,32.030025,72.719333,9.057,Sargodha,Original synthetic customer
+C1301,Synthetic outlet C1301,B066,Shorkot,Supermarket,30.844022,72.152085,8.821,Multan,Original synthetic customer
+C1302,Synthetic outlet C1302,B066,Shorkot,Supermarket,30.766147,72.049125,9.61,Multan,Original synthetic customer
+C1303,Synthetic outlet C1303,B066,Shorkot,Cosmetics,30.830644,72.058458,2.573,Multan,Original synthetic customer
+C1304,Synthetic outlet C1304,B066,Shorkot,Paint dealer,30.826866,72.158196,9.343,Multan,Original synthetic customer
+C1305,Synthetic outlet C1305,B066,Shorkot,Paint dealer,30.849604,72.036404,5.873,Multan,Original synthetic customer
+C1306,Synthetic outlet C1306,B066,Shorkot,Cosmetics,30.858695,72.063625,4.441,Multan,Original synthetic customer
+C1307,Synthetic outlet C1307,B066,Shorkot,Cosmetics,30.79603,72.052246,5.768,Multan,Original synthetic customer
+C1308,Synthetic outlet C1308,B066,Shorkot,Supermarket,30.817119,72.053139,3.672,Multan,Original synthetic customer
+C1309,Synthetic outlet C1309,B066,Shorkot,Pharmacy,30.851452,72.088569,3.152,Multan,Original synthetic customer
+C1310,Synthetic outlet C1310,B066,Shorkot,Supermarket,30.848282,72.072412,2.698,Multan,Original synthetic customer
+C1311,Synthetic outlet C1311,B066,Shorkot,Grocery,30.823441,72.086121,1.168,Multan,Original synthetic customer
+C1312,Synthetic outlet C1312,B066,Shorkot,Workshop,30.862923,72.060122,5.154,Multan,Original synthetic customer
+C1313,Synthetic outlet C1313,B066,Shorkot,Supermarket,30.773569,72.044441,8.919,Multan,Original synthetic customer
+C1314,Synthetic outlet C1314,B066,Shorkot,Paint dealer,30.876313,72.081566,6.44,Multan,Original synthetic customer
+C1315,Synthetic outlet C1315,B066,Shorkot,Workshop,30.867641,72.090832,5.389,Multan,Original synthetic customer
+C1316,Synthetic outlet C1316,B066,Shorkot,Supermarket,30.816292,72.045848,4.5,Multan,Original synthetic customer
+C1317,Synthetic outlet C1317,B066,Shorkot,Workshop,30.797812,72.064432,4.845,Multan,Original synthetic customer
+C1318,Synthetic outlet C1318,B066,Shorkot,Supermarket,30.846951,72.083322,2.389,Multan,Original synthetic customer
+C1319,Synthetic outlet C1319,B066,Shorkot,Grocery,30.827548,72.010557,8.295,Multan,Original synthetic customer
+C1320,Synthetic outlet C1320,B066,Shorkot,Grocery,30.839838,72.064667,2.284,Multan,Original synthetic customer
+C1321,Synthetic outlet C1321,B067,Karachi modeled extension B067,Automotive workshop,24.950937,67.042131,3.482,Karachi,New synthetic customer
+C1322,Synthetic outlet C1322,B067,Karachi modeled extension B067,Supermarket,24.99789,67.066126,4.574,Karachi,New synthetic customer
+C1323,Synthetic outlet C1323,B067,Karachi modeled extension B067,Automotive workshop,24.928272,67.074945,5.257,Karachi,New synthetic customer
+C1324,Synthetic outlet C1324,B067,Karachi modeled extension B067,Paint dealer,24.986848,66.996466,9.153,Karachi,New synthetic customer
+C1325,Synthetic outlet C1325,B067,Karachi modeled extension B067,Paint dealer,25.000968,67.036592,6.148,Karachi,New synthetic customer
+C1326,Synthetic outlet C1326,B067,Karachi modeled extension B067,Paint dealer,24.928525,67.101905,6.88,Karachi,New synthetic customer
+C1327,Synthetic outlet C1327,B067,Karachi modeled extension B067,Pharmacy,24.961205,67.034861,3.834,Karachi,New synthetic customer
+C1328,Synthetic outlet C1328,B067,Karachi modeled extension B067,Paint dealer,24.990113,67.085538,4.345,Karachi,New synthetic customer
+C1329,Synthetic outlet C1329,B067,Karachi modeled extension B067,Automotive workshop,25.022442,67.090325,8.598,Karachi,New synthetic customer
+C1330,Synthetic outlet C1330,B067,Karachi modeled extension B067,Cosmetics retailer,24.965352,67.074374,1.182,Karachi,New synthetic customer
+C1331,Synthetic outlet C1331,B067,Karachi modeled extension B067,Grocery store,24.980426,67.093058,4.135,Karachi,New synthetic customer
+C1332,Synthetic outlet C1332,B067,Karachi modeled extension B067,Paint dealer,24.988209,67.029664,5.498,Karachi,New synthetic customer
+C1333,Synthetic outlet C1333,B067,Karachi modeled extension B067,Supermarket,24.986558,67.001957,8.49,Karachi,New synthetic customer
+C1334,Synthetic outlet C1334,B067,Karachi modeled extension B067,Supermarket,25.017513,67.019916,9.248,Karachi,New synthetic customer
+C1335,Synthetic outlet C1335,B067,Karachi modeled extension B067,Grocery store,24.963004,67.082326,2.201,Karachi,New synthetic customer
+C1336,Synthetic outlet C1336,B067,Karachi modeled extension B067,Cosmetics retailer,24.985439,67.135633,9.342,Karachi,New synthetic customer
+C1337,Synthetic outlet C1337,B067,Karachi modeled extension B067,Automotive workshop,24.962449,67.124878,7.553,Karachi,New synthetic customer
+C1338,Synthetic outlet C1338,B067,Karachi modeled extension B067,Pharmacy,24.899665,67.078105,9.23,Karachi,New synthetic customer
+C1339,Synthetic outlet C1339,B067,Karachi modeled extension B067,Cosmetics retailer,24.943481,67.118547,7.381,Karachi,New synthetic customer
+C1340,Synthetic outlet C1340,B067,Karachi modeled extension B067,Cosmetics retailer,24.930553,67.049083,5.191,Karachi,New synthetic customer
+C1341,Synthetic outlet C1341,B067,Karachi modeled extension B067,Cosmetics retailer,24.950274,67.059352,2.167,Karachi,New synthetic customer
+C1342,Synthetic outlet C1342,B067,Karachi modeled extension B067,Cosmetics retailer,24.974145,67.013379,6.627,Karachi,New synthetic customer
+C1343,Synthetic outlet C1343,B067,Karachi modeled extension B067,Automotive workshop,24.96594,67.035328,3.741,Karachi,New synthetic customer
+C1344,Synthetic outlet C1344,B067,Karachi modeled extension B067,Cosmetics retailer,25.00449,67.058872,5.543,Karachi,New synthetic customer
+C1345,Synthetic outlet C1345,B067,Karachi modeled extension B067,Automotive workshop,25.021487,67.040881,8.419,Karachi,New synthetic customer
+C1346,Synthetic outlet C1346,B067,Karachi modeled extension B067,Supermarket,24.971258,67.064258,0.875,Karachi,New synthetic customer
+C1347,Synthetic outlet C1347,B067,Karachi modeled extension B067,Cosmetics retailer,24.977423,67.050627,2.502,Karachi,New synthetic customer
+C1348,Synthetic outlet C1348,B067,Karachi modeled extension B067,Cosmetics retailer,24.993779,67.13666,9.875,Karachi,New synthetic customer
+C1349,Synthetic outlet C1349,B067,Karachi modeled extension B067,Cosmetics retailer,24.951506,67.033639,4.374,Karachi,New synthetic customer
+C1350,Synthetic outlet C1350,B067,Karachi modeled extension B067,Grocery store,24.959691,67.110611,5.795,Karachi,New synthetic customer
+C1351,Synthetic outlet C1351,B067,Karachi modeled extension B067,Pharmacy,24.967096,67.070226,0.72,Karachi,New synthetic customer
+C1352,Synthetic outlet C1352,B067,Karachi modeled extension B067,Grocery store,24.986038,67.095406,4.819,Karachi,New synthetic customer
+C1353,Synthetic outlet C1353,B068,Karachi modeled extension B068,Paint dealer,24.91849,67.030753,6.774,Karachi,New synthetic customer
+C1354,Synthetic outlet C1354,B068,Karachi modeled extension B068,Pharmacy,24.850857,67.016838,5.867,Karachi,New synthetic customer
+C1355,Synthetic outlet C1355,B068,Karachi modeled extension B068,Paint dealer,24.84735,67.098507,6.699,Karachi,New synthetic customer
+C1356,Synthetic outlet C1356,B068,Karachi modeled extension B068,Pharmacy,24.812142,67.022693,9.64,Karachi,New synthetic customer
+C1357,Synthetic outlet C1357,B068,Karachi modeled extension B068,Automotive workshop,24.882664,67.048779,1.323,Karachi,New synthetic customer
+C1358,Synthetic outlet C1358,B068,Karachi modeled extension B068,Grocery store,24.861406,67.033019,3.355,Karachi,New synthetic customer
+C1359,Synthetic outlet C1359,B068,Karachi modeled extension B068,Pharmacy,24.876643,67.059043,0.559,Karachi,New synthetic customer
+C1360,Synthetic outlet C1360,B068,Karachi modeled extension B068,Grocery store,24.85475,67.077729,4.017,Karachi,New synthetic customer
+C1361,Synthetic outlet C1361,B068,Karachi modeled extension B068,Grocery store,24.849897,67.086612,5.298,Karachi,New synthetic customer
+C1362,Synthetic outlet C1362,B068,Karachi modeled extension B068,Automotive workshop,24.898836,67.038936,3.883,Karachi,New synthetic customer
+C1363,Synthetic outlet C1363,B068,Karachi modeled extension B068,Cosmetics retailer,24.87335,67.062826,1.013,Karachi,New synthetic customer
+C1364,Synthetic outlet C1364,B068,Karachi modeled extension B068,Automotive workshop,24.858184,66.984749,9.162,Karachi,New synthetic customer
+C1365,Synthetic outlet C1365,B068,Karachi modeled extension B068,Cosmetics retailer,24.878506,67.068433,1.763,Karachi,New synthetic customer
+C1366,Synthetic outlet C1366,B068,Karachi modeled extension B068,Supermarket,24.875739,67.100038,5.68,Karachi,New synthetic customer
+C1367,Synthetic outlet C1367,B068,Karachi modeled extension B068,Cosmetics retailer,24.849717,67.060503,3.582,Karachi,New synthetic customer
+C1368,Synthetic outlet C1368,B068,Karachi modeled extension B068,Automotive workshop,24.865201,67.048372,1.598,Karachi,New synthetic customer
+C1369,Synthetic outlet C1369,B068,Karachi modeled extension B068,Pharmacy,24.853826,67.031124,4.21,Karachi,New synthetic customer
+C1370,Synthetic outlet C1370,B068,Karachi modeled extension B068,Automotive workshop,24.915259,67.006154,8.321,Karachi,New synthetic customer
+C1371,Synthetic outlet C1371,B068,Karachi modeled extension B068,Automotive workshop,24.881151,67.054659,0.856,Karachi,New synthetic customer
+C1372,Synthetic outlet C1372,B068,Karachi modeled extension B068,Grocery store,24.866939,67.081273,3.497,Karachi,New synthetic customer
+C1373,Synthetic outlet C1373,B068,Karachi modeled extension B068,Paint dealer,24.864336,67.096726,5.467,Karachi,New synthetic customer
+C1374,Synthetic outlet C1374,B068,Karachi modeled extension B068,Cosmetics retailer,24.863176,67.123948,8.849,Karachi,New synthetic customer
+C1375,Synthetic outlet C1375,B068,Karachi modeled extension B068,Pharmacy,24.87013,67.089143,4.358,Karachi,New synthetic customer
+C1376,Synthetic outlet C1376,B068,Karachi modeled extension B068,Grocery store,24.827379,67.111687,9.743,Karachi,New synthetic customer
+C1377,Synthetic outlet C1377,B068,Karachi modeled extension B068,Pharmacy,24.861814,67.068483,2.5,Karachi,New synthetic customer
+C1378,Synthetic outlet C1378,B068,Karachi modeled extension B068,Cosmetics retailer,24.835047,67.020549,7.051,Karachi,New synthetic customer
+C1379,Synthetic outlet C1379,B068,Karachi modeled extension B068,Pharmacy,24.849651,67.035394,4.304,Karachi,New synthetic customer
+C1380,Synthetic outlet C1380,B068,Karachi modeled extension B068,Supermarket,24.885881,67.092328,4.944,Karachi,New synthetic customer
+C1381,Synthetic outlet C1381,B069,Lahore modeled extension B069,Supermarket,31.419689,74.337091,7.951,Lahore,New synthetic customer
+C1382,Synthetic outlet C1382,B069,Lahore modeled extension B069,Automotive workshop,31.511291,74.299566,5.595,Lahore,New synthetic customer
+C1383,Synthetic outlet C1383,B069,Lahore modeled extension B069,Pharmacy,31.4422,74.289679,5.806,Lahore,New synthetic customer
+C1384,Synthetic outlet C1384,B069,Lahore modeled extension B069,Pharmacy,31.480994,74.310648,1.387,Lahore,New synthetic customer
+C1385,Synthetic outlet C1385,B069,Lahore modeled extension B069,Paint dealer,31.493259,74.372085,6.675,Lahore,New synthetic customer
+C1386,Synthetic outlet C1386,B069,Lahore modeled extension B069,Cosmetics retailer,31.496883,74.293987,4.331,Lahore,New synthetic customer
+C1387,Synthetic outlet C1387,B069,Lahore modeled extension B069,Cosmetics retailer,31.476873,74.323997,0.541,Lahore,New synthetic customer
+C1388,Synthetic outlet C1388,B069,Lahore modeled extension B069,Cosmetics retailer,31.447075,74.271536,6.934,Lahore,New synthetic customer
+C1389,Synthetic outlet C1389,B069,Lahore modeled extension B069,Automotive workshop,31.533952,74.347054,8.799,Lahore,New synthetic customer
+C1390,Synthetic outlet C1390,B069,Lahore modeled extension B069,Paint dealer,31.426792,74.335498,6.948,Lahore,New synthetic customer
+C1391,Synthetic outlet C1391,B069,Lahore modeled extension B069,Paint dealer,31.465373,74.361955,5.151,Lahore,New synthetic customer
+C1392,Synthetic outlet C1392,B069,Lahore modeled extension B069,Supermarket,31.506013,74.365922,6.943,Lahore,New synthetic customer
+C1393,Synthetic outlet C1393,B069,Lahore modeled extension B069,Grocery store,31.514133,74.28863,6.588,Lahore,New synthetic customer
+C1394,Synthetic outlet C1394,B069,Lahore modeled extension B069,Paint dealer,31.452583,74.32754,3.242,Lahore,New synthetic customer
+C1395,Synthetic outlet C1395,B069,Lahore modeled extension B069,Grocery store,31.50487,74.284176,5.938,Lahore,New synthetic customer
+C1396,Synthetic outlet C1396,B069,Lahore modeled extension B069,Supermarket,31.544462,74.333498,9.786,Lahore,New synthetic customer
+C1397,Synthetic outlet C1397,B069,Lahore modeled extension B069,Cosmetics retailer,31.448545,74.387317,8.787,Lahore,New synthetic customer
+C1398,Synthetic outlet C1398,B069,Lahore modeled extension B069,Cosmetics retailer,31.444757,74.326828,4.281,Lahore,New synthetic customer
+C1399,Synthetic outlet C1399,B069,Lahore modeled extension B069,Pharmacy,31.474695,74.331004,1.305,Lahore,New synthetic customer
+C1400,Synthetic outlet C1400,B069,Lahore modeled extension B069,Grocery store,31.426482,74.294544,7.388,Lahore,New synthetic customer
+C1401,Synthetic outlet C1401,B069,Lahore modeled extension B069,Cosmetics retailer,31.520414,74.335999,6.591,Lahore,New synthetic customer
+C1402,Synthetic outlet C1402,B069,Lahore modeled extension B069,Supermarket,31.527923,74.309352,7.463,Lahore,New synthetic customer
+C1403,Synthetic outlet C1403,B069,Lahore modeled extension B069,Grocery store,31.406116,74.32524,9.595,Lahore,New synthetic customer
+C1404,Synthetic outlet C1404,B069,Lahore modeled extension B069,Supermarket,31.452381,74.324092,3.181,Lahore,New synthetic customer
+C1405,Synthetic outlet C1405,B069,Lahore modeled extension B069,Pharmacy,31.473156,74.305855,1.696,Lahore,New synthetic customer
+C1406,Synthetic outlet C1406,B069,Lahore modeled extension B069,Paint dealer,31.482101,74.352273,3.951,Lahore,New synthetic customer
+C1407,Synthetic outlet C1407,B070,Lahore modeled extension B070,Supermarket,31.546883,74.272944,7.212,Lahore,New synthetic customer
+C1408,Synthetic outlet C1408,B070,Lahore modeled extension B070,Grocery store,31.586319,74.374358,6.031,Lahore,New synthetic customer
+C1409,Synthetic outlet C1409,B070,Lahore modeled extension B070,Grocery store,31.570769,74.309787,2.524,Lahore,New synthetic customer
+C1410,Synthetic outlet C1410,B070,Lahore modeled extension B070,Supermarket,31.522807,74.320901,5.963,Lahore,New synthetic customer
+C1411,Synthetic outlet C1411,B070,Lahore modeled extension B070,Automotive workshop,31.542143,74.328192,3.184,Lahore,New synthetic customer
+C1412,Synthetic outlet C1412,B070,Lahore modeled extension B070,Supermarket,31.570761,74.341869,1.618,Lahore,New synthetic customer
+C1413,Synthetic outlet C1413,B070,Lahore modeled extension B070,Cosmetics retailer,31.522532,74.300579,6.855,Lahore,New synthetic customer
+C1414,Synthetic outlet C1414,B070,Lahore modeled extension B070,Pharmacy,31.581538,74.287078,5.578,Lahore,New synthetic customer
+C1415,Synthetic outlet C1415,B070,Lahore modeled extension B070,Automotive workshop,31.574197,74.342931,1.995,Lahore,New synthetic customer
+C1416,Synthetic outlet C1416,B070,Lahore modeled extension B070,Grocery store,31.571559,74.31446,2.054,Lahore,New synthetic customer
+C1417,Synthetic outlet C1417,B070,Lahore modeled extension B070,Pharmacy,31.591882,74.296227,5.473,Lahore,New synthetic customer
+C1418,Synthetic outlet C1418,B070,Lahore modeled extension B070,Pharmacy,31.53183,74.393515,8.824,Lahore,New synthetic customer
+C1419,Synthetic outlet C1419,B070,Lahore modeled extension B070,Paint dealer,31.581932,74.304754,3.805,Lahore,New synthetic customer
+C1420,Synthetic outlet C1420,B070,Lahore modeled extension B070,Pharmacy,31.574316,74.297841,4.022,Lahore,New synthetic customer
+C1421,Synthetic outlet C1421,B070,Lahore modeled extension B070,Cosmetics retailer,31.606355,74.295506,7.051,Lahore,New synthetic customer
+C1422,Synthetic outlet C1422,B070,Lahore modeled extension B070,Grocery store,31.538343,74.307559,4.56,Lahore,New synthetic customer
+C1423,Synthetic outlet C1423,B070,Lahore modeled extension B070,Pharmacy,31.508922,74.382602,9.979,Lahore,New synthetic customer
+C1424,Synthetic outlet C1424,B070,Lahore modeled extension B070,Cosmetics retailer,31.585073,74.292675,5.227,Lahore,New synthetic customer
+C1425,Synthetic outlet C1425,B070,Lahore modeled extension B070,Pharmacy,31.569682,74.371975,5.013,Lahore,New synthetic customer
+C1426,Synthetic outlet C1426,B070,Lahore modeled extension B070,Automotive workshop,31.556945,74.322578,1.423,Lahore,New synthetic customer
+C1427,Synthetic outlet C1427,B070,Lahore modeled extension B070,Cosmetics retailer,31.57449,74.357559,3.52,Lahore,New synthetic customer
+C1428,Synthetic outlet C1428,B070,Lahore modeled extension B070,Automotive workshop,31.625494,74.349302,8.713,Lahore,New synthetic customer
+C1429,Synthetic outlet C1429,B071,Faisalabad modeled extension B071,Supermarket,31.450732,73.124656,0.81,Faisalabad,New synthetic customer
+C1430,Synthetic outlet C1430,B071,Faisalabad modeled extension B071,Cosmetics retailer,31.445392,73.087293,4.102,Faisalabad,New synthetic customer
+C1431,Synthetic outlet C1431,B071,Faisalabad modeled extension B071,Pharmacy,31.503344,73.123597,6.733,Faisalabad,New synthetic customer
+C1432,Synthetic outlet C1432,B071,Faisalabad modeled extension B071,Pharmacy,31.510639,73.170681,9.793,Faisalabad,New synthetic customer
+C1433,Synthetic outlet C1433,B071,Faisalabad modeled extension B071,Supermarket,31.418879,73.164063,7.247,Faisalabad,New synthetic customer
+C1434,Synthetic outlet C1434,B071,Faisalabad modeled extension B071,Grocery store,31.444099,73.072166,5.871,Faisalabad,New synthetic customer
+C1435,Synthetic outlet C1435,B071,Faisalabad modeled extension B071,Pharmacy,31.447401,73.098783,2.728,Faisalabad,New synthetic customer
+C1436,Synthetic outlet C1436,B071,Faisalabad modeled extension B071,Automotive workshop,31.485556,73.056303,8.664,Faisalabad,New synthetic customer
+C1437,Synthetic outlet C1437,B071,Faisalabad modeled extension B071,Cosmetics retailer,31.44985,73.100684,2.4,Faisalabad,New synthetic customer
+C1438,Synthetic outlet C1438,B071,Faisalabad modeled extension B071,Automotive workshop,31.448628,73.060942,7.058,Faisalabad,New synthetic customer
+C1439,Synthetic outlet C1439,B071,Faisalabad modeled extension B071,Paint dealer,31.38695,73.124587,9.474,Faisalabad,New synthetic customer
+C1440,Synthetic outlet C1440,B071,Faisalabad modeled extension B071,Pharmacy,31.408877,73.12778,6.477,Faisalabad,New synthetic customer
+C1441,Synthetic outlet C1441,B071,Faisalabad modeled extension B071,Paint dealer,31.499232,73.07445,8.182,Faisalabad,New synthetic customer
+C1442,Synthetic outlet C1442,B071,Faisalabad modeled extension B071,Automotive workshop,31.424875,73.194707,9.799,Faisalabad,New synthetic customer
+C1443,Synthetic outlet C1443,B071,Faisalabad modeled extension B071,Pharmacy,31.475934,73.068864,6.725,Faisalabad,New synthetic customer
+C1444,Synthetic outlet C1444,B071,Faisalabad modeled extension B071,Automotive workshop,31.390495,73.139484,9.259,Faisalabad,New synthetic customer
+C1445,Synthetic outlet C1445,B071,Faisalabad modeled extension B071,Pharmacy,31.443848,73.141284,2.962,Faisalabad,New synthetic customer
+C1446,Synthetic outlet C1446,B071,Faisalabad modeled extension B071,Paint dealer,31.448794,73.081958,4.592,Faisalabad,New synthetic customer
+C1447,Synthetic outlet C1447,B071,Faisalabad modeled extension B071,Grocery store,31.446707,73.117608,1.187,Faisalabad,New synthetic customer
+C1448,Synthetic outlet C1448,B071,Faisalabad modeled extension B071,Grocery store,31.433975,73.114036,3.007,Faisalabad,New synthetic customer
+C1449,Synthetic outlet C1449,B072,Peshawar modeled extension B072,Supermarket,34.070594,71.497078,5.166,Peshawar,New synthetic customer
+C1450,Synthetic outlet C1450,B072,Peshawar modeled extension B072,Cosmetics retailer,34.030301,71.50909,0.661,Peshawar,New synthetic customer
+C1451,Synthetic outlet C1451,B072,Peshawar modeled extension B072,Supermarket,34.030697,71.558177,5.581,Peshawar,New synthetic customer
+C1452,Synthetic outlet C1452,B072,Peshawar modeled extension B072,Supermarket,33.985092,71.534427,7.486,Peshawar,New synthetic customer
+C1453,Synthetic outlet C1453,B072,Peshawar modeled extension B072,Paint dealer,34.038294,71.510198,0.458,Peshawar,New synthetic customer
+C1454,Synthetic outlet C1454,B072,Peshawar modeled extension B072,Automotive workshop,33.970491,71.501499,9.02,Peshawar,New synthetic customer
+C1455,Synthetic outlet C1455,B072,Peshawar modeled extension B072,Pharmacy,34.093885,71.519859,8.263,Peshawar,New synthetic customer
+C1456,Synthetic outlet C1456,B072,Peshawar modeled extension B072,Pharmacy,33.982465,71.535906,7.889,Peshawar,New synthetic customer
+C1457,Synthetic outlet C1457,B072,Peshawar modeled extension B072,Pharmacy,34.084897,71.448887,9.88,Peshawar,New synthetic customer
+C1458,Synthetic outlet C1458,B072,Peshawar modeled extension B072,Paint dealer,33.993823,71.566922,8.704,Peshawar,New synthetic customer
+C1459,Synthetic outlet C1459,B072,Peshawar modeled extension B072,Cosmetics retailer,34.002184,71.531771,5.205,Peshawar,New synthetic customer
+C1460,Synthetic outlet C1460,B072,Peshawar modeled extension B072,Paint dealer,34.068463,71.522825,4.88,Peshawar,New synthetic customer
+C1461,Synthetic outlet C1461,B072,Peshawar modeled extension B072,Grocery store,34.067828,71.494938,4.881,Peshawar,New synthetic customer
+C1462,Synthetic outlet C1462,B072,Peshawar modeled extension B072,Automotive workshop,34.077556,71.488045,6.433,Peshawar,New synthetic customer
+C1463,Synthetic outlet C1463,B072,Peshawar modeled extension B072,Automotive workshop,34.082985,71.460874,8.746,Peshawar,New synthetic customer
+C1464,Synthetic outlet C1464,B072,Peshawar modeled extension B072,Pharmacy,34.061006,71.508726,3.618,Peshawar,New synthetic customer
+C1465,Synthetic outlet C1465,B072,Peshawar modeled extension B072,Paint dealer,33.96626,71.497954,9.655,Peshawar,New synthetic customer
+C1466,Synthetic outlet C1466,B073,Multan modeled extension B073,Paint dealer,30.248254,71.450679,5.068,Multan,New synthetic customer
+C1467,Synthetic outlet C1467,B073,Multan modeled extension B073,Paint dealer,30.277976,71.443179,8.202,Multan,New synthetic customer
+C1468,Synthetic outlet C1468,B073,Multan modeled extension B073,Paint dealer,30.234282,71.494253,0.52,Multan,New synthetic customer
+C1469,Synthetic outlet C1469,B073,Multan modeled extension B073,Paint dealer,30.268094,71.432162,8.33,Multan,New synthetic customer
+C1470,Synthetic outlet C1470,B073,Multan modeled extension B073,Pharmacy,30.280151,71.441874,8.53,Multan,New synthetic customer
+C1471,Synthetic outlet C1471,B073,Multan modeled extension B073,Automotive workshop,30.209092,71.501878,3.873,Multan,New synthetic customer
+C1472,Synthetic outlet C1472,B073,Multan modeled extension B073,Pharmacy,30.296993,71.513774,9.077,Multan,New synthetic customer
+C1473,Synthetic outlet C1473,B073,Multan modeled extension B073,Pharmacy,30.238906,71.545322,6.665,Multan,New synthetic customer
+C1474,Synthetic outlet C1474,B073,Multan modeled extension B073,Cosmetics retailer,30.240815,71.511465,2.701,Multan,New synthetic customer
+C1475,Synthetic outlet C1475,B073,Multan modeled extension B073,Paint dealer,30.197167,71.450598,7.075,Multan,New synthetic customer
+C1476,Synthetic outlet C1476,B073,Multan modeled extension B073,Automotive workshop,30.264568,71.465607,5.047,Multan,New synthetic customer
+C1477,Synthetic outlet C1477,B073,Multan modeled extension B073,Supermarket,30.209364,71.495597,3.626,Multan,New synthetic customer
+C1478,Synthetic outlet C1478,B073,Multan modeled extension B073,Grocery store,30.201753,71.429667,8.594,Multan,New synthetic customer
+C1479,Synthetic outlet C1479,B073,Multan modeled extension B073,Cosmetics retailer,30.203383,71.52202,5.84,Multan,New synthetic customer
+C1480,Synthetic outlet C1480,B073,Multan modeled extension B073,Paint dealer,30.199528,71.419868,9.76,Multan,New synthetic customer
+C1481,Synthetic outlet C1481,B074,Hyderabad modeled extension B074,Pharmacy,25.406848,68.303835,5.565,Hyderabad,New synthetic customer
+C1482,Synthetic outlet C1482,B074,Hyderabad modeled extension B074,Supermarket,25.461071,68.405804,9.32,Hyderabad,New synthetic customer
+C1483,Synthetic outlet C1483,B074,Hyderabad modeled extension B074,Pharmacy,25.384536,68.299205,8.134,Hyderabad,New synthetic customer
+C1484,Synthetic outlet C1484,B074,Hyderabad modeled extension B074,Pharmacy,25.409878,68.357798,3.58,Hyderabad,New synthetic customer
+C1485,Synthetic outlet C1485,B074,Hyderabad modeled extension B074,Pharmacy,25.474716,68.287394,9.067,Hyderabad,New synthetic customer
+C1486,Synthetic outlet C1486,B074,Hyderabad modeled extension B074,Grocery store,25.380023,68.319278,7.418,Hyderabad,New synthetic customer
+C1487,Synthetic outlet C1487,B074,Hyderabad modeled extension B074,Automotive workshop,25.461265,68.299174,6.719,Hyderabad,New synthetic customer
+C1488,Synthetic outlet C1488,B074,Hyderabad modeled extension B074,Paint dealer,25.459582,68.324023,4.575,Hyderabad,New synthetic customer
+C1489,Synthetic outlet C1489,B074,Hyderabad modeled extension B074,Pharmacy,25.439957,68.289144,6.532,Hyderabad,New synthetic customer
+C1490,Synthetic outlet C1490,B074,Hyderabad modeled extension B074,Pharmacy,25.43115,68.323187,2.117,Hyderabad,New synthetic customer
+C1491,Synthetic outlet C1491,B074,Hyderabad modeled extension B074,Pharmacy,25.426131,68.336452,0.698,Hyderabad,New synthetic customer
+C1492,Synthetic outlet C1492,B074,Hyderabad modeled extension B074,Paint dealer,25.430504,68.315584,3.066,Hyderabad,New synthetic customer
+C1493,Synthetic outlet C1493,B075,Quetta modeled extension B075,Grocery store,30.200645,67.026166,1.496,Quetta,New synthetic customer
+C1494,Synthetic outlet C1494,B075,Quetta modeled extension B075,Paint dealer,30.190891,67.004902,3.216,Quetta,New synthetic customer
+C1495,Synthetic outlet C1495,B075,Quetta modeled extension B075,Supermarket,30.217109,66.985377,4.274,Quetta,New synthetic customer
+C1496,Synthetic outlet C1496,B075,Quetta modeled extension B075,Grocery store,30.1939,67.011223,2.474,Quetta,New synthetic customer
+C1497,Synthetic outlet C1497,B075,Quetta modeled extension B075,Supermarket,30.1808,67.01779,4.067,Quetta,New synthetic customer
+C1498,Synthetic outlet C1498,B075,Quetta modeled extension B075,Supermarket,30.220738,67.033855,2.235,Quetta,New synthetic customer
+C1499,Synthetic outlet C1499,B075,Quetta modeled extension B075,Automotive workshop,30.154819,67.068195,9.61,Quetta,New synthetic customer
+C1500,Synthetic outlet C1500,B075,Quetta modeled extension B075,Automotive workshop,30.161854,67.028635,6.772,Quetta,New synthetic customer

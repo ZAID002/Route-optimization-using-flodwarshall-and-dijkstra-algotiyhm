@@ -1,0 +1,88 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.DistanceMatrixViewerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:PakistanRouteOptimization.UI.Controls">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="24,18">
+        <StackPanel>
+            <UniformGrid Columns="3" Margin="0,0,0,16">
+                <controls:KpiCard Title="BRANCH–BRANCH MATRIX" Value="{Binding BranchEdgeCount, StringFormat={}{0:N0}}" Subtitle="75 × 75 (BranchDistances)" IconGeometry="{StaticResource IconGraph}" AccentBrush="#0F766E" AccentBackground="#CCFBF1" Margin="0,0,10,0"/>
+                <controls:KpiCard Title="BRANCH–CUSTOMER MATRIX" Value="{Binding BranchCustomerEdgeCount, StringFormat={}{0:N0}}" Subtitle="1,500 × 75 (BranchCustomerDistances)" IconGeometry="{StaticResource IconLocation}" AccentBrush="#2563EB" AccentBackground="#DBEAFE" Margin="0,0,10,0"/>
+                <controls:KpiCard Title="CUSTOMER–CUSTOMER MATRIX" Value="{Binding CustomerEdgeCount, StringFormat={}{0:N0}}" Subtitle="16 × (375 × 375) blocks in MS SQL" IconGeometry="{StaticResource IconOrders}" AccentBrush="#7C3AED" AccentBackground="#EDE9FE"/>
+            </UniformGrid>
+
+            <!-- MS SQL Pairwise Lookup -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,16">
+                <StackPanel>
+                    <TextBlock Text="MS SQL Pairwise Distance Lookup (Haversine × 1.25 Estimated km)" Style="{StaticResource SectionHeadingStyle}"/>
+                    <TextBlock Text="Queries normalized MS SQL tables directly without loading full matrices into RAM" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="170"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <ComboBox ItemsSource="{Binding LookupTypeOptions}" SelectedItem="{Binding LookupType}"/>
+                        <ComboBox Grid.Column="2" ItemsSource="{Binding SourceIdOptions}" SelectedItem="{Binding SelectedSourceId}"/>
+                        <ComboBox Grid.Column="4" ItemsSource="{Binding TargetIdOptions}" SelectedItem="{Binding SelectedTargetId}"/>
+                        <Button Grid.Column="6" Content="Lookup MS SQL" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding LookupCommand}"/>
+                    </Grid>
+
+                    <Border Background="{StaticResource InfoBgBrush}" BorderBrush="#BFDBFE" BorderThickness="1" CornerRadius="7" Padding="12">
+                        <TextBlock Text="{Binding LookupResult}" FontSize="12.5" FontWeight="SemiBold" Foreground="#1E40AF" TextWrapping="Wrap"/>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+            <!-- City Slice & 16-Block Partition Map -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <Grid Margin="0,0,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="150"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="Branch–Branch Slice by City Hub" Style="{StaticResource SectionHeadingStyle}" VerticalAlignment="Center"/>
+                            <ComboBox Grid.Column="1" ItemsSource="{Binding CityHubOptions}" SelectedItem="{Binding SubsetCityFilter}"/>
+                        </Grid>
+                        <DataGrid ItemsSource="{Binding SubsetRows}" MaxHeight="290">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Source" Binding="{Binding SourceId}" Width="75"/>
+                                <DataGridTextColumn Header="Dest" Binding="{Binding DestinationId}" Width="75"/>
+                                <DataGridTextColumn Header="Est. Dist (km)" Binding="{Binding DistanceKm, StringFormat={}{0:N3}}" Width="105"/>
+                                <DataGridTextColumn Header="Source Dataset" Binding="{Binding SourceDataset}" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Text="16 Customer-Customer Block Partitions (375 × 375 each)" Style="{StaticResource SectionHeadingStyle}"/>
+                        <TextBlock Text="Normalized into MS SQL CustomerDistances (Clustered PK)" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,10"/>
+                        <DataGrid ItemsSource="{Binding MatrixBlocks}" MaxHeight="290">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Block" Binding="{Binding BlockCode}" Width="60"/>
+                                <DataGridTextColumn Header="Rows" Binding="{Binding RowRange}" Width="100"/>
+                                <DataGridTextColumn Header="Cols" Binding="{Binding ColRange}" Width="100"/>
+                                <DataGridTextColumn Header="Size" Binding="{Binding Dimensions}" Width="78"/>
+                                <DataGridTextColumn Header="CSV Block File" Binding="{Binding FileName}" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

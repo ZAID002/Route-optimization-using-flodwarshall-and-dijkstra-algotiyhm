@@ -1,0 +1,100 @@
+<UserControl x:Class="PakistanRouteOptimization.UI.Views.NetworkSelectionView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="24,16">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="290"/>
+            <ColumnDefinition Width="14"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="14"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Column 1: Mode & Edge Configuration -->
+        <Border Grid.Column="0" Style="{StaticResource CardStyle}" Padding="16">
+            <StackPanel>
+                <TextBlock Text="Graph Mode &amp; Edge Rules" Style="{StaticResource SectionHeadingStyle}"/>
+                <TextBlock Text="Select network topology from MS SQL" Style="{StaticResource CardSubheadingStyle}" Margin="0,2,0,12"/>
+
+                <TextBlock Text="Selection Mode (A–E)" Style="{StaticResource FieldLabelStyle}"/>
+                <ComboBox ItemsSource="{Binding ModeOptions}" SelectedItem="{Binding SelectedMode}" Margin="0,0,0,10"/>
+
+                <TextBlock Text="City Hub Filter" Style="{StaticResource FieldLabelStyle}"/>
+                <ComboBox ItemsSource="{Binding CityHubOptions}" SelectedItem="{Binding SelectedCityHub}" Margin="0,0,0,12"/>
+
+                <CheckBox Content="Include Head Office (HO-001)" IsChecked="{Binding IncludeHeadOffice}" Margin="0,0,0,6"/>
+                <CheckBox Content="Branch–Branch Edges" IsChecked="{Binding IncludeBranchToBranch}" Margin="0,0,0,6"/>
+                <CheckBox Content="Branch–Customer Edges" IsChecked="{Binding IncludeBranchToCustomer}" Margin="0,0,0,6"/>
+                <CheckBox Content="Customer–Customer Edges" IsChecked="{Binding IncludeCustomerToCustomer}" Margin="0,0,0,6"/>
+                <CheckBox Content="Assigned Branch Edges Only" IsChecked="{Binding OnlyAssignedBranchEdges}" Margin="0,0,0,10"/>
+
+                <TextBlock Text="Optional K-Nearest Neighbors (Blank = Full)" Style="{StaticResource FieldLabelStyle}"/>
+                <TextBox Text="{Binding MaxNeighborsText}" Margin="0,0,0,12"/>
+
+                <Button Content="Build Subgraph" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding BuildAndPreviewCommand}" Margin="0,0,0,8"/>
+
+                <Border Style="{StaticResource SubtlePanelStyle}" Margin="0,0,0,10">
+                    <StackPanel>
+                        <TextBlock Text="{Binding PreviewSummary}" FontSize="11.5" FontWeight="Bold" TextWrapping="Wrap"/>
+                        <TextBlock Text="{Binding PreviewWarnings}" FontSize="11" Foreground="{StaticResource TextMutedBrush}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <UniformGrid Columns="2">
+                    <Button Content="Graph Explorer" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,4,4" Padding="6,6" Command="{Binding OpenGraphExplorerCommand}"/>
+                    <Button Content="Dijkstra" Style="{StaticResource SecondaryButtonStyle}" Margin="4,0,0,4" Padding="6,6" Command="{Binding OpenDijkstraCommand}"/>
+                    <Button Content="Floyd-Warshall" Style="{StaticResource SecondaryButtonStyle}" Margin="0,4,4,0" Padding="6,6" Command="{Binding OpenFloydWarshallCommand}"/>
+                    <Button Content="Compare Both" Style="{StaticResource AccentButtonStyle}" Margin="4,4,0,0" Padding="6,6" Command="{Binding OpenComparisonCommand}"/>
+                </UniformGrid>
+            </StackPanel>
+        </Border>
+
+        <!-- Column 2: Branches Picker -->
+        <Border Grid.Column="2" Style="{StaticResource CardStyle}" Padding="14">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid Margin="0,0,0,10">
+                    <TextBlock Text="Branches" Style="{StaticResource SectionHeadingStyle}" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="All" Style="{StaticResource TableActionButtonStyle}" Margin="0,0,6,0" Command="{Binding SelectAllBranchesCommand}"/>
+                        <Button Content="Clear" Style="{StaticResource TableActionButtonStyle}" Command="{Binding ClearBranchesCommand}"/>
+                    </StackPanel>
+                </Grid>
+                <ListBox Grid.Row="1" ItemsSource="{Binding BranchItems}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <CheckBox Content="{Binding Label}" IsChecked="{Binding IsSelected}" Margin="2"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <!-- Column 3: Customers Picker -->
+        <Border Grid.Column="4" Style="{StaticResource CardStyle}" Padding="14">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid Margin="0,0,0,10">
+                    <TextBlock Text="Customers (Subset)" Style="{StaticResource SectionHeadingStyle}" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="First 10" Style="{StaticResource TableActionButtonStyle}" Margin="0,0,6,0" Command="{Binding SelectFirst10CustomersCommand}"/>
+                        <Button Content="Clear" Style="{StaticResource TableActionButtonStyle}" Command="{Binding ClearCustomersCommand}"/>
+                    </StackPanel>
+                </Grid>
+                <ListBox Grid.Row="1" ItemsSource="{Binding CustomerItems}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <CheckBox Content="{Binding Label}" IsChecked="{Binding IsSelected}" Margin="2"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

@@ -1,0 +1,20 @@
+# Build artifacts & Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+
+# Large local database & backup files (>100 MB GitHub limit)
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+*.bak
+PakistanRouteOptimization.UI/distribution
+
+# Local environment config
+mssql_config.txt

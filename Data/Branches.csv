@@ -1,0 +1,76 @@
+Branch_ID,Published_branch_name,Approx_latitude,Approx_longitude,Source_URL,City_hub,Record_status
+B001,Mehran Town,24.84,67.13,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B002,F.B Area,24.93,67.07,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B003,SITE Area,24.91,66.99,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B004,Malir,24.89,67.19,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B005,Ahsanabad,25.02,67.13,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B006,Korangi,24.81,67.16,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B007,Gwadar,25.12,62.32,https://premiergroup.com.pk/network,Gwadar,Original modeled branch
+B008,Hyderabad,25.4,68.37,https://premiergroup.com.pk/network,Hyderabad,Original modeled branch
+B009,Badin,24.65,68.84,https://premiergroup.com.pk/network,Hyderabad,Original modeled branch
+B010,Thatta,24.75,67.92,https://premiergroup.com.pk/network,Karachi,Original modeled branch
+B011,Shahdadpur,25.93,68.62,https://premiergroup.com.pk/network,Nawabshah,Original modeled branch
+B012,Nawabshah,26.25,68.41,https://premiergroup.com.pk/network,Nawabshah,Original modeled branch
+B013,Umerkot,25.36,69.74,https://premiergroup.com.pk/network,Mirpurkhas,Original modeled branch
+B014,Mirpurkhas,25.53,69.01,https://premiergroup.com.pk/network,Mirpurkhas,Original modeled branch
+B015,Nowshehro Feroz,26.84,68.12,https://premiergroup.com.pk/network,Nawabshah,Original modeled branch
+B016,Mithi,24.74,69.8,https://premiergroup.com.pk/network,Mirpurkhas,Original modeled branch
+B017,Sukkur,27.71,68.85,https://premiergroup.com.pk/network,Sukkur,Original modeled branch
+B018,Ghotki,28.01,69.32,https://premiergroup.com.pk/network,Sukkur,Original modeled branch
+B019,Jacobabad,28.28,68.44,https://premiergroup.com.pk/network,Sukkur,Original modeled branch
+B020,Larkana,27.56,68.21,https://premiergroup.com.pk/network,Sukkur,Original modeled branch
+B021,Dadu,26.73,67.78,https://premiergroup.com.pk/network,Nawabshah,Original modeled branch
+B022,Quetta,30.18,66.99,https://premiergroup.com.pk/network,Quetta,Original modeled branch
+B023,Multan,30.2,71.47,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B024,Bahawalpur,29.39,71.68,https://premiergroup.com.pk/network,Bahawalpur,Original modeled branch
+B025,D.G. Khan,30.05,70.64,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B026,Rahim Yar Khan,28.42,70.3,https://premiergroup.com.pk/network,Sukkur,Original modeled branch
+B027,Khanewal,30.3,71.93,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B028,Bahawalnagar,29.99,73.25,https://premiergroup.com.pk/network,Faisalabad,Original modeled branch
+B029,Layyah,30.97,70.94,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B030,Burewala,30.16,72.68,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B031,Islamabad,33.67,73.05,https://premiergroup.com.pk/network,Islamabad,Original modeled branch
+B032,Abbottabad,34.17,73.22,https://premiergroup.com.pk/network,Abbottabad,Original modeled branch
+B033,Haripur,33.99,72.93,https://premiergroup.com.pk/network,Abbottabad,Original modeled branch
+B034,Attock,33.77,72.36,https://premiergroup.com.pk/network,Islamabad,Original modeled branch
+B035,Mansehra,34.33,73.2,https://premiergroup.com.pk/network,Abbottabad,Original modeled branch
+B036,Muzaffarabad,34.37,73.47,https://premiergroup.com.pk/network,Muzaffarabad,Original modeled branch
+B037,Rawalpindi,33.6,73.06,https://premiergroup.com.pk/network,Rawalpindi,Original modeled branch
+B038,Gujjar Khan,33.25,73.3,https://premiergroup.com.pk/network,Rawalpindi,Original modeled branch
+B039,Chakwal,32.93,72.86,https://premiergroup.com.pk/network,Rawalpindi,Original modeled branch
+B040,Jhelum,32.94,73.73,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B041,Kotli,33.52,73.9,https://premiergroup.com.pk/network,Rawalpindi,Original modeled branch
+B042,Peshawar,34.01,71.58,https://premiergroup.com.pk/network,Peshawar,Original modeled branch
+B043,Mardan,34.2,72.04,https://premiergroup.com.pk/network,Peshawar,Original modeled branch
+B044,Mingora,34.78,72.36,https://premiergroup.com.pk/network,Abbottabad,Original modeled branch
+B045,Dera Ismail Khan,31.83,70.9,https://premiergroup.com.pk/network,Sargodha,Original modeled branch
+B046,Bannu,32.99,70.6,https://premiergroup.com.pk/network,Peshawar,Original modeled branch
+B047,Swabi,34.12,72.47,https://premiergroup.com.pk/network,Abbottabad,Original modeled branch
+B048,Kohat,33.59,71.44,https://premiergroup.com.pk/network,Peshawar,Original modeled branch
+B049,Nowshera,34.01,71.98,https://premiergroup.com.pk/network,Peshawar,Original modeled branch
+B050,Gilgit,35.92,74.31,https://premiergroup.com.pk/network,Gilgit,Original modeled branch
+B051,Lahore,31.52,74.35,https://premiergroup.com.pk/network,Lahore,Original modeled branch
+B052,Sheikhupura,31.71,73.98,https://premiergroup.com.pk/network,Lahore,Original modeled branch
+B053,Kasur,31.12,74.45,https://premiergroup.com.pk/network,Lahore,Original modeled branch
+B054,Sahiwal,30.67,73.11,https://premiergroup.com.pk/network,Faisalabad,Original modeled branch
+B055,Gujranwala,32.19,74.19,https://premiergroup.com.pk/network,Gujranwala,Original modeled branch
+B056,Gujrat,32.57,74.08,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B057,Sialkot,32.49,74.53,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B058,Mandi Bahauddin,32.59,73.49,https://premiergroup.com.pk/network,Gujranwala,Original modeled branch
+B059,Narowal,32.1,74.87,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B060,Hafizabad,32.07,73.69,https://premiergroup.com.pk/network,Gujranwala,Original modeled branch
+B061,Shakargarh,32.26,75.16,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B062,Kharian,32.81,73.87,https://premiergroup.com.pk/network,Sialkot,Original modeled branch
+B063,Faisalabad,31.42,73.08,https://premiergroup.com.pk/network,Faisalabad,Original modeled branch
+B064,Jhang,31.27,72.32,https://premiergroup.com.pk/network,Faisalabad,Original modeled branch
+B065,Sargodha,32.08,72.67,https://premiergroup.com.pk/network,Sargodha,Original modeled branch
+B066,Shorkot,30.83,72.08,https://premiergroup.com.pk/network,Multan,Original modeled branch
+B067,Karachi modeled extension B067,24.965,67.065,,Karachi,New synthetic branch; not verified Premier location
+B068,Karachi modeled extension B068,24.875,67.055,,Karachi,New synthetic branch; not verified Premier location
+B069,Lahore modeled extension B069,31.475,74.32,,Lahore,New synthetic branch; not verified Premier location
+B070,Lahore modeled extension B070,31.565,74.33,,Lahore,New synthetic branch; not verified Premier location
+B071,Faisalabad modeled extension B071,31.455,73.12,,Faisalabad,New synthetic branch; not verified Premier location
+B072,Peshawar modeled extension B072,34.035,71.51,,Peshawar,New synthetic branch; not verified Premier location
+B073,Multan modeled extension B073,30.235,71.49,,Multan,New synthetic branch; not verified Premier location
+B074,Hyderabad modeled extension B074,25.43,68.34,,Hyderabad,New synthetic branch; not verified Premier location
+B075,Quetta modeled extension B075,30.21,67.02,,Quetta,New synthetic branch; not verified Premier location
